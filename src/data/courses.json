@@ -790,6 +790,67 @@
         ]
     },
     {
+        "Course": "ELEC4050",
+        "Course Title": "Control System Theory and Design",
+        "Section": "ELEC4050-20262-01",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Nguyễn Vũ Linh, Lưu Đức Toàn",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "10:30AM to 12:20PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "ELEC4060",
+        "Course Title": "Robotics and Automation",
+        "Section": "ELEC4060-20262-01",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Thái Mai Thành, Phan Minh Trí",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "8:30AM to 10:20AM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:30AM to 11:45AM"
+            }
+        ]
+    },
+    {
+        "Course": "ENTR3010",
+        "Course Title": "Entrepreneurship Perspectives",
+        "Section": "ENTR3010-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Kramer Marc David",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
         "Course": "FAID1010",
         "Course Title": "First Aid (a component in Healthy Lifestyle)",
         "Section": "FAIDFAL2615",
@@ -1116,6 +1177,239 @@
             {
                 "day": "Saturday",
                 "time": "1:30PM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "FINA2010",
+        "Course Title": "Financial Management",
+        "Section": "FINA2010-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Lee Sang Hoon",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "FINA2010",
+        "Course Title": "Financial Management",
+        "Section": "FINA2010-20262-02",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Lee Sang Hoon",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "FINA2010",
+        "Course Title": "Financial Management",
+        "Section": "FINA2010-20262-03",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Bảo Linh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "FINA2010",
+        "Course Title": "Financial Management",
+        "Section": "FINA2010-20262-04",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Bảo Linh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "FINA3010",
+        "Course Title": "Corporate Finance",
+        "Section": "FINA3010-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Lee Sang Hoon",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "FINA3030",
+        "Course Title": "Behavioural Finance",
+        "Section": "FINA3030-20262-01",
+        "Dates": "4/1/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Phạm Duy Mẫn",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "FINA3050",
+        "Course Title": "Applied Econometrics",
+        "Section": "FINA3050-20262-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Bảo Linh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "FINA4040",
+        "Course Title": "Portfolio Management",
+        "Section": "FINA4040-20262-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Lee Sang Hoon",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HADM1010",
+        "Course Title": "Fundamentals of Foodservice Management",
+        "Section": "HADM1010-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Vanhove David Rene Joffre",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "HADM2010",
+        "Course Title": "Revenue Management Principles and Practices",
+        "Section": "HADM2010-20262-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HADM3030",
+        "Course Title": "Hospitality Planning and Development",
+        "Section": "HADM3030-20262-01",
+        "Dates": "4/5/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Eric Olson",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 11:50AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 11:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1010",
+        "Course Title": "Marxism-Leninism Philosophy (Philosophy Science and Society)",
+        "Section": "HASS1010-SPR27-01",
+        "Dates": "2/18/2027 to 4/22/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thị Thọ, Nguyễn Kim Duy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1010",
+        "Course Title": "Marxism-Leninism Philosophy (Philosophy Science and Society)",
+        "Section": "HASS1010-SPR27-02",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "3.00",
+        "Instructor": "Trần Thị Hà Giang, Phạm Minh Đức",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1010",
+        "Course Title": "Marxism-Leninism Philosophy (Philosophy Science and Society)",
+        "Section": "HASS1010-SPR27-03",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "3.00",
+        "Instructor": "Ngô Đăng Toàn, Nguyễn Quang Minh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:00PM to 4:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1010",
+        "Course Title": "Marxism-Leninism Philosophy (Philosophy Science and Society)",
+        "Section": "HASS1010-SPR27-04",
+        "Dates": "2/19/2027 to 4/23/2027",
+        "Credits": "3.00",
+        "Instructor": "Phạm Văn Đức, Nguyễn Kim Duy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
             }
         ]
     },
@@ -1499,6 +1793,1061 @@
         ]
     },
     {
+        "Course": "MARK3010",
+        "Course Title": "Consumer Behavior",
+        "Section": "MARK3010-20262-01",
+        "Dates": "4/1/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MARK4040",
+        "Course Title": "Marketing Research",
+        "Section": "MARK4040-20262-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Nayak Abhishek Shashikant",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MATH1020",
+        "Course Title": "Calculus II",
+        "Section": "MATH1020-20262-01",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Trần Thị Hoài Phương, Nguyễn Ngọc Doanh, Liêu Long Hồ",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 10:50AM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "MATH1020",
+        "Course Title": "Calculus II",
+        "Section": "MATH1020-20262-02",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Trần Thị Hoài Phương, Liêu Long Hồ, Nguyễn Ngọc Doanh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "MATH1020",
+        "Course Title": "Calculus II",
+        "Section": "MATH1020-20262-03",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Nguyễn Thị Trà My, Vũ Văn Khu, Nguyễn Thị Hà Trang, Vũ Ngọc Bình, Nguyễn Đức Trung",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "MATH1020",
+        "Course Title": "Calculus II",
+        "Section": "MATH1020-20262-04",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Vũ Văn Khu, Vũ Ngọc Bình, Nguyễn Đức Trung, Nguyễn Thị Hà Trang, Nguyễn Thị Trà My",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 10:50AM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "MATH1040",
+        "Course Title": "Business Mathematics",
+        "Section": "MATH1040-20262-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Ngọc Phan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MATH1040",
+        "Course Title": "Business Mathematics",
+        "Section": "MATH1040-20262-02",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Ngọc Phan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MATH1040",
+        "Course Title": "Business Mathematics",
+        "Section": "MATH1040-20262-03",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Ngọc Phan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MATH4010",
+        "Course Title": "Advanced Probability and Statistics",
+        "Section": "MATH4010-20262-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Chu Thị Mai Hồng, Đào Văn Tùng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "10:30AM to 12:20PM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "MATH4010",
+        "Course Title": "Advanced Probability and Statistics",
+        "Section": "MATH4010-20262-02",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Chu Thị Mai Hồng, Lê Chí Bách",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "10:30AM to 12:20PM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "MECE3020",
+        "Course Title": "Thermodynamics",
+        "Section": "MECE3020-20262-01",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Hajjar Ahmad Alain, Phạm Hải Hưng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "3:30PM to 4:45PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "3:30PM to 4:45PM"
+            }
+        ]
+    },
+    {
+        "Course": "MECE3060",
+        "Course Title": "Mechatronics",
+        "Section": "MECE3060-20262-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Vũ Linh, Nguyễn Đức Tiến",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "MECE4120",
+        "Course Title": "Sensors and Actuators",
+        "Section": "MECE4120-20262-01",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Triệu Khánh Thi, Nguyễn Thành Long, Khổng Hữu Ngọc Cường, Phùng Mạnh Dương",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 2:45PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 2:45PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI1011",
+        "Course Title": "Introduction to Professionalism in Medicine",
+        "Section": "MEDI1011-20262-01",
+        "Dates": "2/19/2027 to 4/23/2027",
+        "Credits": "1.00",
+        "Instructor": "Dương Đình Nam, Phạm Thị Vân Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "3:00PM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI1060",
+        "Course Title": "Human Body Structure and Functions 2",
+        "Section": "MEDI1060-20262-01",
+        "Dates": "2/15/2027 to 5/31/2027",
+        "Credits": "7.00",
+        "Instructor": "Nguyễn Thị Nhung, Varuneshwar Parsad, Nông Thị Kim Ngân, Nguyễn Thị Cẩm Vân, Lê Cao Thủy Tiên, Tô Thanh Thúy, Bùi Văn Giang, Nguyễn Vân Anh, Ngô Quang Duy, Nguyễn Thị Thuỳ Linh, Khuất Thị Thùy, Trần Lê Đình Duy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "8:30AM to 5:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:30AM to 5:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "8:30AM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI1060",
+        "Course Title": "Human Body Structure and Functions 2",
+        "Section": "MEDI1060-20262-02",
+        "Dates": "2/15/2027 to 5/31/2027",
+        "Credits": "7.00",
+        "Instructor": "Nguyễn Thị Nhung, Varuneshwar Parsad, Nông Thị Kim Ngân, Nguyễn Thị Cẩm Vân, Lê Cao Thủy Tiên, Tô Thanh Thúy, Bùi Văn Giang, Nguyễn Vân Anh, Ngô Quang Duy, Nguyễn Thị Thuỳ Linh, Khuất Thị Thùy, Trần Lê Đình Duy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "8:30AM to 5:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:30AM to 5:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "8:30AM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI1060",
+        "Course Title": "Human Body Structure and Functions 2",
+        "Section": "MEDI1060-20262-03",
+        "Dates": "2/15/2027 to 5/31/2027",
+        "Credits": "7.00",
+        "Instructor": "Trần Lê Đình Duy, Nguyễn Thị Nhung, Varuneshwar Parsad, Nông Thị Kim Ngân, Nguyễn Thị Cẩm Vân, Lê Cao Thủy Tiên, Tô Thanh Thúy, Bùi Văn Giang, Nguyễn Vân Anh, Ngô Quang Duy, Nguyễn Thị Thuỳ Linh, Khuất Thị Thùy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "8:30AM to 5:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:30AM to 5:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "8:30AM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI1071",
+        "Course Title": "Medical Biochemistry",
+        "Section": "MEDI1071-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Phạm Gia Bách, Sawyer Andrew, Phùng Chí Bách, Phạm Bảo Yên, Lê Duy Cường",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 11:00AM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI1071",
+        "Course Title": "Medical Biochemistry",
+        "Section": "MEDI1071-20262-02",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Duy Cường, Phạm Gia Bách, Sawyer Andrew, Phùng Chí Bách, Phạm Bảo Yên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI1071",
+        "Course Title": "Medical Biochemistry",
+        "Section": "MEDI1071-20262-03",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Duy Cường, Phạm Gia Bách, Phạm Bảo Yên, Sawyer Andrew, Phùng Chí Bách",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "2:00PM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI2010",
+        "Course Title": "Immunology",
+        "Section": "MEDI2010-20262-01",
+        "Dates": "2/23/2027 to 6/10/2027",
+        "Credits": "3.00",
+        "Instructor": "Sawyer Andrew, Nguyễn Văn Hoàn, Phạm Vũ Thu Lê, Huỳnh Đình Chiến",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI2020",
+        "Course Title": "Microbiology/Parasitology",
+        "Section": "MEDI2020-20262-01",
+        "Dates": "2/16/2027 to 6/17/2027",
+        "Credits": "4.00",
+        "Instructor": "Andrew William Taylor - Robinson, Nguyễn Trọng Thắng, Woh Pei Yee, Phạm Vũ Thu Lê, Nguyễn Thục Hiền, Nguyễn Văn Hoàn, Nguyễn Thị Thường",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 11:00AM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI2050",
+        "Course Title": "Neuromuscular/Psychiatry",
+        "Section": "MEDI2050-20262-01",
+        "Dates": "4/12/2027 to 5/14/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Chi Viện, Nguyễn Khánh Chi, Bùi Văn Giang, Nguyễn Hoàng Kim Hân, Stephen Allison, Nguyễn Thùy Linh, Nguyễn Quý Dương, Nguyễn Đức Toàn, Đặng Thu Trang, Đào Minh Phượng, Phạm Hữu Minh Trí, Trịnh Thị Bích Huyền, Nguyễn Thị Minh Phương, Nguyễn Thị Hảo, Đỗ Văn Thắng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI2060",
+        "Course Title": "Endocrine/Reproduction",
+        "Section": "MEDI2060-20262-01",
+        "Dates": "3/22/2027 to 4/9/2027",
+        "Credits": "3.00",
+        "Instructor": "Trịnh Ngọc Anh, Nguyễn Ngọc Chiến, Phạm Thu Hà, Trần Thị Hoàng Anh, Nguyễn Thị Tuyết, Nguyễn Văn Việt Thắng, Nguyễn Hoàng Kim Hân, Nguyễn Thị Tâm Lý, Nguyễn Thị Cẩm Vân, Vũ Bích Phương, Nguyễn Quý Dương, Phạm Hữu Minh Trí, Đặng Thu Trang, Đào Minh Phượng, Nguyễn Đức Toàn",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI2090",
+        "Course Title": "Dermatology",
+        "Section": "MEDI2090-20262-01",
+        "Dates": "5/31/2027 to 6/11/2027",
+        "Credits": "2.00",
+        "Instructor": "Phạm Thị Lan, Thái Thị Diệu Vân, Nguyễn Quý Dương, Phạm Hữu Minh Trí, Đặng Thu Trang, Đào Minh Phượng, Nguyễn Đức Toàn, Trịnh Ngọc Phát",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI3020",
+        "Course Title": "Renal/Electrolyte/Metabolism/Urology",
+        "Section": "MEDI3020-20262-01",
+        "Dates": "2/22/2027 to 3/19/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thanh Quang, Bùi Văn Mạnh, Nguyễn Thị Thuý, Trần Hồng Xinh, Nguyễn Duy Nghĩa, Nguyễn Quý Dương, Đào Minh Phượng, Võ Văn Tình, Phạm Hữu Minh Trí, Đặng Thu Trang, Nguyễn Đức Toàn, Hà Phan Hải An",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI3032",
+        "Course Title": "Rheumatology/Musculoskeletal",
+        "Section": "MEDI3032-20262-01",
+        "Dates": "5/17/2027 to 5/28/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Hoàng Kim Hân, Vũ Thị Mai, Nguyễn Quỳnh Anh, Đào Thị Trang, Nguyễn Thị Oanh, Thục Thanh Huyền, Hồ Ngọc Minh, Nguyễn Trần Quang Sáng, Bùi Văn Giang, Nguyễn Quý Dương, Phạm Hữu Minh Trí, Đặng Thu Trang, Đào Minh Phượng, Nguyễn Đức Toàn, Nguyễn Văn Đĩnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI3080",
+        "Course Title": "Fundamental(s) of Population & Health Research 3",
+        "Section": "MEDI3080-20262-01",
+        "Dates": "2/19/2027 to 6/25/2027",
+        "Credits": "2.00",
+        "Instructor": "Vũ Gia Huấn, Dương Trung Đức",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "2:00PM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MEDI6092",
+        "Course Title": "Scholarly Project 1",
+        "Section": "MEDI6092-20262-01",
+        "Dates": "2/15/2027 to 6/25/2027",
+        "Credits": "0.50",
+        "Instructor": "Đào Minh Phượng, Hoàng Bảo Long",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MNSR1100",
+        "Course Title": "Theoretical Foundations of Nursing Practice",
+        "Section": "MNSR1100-20262-01",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "5.00",
+        "Instructor": "Trần Thị Khuyên, Nguyễn Thị Hoa Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MNSR1110",
+        "Course Title": "Research Methods and Evidence-Based Practice in Healthcare",
+        "Section": "MNSR1110-20262-01",
+        "Dates": "2/16/2027 to 6/8/2027",
+        "Credits": "5.00",
+        "Instructor": "Giáp Thị Thanh Tình, Trần Thị Khuyên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "2:00PM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MNSR1120",
+        "Course Title": "Healthcare Ethics",
+        "Section": "MNSR1120-20262-01",
+        "Dates": "2/16/2027 to 6/1/2027",
+        "Credits": "4.00",
+        "Instructor": "Trần Thị Khuyên, Nguyễn Hoàng Long",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MNSR1230",
+        "Course Title": "Advanced Statistics & AI",
+        "Section": "MNSR1230-20262-01",
+        "Dates": "2/15/2027 to 6/2/2027",
+        "Credits": "4.00",
+        "Instructor": "Trần Thị Khuyên, Phạm Thị Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 5:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MNSR1250",
+        "Course Title": "Clinical Reasoning & Critical Thinking in AI-Assisted Healthcare",
+        "Section": "MNSR1250-20262-01",
+        "Dates": "2/18/2027 to 6/18/2027",
+        "Credits": "4.00",
+        "Instructor": "Trần Thị Khuyên, Nguyễn Hoàng Long",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "8:00AM to 5:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00AM to 5:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "2:00PM to 5:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00AM to 5:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS1030",
+        "Course Title": "Introduction to Professional Nursing Practice I",
+        "Section": "NURS1030-20262-01",
+        "Dates": "2/17/2027 to 5/20/2027",
+        "Credits": "3.00",
+        "Instructor": "Bùi Ngọc Anh, Hoàng Thị Huệ",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS1090",
+        "Course Title": "Human Anatomy and Physiology",
+        "Section": "NURS1090-20262-01",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "5.00",
+        "Instructor": "Bùi Ngọc Anh, Phạm Thị Ngọc, Trần Lê Đình Duy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:15PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 11:30AM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS1111",
+        "Course Title": "Biogenetics, Microbiology & Parasitology",
+        "Section": "NURS1111-20262-01",
+        "Dates": "2/15/2027 to 6/7/2027",
+        "Credits": "3.00",
+        "Instructor": "Bùi Ngọc Anh, Nguyễn Thị Thúy Nga",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:15PM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS2160",
+        "Course Title": "Pathophysiology and Pharmacology II",
+        "Section": "NURS2160-20262-01",
+        "Dates": "2/15/2027 to 6/14/2027",
+        "Credits": "3.00",
+        "Instructor": "Bùi Ngọc Anh, Hoàng Thị Huệ, Nguyễn Thị Nhung, Trần Thị Thu Phương, Vương Minh Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "8:30AM to 10:20AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS2181",
+        "Course Title": "Biochemistry & Clinical Nutrition",
+        "Section": "NURS2181-20262-01",
+        "Dates": "2/19/2027 to 6/4/2027",
+        "Credits": "2.00",
+        "Instructor": "Bùi Ngọc Anh, Vương Minh Ngọc, Doãn Ngọc Ánh, Vũ Hoàng Oanh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS3020",
+        "Course Title": "Adult Nursing 2",
+        "Section": "NURS3020-20262-01",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "4.00",
+        "Instructor": "Bùi Ngọc Anh, Phạm Thị Ngọc, Nguyễn Thị Thúy Nga",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS3021",
+        "Course Title": "Adult Nursing Clinical Practice 2",
+        "Section": "NURS3021-20262-01",
+        "Dates": "4/14/2027 to 6/11/2027",
+        "Credits": "4.00",
+        "Instructor": "Nguyễn Thị Thúy Nga, Bùi Ngọc Anh, Phạm Thị Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "7:30AM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS3231",
+        "Course Title": "Psychiatric Nursing",
+        "Section": "NURS3231-20262-01",
+        "Dates": "2/15/2027 to 5/7/2027",
+        "Credits": "4.00",
+        "Instructor": "Nguyễn Thị Hoa Huyền, Bùi Ngọc Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "7:30AM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS3240",
+        "Course Title": "Healthcare Ethics",
+        "Section": "NURS3240-20262-01",
+        "Dates": "2/17/2027 to 5/5/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Hoàng Long, Bùi Ngọc Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS3280",
+        "Course Title": "Nursing of Children",
+        "Section": "NURS3280-20262-01",
+        "Dates": "2/17/2027 to 4/9/2027",
+        "Credits": "4.00",
+        "Instructor": "Bùi Ngọc Anh, Hoàng Thị Huệ",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS4020",
+        "Course Title": "Evidence-based Practice in Nursing",
+        "Section": "NURS4020-20262-01",
+        "Dates": "2/16/2027 to 6/1/2027",
+        "Credits": "2.00",
+        "Instructor": "Bùi Ngọc Anh, Giáp Thị Thanh Tình",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS4311",
+        "Course Title": "Community Health Nursing",
+        "Section": "NURS4311-20262-01",
+        "Dates": "2/19/2027 to 4/9/2027",
+        "Credits": "2.00",
+        "Instructor": "Bùi Ngọc Anh, Nguyễn Thị Hoa Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "NURS4411",
+        "Course Title": "Transition to Professional Nursing Practice",
+        "Section": "NURS4411-20262-01",
+        "Dates": "2/15/2027 to 6/11/2027",
+        "Credits": "6.00",
+        "Instructor": "Bùi Ngọc Anh, Nguyễn Thị Thúy Nga",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "7:30AM to 4:30PM"
+            },
+            {
+                "day": "Friday",
+                "time": "7:30AM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "OLSM3010",
+        "Course Title": "Operations Management",
+        "Section": "OLSM3010-20262-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Bo Van Der Rhee",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
         "Course": "OLSM3110",
         "Course Title": "Total Quality Management",
         "Section": "OLSM3110-20262-01",
@@ -1510,6 +2859,408 @@
             {
                 "day": "Wednesday",
                 "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "OLSM4250",
+        "Course Title": "Global Supply Chain Management and Strategy",
+        "Section": "OLSM4250-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thu Giang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "OLSM4300",
+        "Course Title": "Project Management",
+        "Section": "OLSM4300-20262-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Vũ Thị Kim Chi",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "OLSM4300",
+        "Course Title": "Project Management",
+        "Section": "OLSM4300-20262-02",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Vũ Thị Kim Chi",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1010",
+        "Course Title": "Physics I",
+        "Section": "PHYS1010-20262-01",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Văn Lịch, Nguyễn Tuấn Dũng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1010",
+        "Course Title": "Physics I",
+        "Section": "PHYS1010-20262-02",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Văn Lịch, Nguyễn Tuấn Dũng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1010",
+        "Course Title": "Physics I",
+        "Section": "PHYS1010-20262-03",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Văn Lịch, Nguyễn Tuấn Dũng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1010",
+        "Course Title": "Physics I",
+        "Section": "PHYS1010-20262-04",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Văn Lịch, Nguyễn Tuấn Dũng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "3:30PM to 5:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1010",
+        "Course Title": "Physics I",
+        "Section": "PHYS1010-20262-11",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1010",
+        "Course Title": "Physics I",
+        "Section": "PHYS1010-20262-12",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1010",
+        "Course Title": "Physics I",
+        "Section": "PHYS1010-20262-13",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "10:30AM to 12:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1010",
+        "Course Title": "Physics I",
+        "Section": "PHYS1010-20262-14",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1010",
+        "Course Title": "Physics I",
+        "Section": "PHYS1010-20262-15",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:30AM to 12:20PM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1012",
+        "Course Title": "Physics-Biophysics",
+        "Section": "PHYS1012-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1012",
+        "Course Title": "Physics-Biophysics",
+        "Section": "PHYS1012-20262-02",
+        "Dates": "3/22/2027 to 5/10/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "8:30AM to 10:30AM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1012",
+        "Course Title": "Physics-Biophysics",
+        "Section": "PHYS1012-20262-03",
+        "Dates": "3/22/2027 to 5/10/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "10:30AM to 12:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1012",
+        "Course Title": "Physics-Biophysics",
+        "Section": "PHYS1012-20262-04",
+        "Dates": "3/22/2027 to 5/10/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1012",
+        "Course Title": "Physics-Biophysics",
+        "Section": "PHYS1012-20262-05",
+        "Dates": "3/22/2027 to 5/10/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "3:30PM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1012",
+        "Course Title": "Physics-Biophysics",
+        "Section": "PHYS1012-20262-06",
+        "Dates": "3/16/2027 to 5/11/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "8:30AM to 10:30AM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1012",
+        "Course Title": "Physics-Biophysics",
+        "Section": "PHYS1012-20262-07",
+        "Dates": "3/16/2027 to 5/11/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "10:30AM to 12:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1012",
+        "Course Title": "Physics-Biophysics",
+        "Section": "PHYS1012-20262-08",
+        "Dates": "3/16/2027 to 5/11/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS1012",
+        "Course Title": "Physics-Biophysics",
+        "Section": "PHYS1012-20262-09",
+        "Dates": "3/16/2027 to 5/11/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "3:30PM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "STAT1030",
+        "Course Title": "Probability-Statistics and Epidemiology",
+        "Section": "STAT1030-20262-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Phạm Thị Ngọc, Bùi Ngọc Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 5:00PM"
             }
         ]
     },
