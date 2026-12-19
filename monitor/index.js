@@ -14,6 +14,8 @@ const COURSE_LIST_PATH =
 const AUTH_PATH = path.join(__dirname, 'auth.json');
 const RAW_DATA_PATH = path.join(__dirname, '..', 'scripts', 'raw-data.js');
 const TOKEN_CAPTURE_TIMEOUT_MS = 60_000;
+const SNAPSHOT_ATTEMPTS = 5;
+const SNAPSHOT_RETRY_DELAY_MS = 3_000;
 const COURSE_LIMIT = 100;
 const COURSE_SORT = {
     maHocPhan: 1,
@@ -201,10 +203,22 @@ async function fetchCoursePage(
     return validateCoursePage(responseBody, pageNumber);
 }
 
-async function fetchAllCoursePages(
+/**
+ * Raised when the pages of one fetch disagree with each other. During
+ * registration, sections open, close or fill between page requests, so the
+ * reported total can shift mid-fetch; such a snapshot is retried, not written.
+ */
+class InconsistentSnapshotError extends Error {
+    constructor(message) {
+        super(message);
+        this.name = 'InconsistentSnapshotError';
+    }
+}
+
+async function fetchCoursePagesOnce(
     authorization,
     browserHeaders,
-    fetchPage = fetchCoursePage
+    fetchPage
 ) {
     const firstPage = validateCoursePage(
         await fetchPage(1, authorization, browserHeaders),
@@ -224,13 +238,13 @@ async function fetchAllCoursePages(
 
     for (const [index, page] of pages.entries()) {
         if (page.data.total !== total) {
-            throw new Error(
+            throw new InconsistentSnapshotError(
                 `Course-list page ${index + 1} reports an inconsistent total`
             );
         }
 
         if (page.data.limit !== limit) {
-            throw new Error(
+            throw new InconsistentSnapshotError(
                 `Course-list page ${index + 1} reports an inconsistent limit`
             );
         }
@@ -242,13 +256,47 @@ async function fetchAllCoursePages(
     );
 
     if (recordCount !== total) {
-        throw new Error(
+        throw new InconsistentSnapshotError(
             `Incomplete course data: expected ${total} records but found ` +
             `${recordCount}`
         );
     }
 
     return pages;
+}
+
+async function fetchAllCoursePages(
+    authorization,
+    browserHeaders,
+    fetchPage = fetchCoursePage,
+    {
+        attempts = SNAPSHOT_ATTEMPTS,
+        retryDelayMs = SNAPSHOT_RETRY_DELAY_MS,
+        wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
+    } = {}
+) {
+    for (let attempt = 1; ; attempt += 1) {
+        try {
+            return await fetchCoursePagesOnce(
+                authorization,
+                browserHeaders,
+                fetchPage
+            );
+        } catch (error) {
+            if (
+                !(error instanceof InconsistentSnapshotError) ||
+                attempt >= attempts
+            ) {
+                throw error;
+            }
+
+            console.warn(
+                `[${timestamp()}] ${error.message}; course data changed ` +
+                `during the fetch, retrying (${attempt}/${attempts - 1})`
+            );
+            await wait(retryDelayMs);
+        }
+    }
 }
 
 function sanitizeCoursePages(pages) {
@@ -326,12 +374,14 @@ async function fetchAndWriteCourseData(
     {
         fetchPage = fetchCoursePage,
         outputPath = RAW_DATA_PATH,
+        retry,
     } = {}
 ) {
     const pages = await fetchAllCoursePages(
         authorization,
         browserHeaders,
-        fetchPage
+        fetchPage,
+        retry
     );
     const changed = await writeRawDataAtomically(
         serializeRawData(pages),

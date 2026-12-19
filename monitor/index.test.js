@@ -35,6 +35,8 @@ function createPage(page, total, resultCount, overrides = {}) {
     };
 }
 
+const noRetryDelay = { retryDelayMs: 0, wait: async () => {} };
+
 function createTemporaryFile(t, contents = 'existing data') {
     const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'course-monitor-'));
     const filePath = path.join(directory, 'raw-data.js');
@@ -122,10 +124,44 @@ test('validation rejects malformed and inconsistent pages', async () => {
 
     await assert.rejects(
         fetchAllCoursePages('Bearer token', {}, async (pageNumber) =>
-            createPage(pageNumber, pageNumber === 1 ? 150 : 151, pageNumber === 1 ? 100 : 50)
+            createPage(pageNumber, pageNumber === 1 ? 150 : 151, pageNumber === 1 ? 100 : 50),
+        noRetryDelay
         ),
         /inconsistent total/
     );
+});
+
+test('fetchAllCoursePages retries when the total changes mid-fetch', async () => {
+    let attempt = 0;
+    const fetchPage = async (pageNumber) => {
+        if (pageNumber === 1) attempt += 1;
+        // The first snapshot races a newly opened section; the second is stable.
+        const total = attempt === 1 && pageNumber === 2 ? 151 : 150;
+        return createPage(pageNumber, total, pageNumber === 1 ? 100 : 50);
+    };
+
+    const pages = await fetchAllCoursePages(
+        'Bearer token',
+        {},
+        fetchPage,
+        noRetryDelay
+    );
+
+    assert.equal(attempt, 2);
+    assert.equal(pages.length, 2);
+});
+
+test('fetchAllCoursePages does not retry non-consistency errors', async () => {
+    let calls = 0;
+
+    await assert.rejects(
+        fetchAllCoursePages('Bearer token', {}, async () => {
+            calls += 1;
+            throw new Error('Course-list page 1 returned HTTP 401');
+        }, noRetryDelay),
+        /HTTP 401/
+    );
+    assert.equal(calls, 1);
 });
 
 test('writeRawDataAtomically leaves identical content untouched', async (t) => {
@@ -151,6 +187,7 @@ test('incomplete fetches preserve the existing raw-data file', async (t) => {
         fetchAndWriteCourseData('Bearer token', {}, {
             fetchPage,
             outputPath: filePath,
+            retry: noRetryDelay,
         }),
         /expected 201 records but found 200/
     );
