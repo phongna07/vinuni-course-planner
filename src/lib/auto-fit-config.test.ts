@@ -63,7 +63,7 @@ test("migrates uniquely identifiable legacy titles", () => {
   assert.equal(normalized.migrated, true);
 });
 
-test("drops ambiguous legacy titles and zero-credit entries", () => {
+test("drops ambiguous legacy titles and keeps zero-credit entries", () => {
   const first = createCourse("COMP3040", "Computer Vision");
   const second = createCourse("COMP5030", "Computer Vision");
   const zero = createCourse("ZERO1000", "Zero Credit", "0.00");
@@ -75,8 +75,25 @@ test("drops ambiguous legacy titles and zero-credit entries", () => {
     [first, second, zero],
   );
 
+  assert.deepEqual(normalized.config.mandatoryCourseKeys, [
+    getAutoFitCourseKey(zero),
+  ]);
+  assert.equal(normalized.droppedEntries, 1);
+});
+
+test("drops entries whose sections have invalid credits", () => {
+  const invalid = createCourse("BAD1000", "Bad Credits", "TBA");
+  const normalized = normalizeAutoFitConfig(
+    {
+      version: 2,
+      mandatoryCourseKeys: [getAutoFitCourseKey(invalid)],
+      optionalCourseKeys: [],
+    },
+    [invalid],
+  );
+
   assert.deepEqual(normalized.config.mandatoryCourseKeys, []);
-  assert.equal(normalized.droppedEntries, 2);
+  assert.equal(normalized.droppedEntries, 1);
 });
 
 test("keeps mandatory keys exclusive and removes duplicate entries", () => {
@@ -112,4 +129,26 @@ test("clamps stored credit and combination settings", () => {
 
   assert.equal(normalized.config.maxCredits, 30);
   assert.equal(normalized.config.numCombinations, 1);
+});
+
+test("keeps a valid schedule preference and defaults invalid ones", () => {
+  const stored = {
+    version: 2,
+    mandatoryCourseKeys: [],
+    optionalCourseKeys: [],
+    maxCredits: 18,
+    numCombinations: 5,
+  };
+
+  assert.equal(
+    normalizeAutoFitConfig({ ...stored, preference: "days-off" }, []).config
+      .preference,
+    "days-off",
+  );
+  assert.equal(
+    normalizeAutoFitConfig({ ...stored, preference: "sleep-in" }, []).config
+      .preference,
+    "balanced",
+  );
+  assert.equal(normalizeAutoFitConfig(stored, []).config.preference, "balanced");
 });

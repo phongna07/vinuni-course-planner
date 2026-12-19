@@ -223,30 +223,144 @@ function toMinutes(hour: number, minute: number): number {
   return hour * 60 + minute;
 }
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+// JavaScript `getUTCDay()` index for each canonical weekday name.
+const UTC_WEEKDAY_INDEX: Record<string, number> = {
+  Sunday: 0,
+  Monday: 1,
+  Tuesday: 2,
+  Wednesday: 3,
+  Thursday: 4,
+  Friday: 5,
+  Saturday: 6,
+};
+
+/** Inclusive date range expressed as whole UTC day numbers. */
+export interface CourseDateRange {
+  start: number;
+  end: number;
+}
+
+export interface CourseMeeting {
+  day: string;
+  start: number; // minutes since midnight
+  end: number; // minutes since midnight
+}
+
+/** Pre-parsed timing data used for fast, repeated conflict checks. */
+export interface CourseTimeProfile {
+  meetings: CourseMeeting[];
+  dateRange: CourseDateRange | null;
+}
+
 /**
- * Check if two courses have conflicting schedules
+ * Parse a section date range such as "9/22/2026 to 12/29/2026".
+ * Returns null when the value is missing or malformed.
  */
-export function coursesConflict(course1: Course, course2: Course): boolean {
-  const slots1 = parseSchedule(course1);
-  const slots2 = parseSchedule(course2);
+export function parseCourseDateRange(dates: string): CourseDateRange | null {
+  const match = dates.match(
+    /(\d{1,2})\/(\d{1,2})\/(\d{4})\s*to\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/i,
+  );
+  if (!match) {
+    return null;
+  }
 
-  for (const slot1 of slots1) {
-    for (const slot2 of slots2) {
-      // Check same day
-      if (slot1.day === slot2.day) {
-        const start1 = toMinutes(slot1.startHour, slot1.startMinute);
-        const end1 = toMinutes(slot1.endHour, slot1.endMinute);
-        const start2 = toMinutes(slot2.startHour, slot2.startMinute);
-        const end2 = toMinutes(slot2.endHour, slot2.endMinute);
+  const [startMonth, startDay, startYear, endMonth, endDay, endYear] = match
+    .slice(1)
+    .map(Number);
+  const start = Date.UTC(startYear, startMonth - 1, startDay) / DAY_MS;
+  const end = Date.UTC(endYear, endMonth - 1, endDay) / DAY_MS;
 
-        if (timeRangesOverlap(start1, end1, start2, end2)) {
-          return true;
-        }
+  return Number.isFinite(start) && Number.isFinite(end) && start <= end
+    ? { start, end }
+    : null;
+}
+
+export function getCourseTimeProfile(course: Course): CourseTimeProfile {
+  return {
+    meetings: parseSchedule(course).map((slot) => ({
+      day: slot.day,
+      start: toMinutes(slot.startHour, slot.startMinute),
+      end: toMinutes(slot.endHour, slot.endMinute),
+    })),
+    dateRange: parseCourseDateRange(course.Dates),
+  };
+}
+
+/**
+ * Whether a weekday occurs on a date both sections are running. Unknown date
+ * ranges or weekday names are treated conservatively as overlapping.
+ */
+function dateRangesShareWeekday(
+  first: CourseDateRange | null,
+  second: CourseDateRange | null,
+  day: string,
+): boolean {
+  if (!first || !second) {
+    return true;
+  }
+
+  const start = Math.max(first.start, second.start);
+  const end = Math.min(first.end, second.end);
+  if (start > end) {
+    return false;
+  }
+
+  const weekday = UTC_WEEKDAY_INDEX[day];
+  if (weekday === undefined || end - start >= 6) {
+    return true;
+  }
+
+  for (let date = start; date <= end; date++) {
+    if (new Date(date * DAY_MS).getUTCDay() === weekday) {
+      return true;
+    }
+  }
+  return false;
+}
+
+/**
+ * Check whether two pre-parsed sections meet at the same time on a date when
+ * both are running.
+ */
+export function timeProfilesConflict(
+  first: CourseTimeProfile,
+  second: CourseTimeProfile,
+): boolean {
+  for (const meeting1 of first.meetings) {
+    for (const meeting2 of second.meetings) {
+      if (
+        meeting1.day === meeting2.day &&
+        timeRangesOverlap(
+          meeting1.start,
+          meeting1.end,
+          meeting2.start,
+          meeting2.end,
+        ) &&
+        dateRangesShareWeekday(
+          first.dateRange,
+          second.dateRange,
+          meeting1.day,
+        )
+      ) {
+        return true;
       }
     }
   }
 
   return false;
+}
+
+/**
+ * Check if two courses have conflicting schedules. Sections whose date ranges
+ * never share an occurrence of the overlapping weekday do not conflict.
+ */
+export function coursesConflict(course1: Course, course2: Course): boolean {
+  return timeProfilesConflict(
+    getCourseTimeProfile(course1),
+    getCourseTimeProfile(course2),
+  );
 }
 
 /**

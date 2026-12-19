@@ -21,7 +21,7 @@ import {
   X,
 } from "lucide-react";
 import { toast } from "sonner";
-import { useTranslations } from "next-intl";
+import { useFormatter, useTranslations } from "next-intl";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -48,13 +48,24 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 import { Separator } from "@/components/ui/separator";
 import { Spinner } from "@/components/ui/spinner";
 import { APP_CONFIG } from "@/config";
 import {
+  AUTO_FIT_PREFERENCES,
+  AutoFitCombination,
+  AutoFitPreference,
   AutoFitResult,
   AutoFitWorkerResponse,
   getAutoFitCourseKeys,
+  isAutoFitPreference,
 } from "@/lib/auto-fit-algorithm";
 import {
   DEFAULT_AUTO_FIT_CONFIG,
@@ -202,7 +213,21 @@ function CourseKeySelect({
   );
 }
 
-function CombinationCourseItem({ course }: { course: Course }) {
+const PREFERENCE_LABEL_KEYS = {
+  balanced: "preferenceBalanced",
+  compact: "preferenceCompact",
+  "days-off": "preferenceDaysOff",
+  "late-start": "preferenceLateStart",
+} as const satisfies Record<AutoFitPreference, string>;
+
+function CombinationCourseItem({
+  course,
+  alternatives,
+}: {
+  course: Course;
+  alternatives: string[];
+}) {
+  const t = useTranslations("AutoFit");
   const tCommon = useTranslations("Common");
   const tDays = useTranslations("Days");
 
@@ -224,6 +249,11 @@ function CombinationCourseItem({ course }: { course: Course }) {
               count: Number.parseFloat(course.Credits),
             })}
           </span>
+          {alternatives.length > 0 && (
+            <span className="text-[10px] text-muted-foreground">
+              {t("sameTimeSections", { sections: alternatives.join(", ") })}
+            </span>
+          )}
         </div>
         <p className="mt-0.5 line-clamp-1 text-xs font-medium">
           {course["Course Title"]}
@@ -249,6 +279,23 @@ function CombinationCourseItem({ course }: { course: Course }) {
   );
 }
 
+function CombinationMetrics({ combination }: { combination: AutoFitCombination }) {
+  const t = useTranslations("AutoFit");
+  const format = useFormatter();
+  const { campusDays, gapMinutes } = combination.metrics;
+
+  return (
+    <span className="text-xs text-muted-foreground">
+      {t("metricsSummary", {
+        days: t("campusDays", { count: campusDays }),
+        idle: t("idleTime", {
+          hours: format.number(gapMinutes / 60, { maximumFractionDigits: 1 }),
+        }),
+      })}
+    </span>
+  );
+}
+
 export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
   const t = useTranslations("AutoFit");
   const tCommon = useTranslations("Common");
@@ -259,6 +306,9 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
   );
   const [numCombinations, setNumCombinations] = useState(
     DEFAULT_AUTO_FIT_CONFIG.numCombinations,
+  );
+  const [preference, setPreference] = useState<AutoFitPreference>(
+    DEFAULT_AUTO_FIT_CONFIG.preference,
   );
   const [result, setResult] = useState<AutoFitResult | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
@@ -283,6 +333,7 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
       setOptionalCourseKeys(normalized.config.optionalCourseKeys);
       setMaxCredits(normalized.config.maxCredits);
       setNumCombinations(normalized.config.numCombinations);
+      setPreference(normalized.config.preference);
       localStorage.setItem(
         APP_CONFIG.storageKeys.autoFit,
         JSON.stringify(normalized.config),
@@ -321,6 +372,7 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
           optionalCourseKeys,
           maxCredits,
           numCombinations,
+          preference,
         }),
       );
     } catch (error) {
@@ -332,6 +384,7 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
     optionalCourseKeys,
     maxCredits,
     numCombinations,
+    preference,
   ]);
 
   useEffect(
@@ -441,6 +494,7 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
         optionalCourseKeys,
         maxCredits,
         numCombinations,
+        preference,
       },
     });
   }, [
@@ -450,6 +504,7 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
     maxCredits,
     numCombinations,
     optionalCourseKeys,
+    preference,
   ]);
 
   const handleApply = useCallback(
@@ -458,7 +513,7 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
       if (!combination) {
         return;
       }
-      onApply(combination);
+      onApply(combination.courses);
       setAppliedIndex(index);
     },
     [onApply, result],
@@ -570,6 +625,30 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
                 }}
               />
             </div>
+            <div className="space-y-2 sm:w-56">
+              <Label htmlFor="auto-fit-preference">{t("preference")}</Label>
+              <Select
+                value={preference}
+                disabled={isRunning || !isLoaded}
+                onValueChange={(value) => {
+                  if (isAutoFitPreference(value)) {
+                    setPreference(value);
+                    resetGeneratedState();
+                  }
+                }}
+              >
+                <SelectTrigger id="auto-fit-preference" className="w-full">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {AUTO_FIT_PREFERENCES.map((option) => (
+                    <SelectItem key={option} value={option}>
+                      {t(PREFERENCE_LABEL_KEYS[option])}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
             <Button
               onClick={handleAutoFit}
               disabled={
@@ -651,10 +730,12 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
               <div className="grid gap-4">
                 {result.combinations.map((combination, index) => {
                   const isApplied = appliedIndex === index;
-                  const totalCredits = calculateTotalCredits(combination);
+                  const totalCredits = calculateTotalCredits(
+                    combination.courses,
+                  );
                   return (
                     <div
-                      key={combination
+                      key={combination.courses
                         .map((course) => course.Section)
                         .sort()
                         .join("|")}
@@ -666,20 +747,21 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
                       )}
                     >
                       <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-                        <div className="flex items-center gap-2">
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                           <Badge variant={isApplied ? "default" : "secondary"}>
                             {t("option", { number: index + 1 })}
                           </Badge>
                           <span className="text-sm text-muted-foreground">
                             {t("optionSummary", {
                               courses: tCommon("courses", {
-                                count: combination.length,
+                                count: combination.courses.length,
                               }),
                               credits: tCommon("credits", {
                                 count: totalCredits,
                               }),
                             })}
                           </span>
+                          <CombinationMetrics combination={combination} />
                         </div>
                         <Button
                           size="sm"
@@ -701,14 +783,17 @@ export function AutoFitSection({ allCourses, onApply }: AutoFitSectionProps) {
                       </div>
                       <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_minmax(280px,420px)] md:items-start">
                         <div className="min-w-0 divide-y divide-border/50">
-                          {combination.map((course) => (
+                          {combination.courses.map((course) => (
                             <CombinationCourseItem
                               key={course.Section}
                               course={course}
+                              alternatives={
+                                combination.alternatives[course.Section] ?? []
+                              }
                             />
                           ))}
                         </div>
-                        <MiniWeeklyCalendar courses={combination} />
+                        <MiniWeeklyCalendar courses={combination.courses} />
                       </div>
                     </div>
                   );

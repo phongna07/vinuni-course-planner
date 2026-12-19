@@ -5,6 +5,7 @@ import { Course, DayOfWeek } from "@/types/course";
 import {
   autoFitSchedule,
   getAutoFitCourseKey,
+  getAutoFitCourseKeys,
 } from "./auto-fit-algorithm";
 import { coursesConflict } from "./schedule-utils";
 
@@ -16,6 +17,7 @@ interface CourseOptions {
   time?: string;
   credits?: string;
   dates?: string;
+  schedule?: Course["Schedule"];
 }
 
 function createCourse({
@@ -26,6 +28,7 @@ function createCourse({
   time = "9:00AM to 10:00AM",
   credits = "3.00",
   dates = "9/1/2026 to 12/1/2026",
+  schedule,
 }: CourseOptions): Course {
   return {
     Course: code,
@@ -35,7 +38,7 @@ function createCourse({
     Credits: credits,
     Instructor: "Test Instructor",
     "Delivery Method": "Classroom",
-    Schedule: [{ day, time }],
+    Schedule: schedule ?? [{ day, time }],
   };
 }
 
@@ -75,7 +78,7 @@ test("groups identical titles with different course codes independently", () => 
 
   assert.equal(result.status, "optimal");
   assert.deepEqual(
-    result.combinations[0].map((course) => course.Course).sort(),
+    result.combinations[0].courses.map((course) => course.Course).sort(),
     ["COMP3040", "COMP5030"],
   );
 });
@@ -91,10 +94,10 @@ test("chooses exactly one section for each mandatory identity", () => {
   const result = solve([first, second], [first], []);
 
   assert.ok(result.combinations.length > 0);
-  assert.ok(result.combinations.every((combination) => combination.length === 1));
+  assert.ok(result.combinations.every((combination) => combination.courses.length === 1));
 });
 
-test("treats overlapping weekly meetings as conflicts regardless of Dates", () => {
+test("allows overlapping weekly meetings when date ranges never overlap", () => {
   const first = createCourse({
     code: "FIRST",
     dates: "1/1/2026 to 2/1/2026",
@@ -104,8 +107,47 @@ test("treats overlapping weekly meetings as conflicts regardless of Dates", () =
     dates: "10/1/2026 to 11/1/2026",
   });
 
-  assert.equal(coursesConflict(first, second), true);
-  assert.equal(solve([first, second], [first, second], []).status, "infeasible");
+  assert.equal(coursesConflict(first, second), false);
+  const result = solve([first, second], [first, second], []);
+  assert.equal(result.status, "optimal");
+  assert.equal(result.combinations[0].courses.length, 2);
+});
+
+test("keeps weekly conflicts when date ranges overlap or cannot be parsed", () => {
+  const first = createCourse({
+    code: "FIRST",
+    dates: "9/1/2026 to 10/15/2026",
+  });
+  const overlapping = createCourse({
+    code: "SECOND",
+    dates: "10/1/2026 to 12/1/2026",
+  });
+  const unknown = createCourse({ code: "THIRD", dates: "TBA" });
+
+  assert.equal(coursesConflict(first, overlapping), true);
+  assert.equal(coursesConflict(first, unknown), true);
+});
+
+test("ignores shared dates that never fall on the overlapping weekday", () => {
+  // 1/16/2027 is a Saturday; the second section runs Sunday to Friday only.
+  const saturdayEvent = createCourse({
+    code: "EVENT",
+    day: "Saturday",
+    dates: "1/16/2027 to 1/16/2027",
+  });
+  const weekdayOnly = createCourse({
+    code: "WEEK",
+    day: "Saturday",
+    dates: "1/17/2027 to 1/22/2027",
+  });
+  const sameSaturday = createCourse({
+    code: "SAME",
+    day: "Saturday",
+    dates: "1/10/2027 to 1/20/2027",
+  });
+
+  assert.equal(coursesConflict(saturdayEvent, weekdayOnly), false);
+  assert.equal(coursesConflict(saturdayEvent, sameSaturday), true);
 });
 
 test("allows adjacent weekly time ranges", () => {
@@ -117,7 +159,7 @@ test("allows adjacent weekly time ranges", () => {
 
   const result = solve([first, second], [first, second], []);
   assert.equal(result.status, "optimal");
-  assert.equal(result.combinations[0].length, 2);
+  assert.equal(result.combinations[0].courses.length, 2);
 });
 
 test("explores mandatory section choices to maximize optional courses", () => {
@@ -143,7 +185,7 @@ test("explores mandatory section choices to maximize optional courses", () => {
   assert.equal(result.bestOptionalCount, 2);
   assert.ok(
     result.combinations.every((combination) =>
-      combination.some((course) => course.Section === "MAND-B"),
+      combination.courses.some((course) => course.Section === "MAND-B"),
     ),
   );
 });
@@ -164,7 +206,7 @@ test("avoids the greedy trap where one optional blocks two compatible options", 
 
   assert.equal(result.bestOptionalCount, 2);
   assert.deepEqual(
-    result.combinations[0].map((course) => course.Course).sort(),
+    result.combinations[0].courses.map((course) => course.Course).sort(),
     ["EARLY", "LATE"],
   );
 });
@@ -187,12 +229,12 @@ test("maximizes optional count rather than credits", () => {
 
   assert.equal(result.bestOptionalCount, 2);
   assert.deepEqual(
-    result.combinations[0].map((course) => course.Course).sort(),
+    result.combinations[0].courses.map((course) => course.Course).sort(),
     ["LOW1", "LOW2"],
   );
 });
 
-test("enforces the credit cap and excludes zero-credit sections", () => {
+test("enforces the credit cap and schedules zero-credit sections", () => {
   const required = createCourse({ code: "REQ", credits: "4.00" });
   const tooMuch = createCourse({
     code: "TOO",
@@ -211,11 +253,27 @@ test("enforces the credit cap and excludes zero-credit sections", () => {
     [tooMuch, zero],
     { maxCredits: 6 },
   );
-  assert.equal(result.bestOptionalCount, 0);
-  assert.deepEqual(result.combinations[0].map((course) => course.Course), ["REQ"]);
+  assert.equal(result.bestOptionalCount, 1);
+  assert.deepEqual(
+    result.combinations[0].courses.map((course) => course.Course),
+    ["REQ", "ZERO"],
+  );
 
   const zeroMandatory = solve([zero], [zero], []);
-  assert.equal(zeroMandatory.status, "infeasible");
+  assert.equal(zeroMandatory.status, "optimal");
+  assert.deepEqual(
+    zeroMandatory.combinations[0].courses.map((course) => course.Course),
+    ["ZERO"],
+  );
+  assert.deepEqual(getAutoFitCourseKeys([zero]), [getAutoFitCourseKey(zero)]);
+});
+
+test("excludes sections with invalid or negative credits", () => {
+  const negative = createCourse({ code: "NEG", credits: "-1.00" });
+  const invalid = createCourse({ code: "BAD", credits: "TBA" });
+
+  assert.deepEqual(getAutoFitCourseKeys([negative, invalid]), []);
+  assert.equal(solve([negative], [negative], []).status, "infeasible");
 });
 
 test("forward checking rejects assignments that empty a mandatory domain", () => {
@@ -235,7 +293,7 @@ test("forward checking rejects assignments that empty a mandatory domain", () =>
   assert.equal(result.status, "optimal");
   assert.ok(
     result.combinations.every((combination) =>
-      combination.some((course) => course.Section === "FIRST-A"),
+      combination.courses.some((course) => course.Section === "FIRST-A"),
     ),
   );
 });
@@ -282,9 +340,9 @@ test("returns applicable best-so-far schedules when the node cap is reached", ()
   assert.ok(limited.combinations.length > 0);
   assert.ok(
     limited.combinations.every((combination) =>
-      combination.every(
+      combination.courses.every(
         (course, index) =>
-          !combination
+          !combination.courses
             .slice(index + 1)
             .some((other) => coursesConflict(course, other)),
       ),
@@ -320,11 +378,11 @@ test("returns only unique optimal combinations and respects the result count", (
   assert.equal(result.status, "optimal");
   assert.equal(result.bestOptionalCount, 2);
   assert.equal(result.combinations.length, 3);
-  assert.ok(result.combinations.every((combination) => combination.length === 2));
+  assert.ok(result.combinations.every((combination) => combination.courses.length === 2));
   assert.equal(
     new Set(
       result.combinations.map((combination) =>
-        combination.map((course) => course.Section).sort().join("|"),
+        combination.courses.map((course) => course.Section).sort().join("|"),
       ),
     ).size,
     3,
@@ -382,7 +440,7 @@ test("normalizes duplicate keys, list overlap, result count, and invalid credits
 
   assert.equal(result.status, "optimal");
   assert.equal(result.bestOptionalCount, 0);
-  assert.equal(result.combinations[0].length, 1);
+  assert.equal(result.combinations[0].courses.length, 1);
 
   const invalid = autoFitSchedule({
     allCourses: [course],
@@ -391,4 +449,219 @@ test("normalizes duplicate keys, list overlap, result count, and invalid credits
     maxCredits: Number.NaN,
   });
   assert.equal(invalid.status, "infeasible");
+});
+
+test("collapses sections with identical meetings into one choice with alternatives", () => {
+  const sectionA = createCourse({ code: "SAME", section: "SAME-A" });
+  const sectionB = createCourse({ code: "SAME", section: "SAME-B" });
+  const sectionC = createCourse({
+    code: "SAME",
+    section: "SAME-C",
+    day: "Tuesday",
+  });
+
+  const result = solve([sectionC, sectionB, sectionA], [sectionA], []);
+
+  assert.equal(result.combinations.length, 2);
+  const monday = result.combinations.find(
+    (combination) => combination.courses[0].Section === "SAME-A",
+  );
+  assert.ok(monday);
+  assert.deepEqual(monday.alternatives, { "SAME-A": ["SAME-B"] });
+  assert.ok(
+    result.combinations.every(
+      (combination) => combination.courses[0].Section !== "SAME-B",
+    ),
+  );
+});
+
+test("ranks schedules with fewer campus days and gaps first", () => {
+  const anchor = createCourse({
+    code: "ANCHOR",
+    day: "Monday",
+    time: "9:00AM to 10:00AM",
+  });
+  const spread = createCourse({
+    code: "SECOND",
+    section: "SECOND-FRI",
+    day: "Friday",
+    time: "9:00AM to 10:00AM",
+  });
+  const gapped = createCourse({
+    code: "SECOND",
+    section: "SECOND-GAP",
+    day: "Monday",
+    time: "3:00PM to 4:00PM",
+  });
+  const compact = createCourse({
+    code: "SECOND",
+    section: "SECOND-NEXT",
+    day: "Monday",
+    time: "10:00AM to 11:00AM",
+  });
+
+  const result = solve(
+    [anchor, spread, gapped, compact],
+    [anchor, spread],
+    [],
+  );
+
+  assert.deepEqual(
+    result.combinations.map(
+      (combination) =>
+        combination.courses.find((course) => course.Course === "SECOND")!
+          .Section,
+    ),
+    ["SECOND-NEXT", "SECOND-FRI", "SECOND-GAP"],
+  );
+  assert.deepEqual(result.combinations[0].metrics, {
+    credits: 6,
+    campusDays: 1,
+    weekendDays: 0,
+    gapMinutes: 0,
+    earlyMinutes: 0,
+    lateMinutes: 0,
+  });
+  assert.equal(result.combinations[1].metrics.campusDays, 2);
+  assert.equal(result.combinations[2].metrics.gapMinutes, 300);
+});
+
+test("applies the selected schedule preference", () => {
+  const anchor = createCourse({
+    code: "ANCHOR",
+    day: "Monday",
+    time: "9:00AM to 10:00AM",
+  });
+  const sameDayLate = createCourse({
+    code: "SECOND",
+    section: "SECOND-LATE",
+    day: "Monday",
+    time: "4:00PM to 5:00PM",
+  });
+  const earlyOtherDay = createCourse({
+    code: "SECOND",
+    section: "SECOND-EARLY",
+    day: "Tuesday",
+    time: "7:00AM to 8:00AM",
+  });
+  const otherDay = createCourse({
+    code: "SECOND",
+    section: "SECOND-TUE",
+    day: "Tuesday",
+    time: "9:00AM to 10:00AM",
+  });
+  const courses = [anchor, sameDayLate, earlyOtherDay, otherDay];
+  const firstSection = (preference: "compact" | "days-off" | "late-start") =>
+    solve(courses, [anchor, otherDay], [], {
+      preference,
+    }).combinations[0].courses.find((course) => course.Course === "SECOND")!
+      .Section;
+
+  assert.equal(firstSection("compact"), "SECOND-TUE");
+  assert.equal(firstSection("days-off"), "SECOND-LATE");
+  assert.equal(firstSection("late-start"), "SECOND-TUE");
+});
+
+test("prefers more credits among schedules with the same optional count", () => {
+  const small = createCourse({ code: "SMALL", credits: "2.00" });
+  const large = createCourse({ code: "LARGE", credits: "4.00" });
+
+  const result = solve([small, large], [], [small, large]);
+
+  assert.equal(result.bestOptionalCount, 1);
+  assert.deepEqual(
+    result.combinations.map((combination) => combination.courses[0].Course),
+    ["LARGE", "SMALL"],
+  );
+});
+
+test("prefers results that differ in at least two course choices", () => {
+  const times: Record<string, string> = {
+    FIRST: "9:00AM to 10:00AM",
+    SECOND: "10:00AM to 11:00AM",
+    THIRD: "11:00AM to 12:00PM",
+  };
+  const courses = Object.entries(times).flatMap(([code, time]) => [
+    createCourse({ code, section: `${code}-A`, time }),
+    createCourse({ code, section: `${code}-B`, day: "Tuesday", time }),
+  ]);
+  const mandatory = courses.filter((course) => course.Section.endsWith("-A"));
+
+  const result = solve(courses, mandatory, [], { numCombinations: 2 });
+
+  assert.equal(result.combinations.length, 2);
+  const [first, second] = result.combinations.map((combination) =>
+    combination.courses.map((course) => course.Section),
+  );
+  const differing = first.filter((section) => !second.includes(section));
+  assert.ok(differing.length >= 2, `only ${differing.length} course differs`);
+});
+
+test("ranks all optimal schedules, not only the first ones found", () => {
+  const courses: Course[] = [];
+  const days: DayOfWeek[] = ["Monday", "Tuesday", "Wednesday", "Thursday"];
+  for (const code of ["A", "B", "C"]) {
+    days.forEach((day, index) =>
+      courses.push(
+        createCourse({
+          code,
+          section: `${code}-${index}`,
+          day,
+          time:
+            code === "A"
+              ? "9:00AM to 10:00AM"
+              : code === "B"
+                ? "10:00AM to 11:00AM"
+                : "11:00AM to 12:00PM",
+        }),
+      ),
+    );
+  }
+  const mandatory = ["A", "B", "C"].map(
+    (code) => courses.find((course) => course.Course === code)!,
+  );
+
+  const result = solve(courses, mandatory, [], { numCombinations: 1 });
+
+  assert.equal(result.combinations[0].metrics.campusDays, 1);
+  assert.equal(result.combinations[0].metrics.gapMinutes, 0);
+});
+
+test("stops ranking at the node budget and still returns valid schedules", () => {
+  const first = createCourse({ code: "FIRST", section: "FIRST-A" });
+  const second = createCourse({
+    code: "SECOND",
+    section: "SECOND-A",
+    day: "Tuesday",
+  });
+
+  const result = solve([first, second], [first], [second], {
+    maxRankingNodes: 0,
+  });
+
+  assert.equal(result.status, "optimal");
+  assert.equal(result.bestOptionalCount, 1);
+  assert.equal(result.combinations.length, 1);
+  assert.equal(result.combinations[0].courses.length, 2);
+});
+
+test("scores sections that span several meetings on the same day", () => {
+  const split = createCourse({
+    code: "SPLIT",
+    schedule: [
+      { day: "Monday", time: "8:00AM to 9:00AM" },
+      { day: "Monday", time: "5:00PM to 6:00PM" },
+    ],
+  });
+
+  const result = solve([split], [split], []);
+
+  assert.deepEqual(result.combinations[0].metrics, {
+    credits: 3,
+    campusDays: 1,
+    weekendDays: 0,
+    gapMinutes: 480,
+    earlyMinutes: 60,
+    lateMinutes: 60,
+  });
 });

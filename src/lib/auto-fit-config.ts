@@ -1,7 +1,11 @@
 import { Course } from "@/types/course";
 import {
   AutoFitCourseKey,
+  AutoFitPreference,
+  DEFAULT_AUTO_FIT_PREFERENCE,
   getAutoFitCourseKey,
+  getAutoFitCourseKeys,
+  isAutoFitPreference,
 } from "@/lib/auto-fit-algorithm";
 
 export const DEFAULT_AUTO_FIT_CONFIG: StoredAutoFitConfigV2 = {
@@ -10,6 +14,7 @@ export const DEFAULT_AUTO_FIT_CONFIG: StoredAutoFitConfigV2 = {
   optionalCourseKeys: [],
   maxCredits: 18,
   numCombinations: 5,
+  preference: DEFAULT_AUTO_FIT_PREFERENCE,
 };
 
 export interface StoredAutoFitConfigV2 {
@@ -18,6 +23,7 @@ export interface StoredAutoFitConfigV2 {
   optionalCourseKeys: AutoFitCourseKey[];
   maxCredits: number;
   numCombinations: number;
+  preference: AutoFitPreference;
 }
 
 interface LegacyAutoFitConfig {
@@ -55,13 +61,6 @@ function clampSetting(
   return Math.min(maximum, Math.max(minimum, Math.trunc(value)));
 }
 
-function positiveCreditCourses(courses: Course[]): Course[] {
-  return courses.filter((course) => {
-    const credits = Number.parseFloat(course.Credits);
-    return Number.isFinite(credits) && credits > 0;
-  });
-}
-
 function normalizeKeys(
   values: string[],
   validKeys: Set<string>,
@@ -87,8 +86,7 @@ export function normalizeAutoFitConfig(
   stored: unknown,
   allCourses: Course[],
 ): NormalizedAutoFitConfig {
-  const courses = positiveCreditCourses(allCourses);
-  const validKeys = new Set(courses.map(getAutoFitCourseKey));
+  const validKeys = new Set(getAutoFitCourseKeys(allCourses));
   const record = isRecord(stored) ? stored : {};
   const isVersionTwo = record.version === 2;
   let droppedEntries = 0;
@@ -101,7 +99,10 @@ export function normalizeAutoFitConfig(
   } else {
     const legacy = record as LegacyAutoFitConfig;
     const keysByTitle = new Map<string, Set<string>>();
-    for (const course of courses) {
+    for (const course of allCourses) {
+      if (!validKeys.has(getAutoFitCourseKey(course))) {
+        continue;
+      }
       const titleKeys = keysByTitle.get(course["Course Title"]) ?? new Set();
       titleKeys.add(getAutoFitCourseKey(course));
       keysByTitle.set(course["Course Title"], titleKeys);
@@ -150,6 +151,9 @@ export function normalizeAutoFitConfig(
         1,
         50,
       ),
+      preference: isAutoFitPreference(record.preference)
+        ? record.preference
+        : DEFAULT_AUTO_FIT_CONFIG.preference,
     },
     droppedEntries,
     migrated: !isVersionTwo,
