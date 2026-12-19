@@ -223,8 +223,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69315f3f3164826b39d4",
@@ -2769,6 +2767,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -2785,7 +2786,6 @@ export const TABLES = [
               "_id": "6adb440d49a00d2cc4d0d8ee"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -3004,8 +3004,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69462cf3fdcc91e0f548",
@@ -5550,6 +5548,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -5566,7 +5567,6 @@ export const TABLES = [
               "_id": "6adb4430ba9bbfdb30d999bd"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -5785,8 +5785,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc695a2cf3fdcc91e0f55e",
@@ -8331,6 +8329,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -8347,7 +8348,6 @@ export const TABLES = [
               "_id": "6adb446ad85003b4c9e465e2"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -8566,8 +8566,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc696fc2fca4918fe5ba58",
@@ -11112,6 +11110,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -11128,7 +11129,6 @@ export const TABLES = [
               "_id": "6adb449648c3649390cf0439"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -11347,8 +11347,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6982ace0350322feaa84",
@@ -13483,6 +13481,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -13499,7 +13500,6 @@ export const TABLES = [
               "_id": "6adb458248c3649390cf043a"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -13718,8 +13718,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6996490eb7efa4ee283d",
@@ -16264,6 +16262,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -16280,7 +16281,6 @@ export const TABLES = [
               "_id": "6adb462049a00d2cc4d0d8ef"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -16499,9 +16499,10 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "listLopHpKn": [],
           "lopHpHcList": [],
           "nhanSuList": [],
-          "listLopHpKn": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -16518,7 +16519,6 @@ export const TABLES = [
               "_id": "6adb4664ba9bbfdb30d999be"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -16737,8 +16737,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69cb2cf3fdcc91e0f5b7",
@@ -19283,6 +19281,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -19299,7 +19300,6 @@ export const TABLES = [
               "_id": "6adb469ed85003b4c9e465e3"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -19518,8 +19518,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69db490eb7efa4ee2861",
@@ -22064,6 +22062,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -22080,7 +22081,6 @@ export const TABLES = [
               "_id": "6adb46f448c3649390cf043b"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -22299,8 +22299,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69eb490eb7efa4ee2870",
@@ -24845,6 +24843,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -24861,7 +24862,6 @@ export const TABLES = [
               "_id": "6adb471340d5b9c307ca267f"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -25080,8 +25080,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69d12cf3fdcc91e0f5bc",
@@ -27626,6 +27624,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -27642,7 +27643,6 @@ export const TABLES = [
               "_id": "6adb474148c3649390cf043c"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -27861,8 +27861,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69e6490eb7efa4ee2868",
@@ -30407,6 +30405,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -30423,7 +30424,6 @@ export const TABLES = [
               "_id": "6adb475f40d5b9c307ca2680"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -30642,8 +30642,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69faace0350322feaad5",
@@ -33188,6 +33186,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -33204,7 +33205,6 @@ export const TABLES = [
               "_id": "6adb47f749a00d2cc4d0d8f0"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -33423,8 +33423,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6a25ace0350322feaae0",
@@ -35969,6 +35967,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -35985,7 +35986,6 @@ export const TABLES = [
               "_id": "6adb487ad85003b4c9e465e4"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -36204,8 +36204,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69902cf3fdcc91e0f598",
@@ -38750,6 +38748,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -38766,7 +38767,6 @@ export const TABLES = [
               "_id": "6adb48ae49a00d2cc4d0d8f1"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -38985,8 +38985,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6981c2fca4918fe5ba70",
@@ -41531,6 +41529,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -41547,7 +41548,6 @@ export const TABLES = [
               "_id": "6adb48e0ba9bbfdb30d999bf"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -41766,8 +41766,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6973ace0350322feaa68",
@@ -44312,6 +44310,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -44328,7 +44329,6 @@ export const TABLES = [
               "_id": "6adb4911d85003b4c9e465e5"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -44547,8 +44547,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69622bd663a005202a5c",
@@ -47093,6 +47091,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -47109,7 +47110,6 @@ export const TABLES = [
               "_id": "6adb496348c3649390cf043d"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -47328,8 +47328,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc694f5f3f3164826b39ea",
@@ -49874,6 +49872,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -49890,7 +49891,6 @@ export const TABLES = [
               "_id": "6adb493dd85003b4c9e465e6"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -49956,8 +49956,8 @@ export const TABLES = [
           "maHocPhan": "FAID1010",
           "soThuTuNhom": null,
           "soThuTuLop": "34",
-          "siSo": 19,
-          "fullAt": null,
+          "siSo": 20,
+          "fullAt": "2026-12-19T06:50:09.351Z",
           "siSoKeHoach": null,
           "siSoToiDa": 20,
           "trangThaiDuyetGiangDay": "Chưa có đăng ký",
@@ -50013,12 +50013,12 @@ export const TABLES = [
           "dataPartitionCode": null,
           "createdById": "96fd79ef-e768-4aab-8fb3-626f284642be",
           "createdByUsername": "linh.nt5@vinuni.edu.vn",
-          "updatedById": "080de17c-a2de-410e-b9f9-61b1a86acd0f",
-          "updatedByUsername": "26linh.bk@vinuni.edu.vn",
+          "updatedById": "96fd79ef-e768-4aab-8fb3-626f284642be",
+          "updatedByUsername": "linh.nt5@vinuni.edu.vn",
           "deletedById": null,
           "deletedByUsername": null,
           "createdAt": "2026-10-23T11:24:20.606Z",
-          "updatedAt": "2026-12-19T05:46:46.475Z",
+          "updatedAt": "2026-12-19T06:50:09.357Z",
           "lopHanhChinhId": null,
           "dotHuyId": null,
           "dotDangKyNhuCauId": null,
@@ -50109,8 +50109,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69415f3f3164826b39d6",
@@ -52655,6 +52653,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -52671,7 +52672,6 @@ export const TABLES = [
               "_id": "6adb499d40d5b9c307ca2681"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -52890,8 +52890,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc692f2cf3fdcc91e0f52a",
@@ -55436,6 +55434,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -55452,7 +55453,6 @@ export const TABLES = [
               "_id": "6adb49c6e0a0a2694b14af48"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -55518,7 +55518,7 @@ export const TABLES = [
           "maHocPhan": "FAID1010",
           "soThuTuNhom": null,
           "soThuTuLop": "36",
-          "siSo": 3,
+          "siSo": 4,
           "fullAt": null,
           "siSoKeHoach": null,
           "siSoToiDa": 20,
@@ -55575,12 +55575,12 @@ export const TABLES = [
           "dataPartitionCode": null,
           "createdById": "96fd79ef-e768-4aab-8fb3-626f284642be",
           "createdByUsername": "linh.nt5@vinuni.edu.vn",
-          "updatedById": "227f9d4a-8efb-446e-8f97-bc691b125a69",
-          "updatedByUsername": "23son.lmt@vinuni.edu.vn",
+          "updatedById": "96fd79ef-e768-4aab-8fb3-626f284642be",
+          "updatedByUsername": "linh.nt5@vinuni.edu.vn",
           "deletedById": null,
           "deletedByUsername": null,
           "createdAt": "2026-10-23T11:24:20.632Z",
-          "updatedAt": "2026-12-19T05:38:04.595Z",
+          "updatedAt": "2026-12-19T06:58:56.012Z",
           "lopHanhChinhId": null,
           "dotHuyId": null,
           "dotDangKyNhuCauId": null,
@@ -55671,8 +55671,6 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "lopHpHcList": [],
-          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc691d490eb7efa4ee27b6",
@@ -58217,6 +58215,9 @@ export const TABLES = [
               }
             }
           ],
+          "lopHpHcList": [],
+          "nhanSuList": [],
+          "children": [],
           "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
@@ -58233,7 +58234,6 @@ export const TABLES = [
               "_id": "6adb49ec48c3649390cf043e"
             }
           ],
-          "children": [],
           "soLuongWaitlist": 0
         }
       ]
