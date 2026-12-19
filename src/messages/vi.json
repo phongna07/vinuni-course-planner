@@ -20,7 +20,7 @@
   "Home": {
     "termName": "Học kỳ Xuân 2027",
     "noticeTitle": "Lưu ý về dữ liệu môn học:",
-    "notice": "Dữ liệu môn học thay đổi lần cuối vào {lastUpdated} (giờ Việt Nam). Ngày này chỉ thay đổi khi thông tin môn học thay đổi, không phải mỗi lần chúng tôi kiểm tra VinUniDigi. Lịch học có thể thay đổi bất cứ lúc nào. Bạn nên kiểm tra lại thông tin môn học trên VinUniDigi trước khi hoàn tất đăng ký.",
+    "notice": "Dữ liệu môn học thay đổi lần cuối vào {lastUpdated} (giờ Việt Nam). Lịch học có thể thay đổi bất cứ lúc nào. Bạn nên kiểm tra lại thông tin môn học trên VinUniDigi trước khi hoàn tất đăng ký.",
     "curriculumTitle": "Hãy kiểm tra chương trình đào tạo trước:",
     "curriculumNotice": "Academic Catalogs chính thức của VinUni có file PDF chương trình đào tạo của tất cả các ngành. Hãy xem lại lộ trình học của ngành bạn tại đây trước khi chọn môn.",
     "curriculumLink": "Mở Academic Catalogs",
