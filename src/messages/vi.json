@@ -123,15 +123,46 @@
     "scanQr": "Quét mã QR bằng ứng dụng ngân hàng để chuyển khoản.",
     "optional": "Việc ủng hộ dự án hoàn toàn tự nguyện và không mở khóa thêm tính năng nào. Cảm ơn bạn đã góp phần duy trì dự án."
   },
-  "ViewList": {
-    "button": "Xem danh sách",
-    "addCourses": "Thêm môn học để xem danh sách",
-    "tooltip": "Xem danh sách môn học dưới dạng văn bản",
-    "title": "Danh sách môn học",
-    "description": "Các môn bạn đã chọn ở dạng văn bản. Bạn có thể sao chép và dán danh sách này ở bất cứ đâu.",
+  "ImportExport": {
+    "button": "Nhập / Xuất",
+    "tooltip": "Nhập hoặc xuất danh sách môn học dưới dạng tệp .txt",
+    "title": "Nhập / Xuất danh sách môn học",
+    "description": "Sao chép hoặc tải xuống các môn đã chọn dưới dạng văn bản, hoặc nhập danh sách từ tệp .txt.",
+    "exportTab": "Xuất",
+    "importTab": "Nhập",
+    "exportDescription": "Các môn bạn đã chọn ở dạng văn bản. Bạn có thể sao chép và dán danh sách này ở bất cứ đâu hoặc lưu thành tệp .txt.",
     "empty": "Chưa chọn môn học",
     "copied": "Đã sao chép!",
-    "copy": "Sao chép"
+    "copy": "Sao chép",
+    "copyFailed": "Không thể sao chép vào bộ nhớ tạm.",
+    "download": "Tải tệp .txt",
+    "importDescription": "Chọn tệp .txt có mỗi dòng là một môn học. Các môn hợp lệ sẽ được thêm vào danh sách hiện tại; các dòng không hợp lệ sẽ được báo lỗi và bỏ qua.",
+    "formatLabel": "Định dạng mong đợi",
+    "formatExample": "Course Title - COURSECODE - SECTION",
+    "chooseFile": "Chọn tệp .txt",
+    "fileErrorTitle": "Không thể nhập tệp này",
+    "importedTitle": "Đã thêm {count} môn vào danh sách của bạn",
+    "nothingImportedTitle": "Không có môn nào được thêm",
+    "skippedTitle": "Đã bỏ qua {count} dòng không hợp lệ",
+    "lineError": "Dòng {line}: {message}",
+    "toastImported": "Đã nhập {count} môn học",
+    "toastSkipped": "Đã bỏ qua {count} dòng không hợp lệ.",
+    "toastNothingImported": "Không tìm thấy môn học hợp lệ nào trong tệp",
+    "fileErrors": {
+      "invalidFileType": "Vui lòng chọn tệp văn bản thuần (.txt).",
+      "fileTooLarge": "Tệp lớn hơn {maxKb} KB.",
+      "notText": "Tệp không phải văn bản UTF-8 hợp lệ.",
+      "emptyFile": "Tệp trống."
+    },
+    "lineErrors": {
+      "invalidFormat": "Cần đúng định dạng “Tên môn - Mã môn - Lớp học phần”.",
+      "sectionNotFound": "Lớp học phần {section} không có trong danh mục môn học hiện tại.",
+      "courseMismatch": "Lớp học phần {section} thuộc môn {actualCourse}, không phải {course}.",
+      "titleMismatch": "Tên môn không khớp với danh mục của lớp học phần {section}.",
+      "alreadySelected": "Lớp học phần {section} đã có trong danh sách của bạn.",
+      "duplicateLine": "Lớp học phần {section} xuất hiện nhiều lần trong tệp.",
+      "courseAlreadySelected": "Bạn đã chọn một lớp học phần khác của môn {course}."
+    }
   },
   "ExportCalendar": {
     "button": "Xuất tệp lịch (.ics)",

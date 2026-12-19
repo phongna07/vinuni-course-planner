@@ -123,15 +123,46 @@
     "scanQr": "Scan the QR code with your banking app to make a transfer.",
     "optional": "Supporting the project is entirely optional and does not unlock any additional features. Thank you for helping keep it available."
   },
-  "ViewList": {
-    "button": "View List",
-    "addCourses": "Add courses to view list",
-    "tooltip": "View course list as text",
-    "title": "Course List",
-    "description": "Your selected courses in text format. Copy and paste this list anywhere.",
+  "ImportExport": {
+    "button": "Import / Export",
+    "tooltip": "Import or export your course list as a .txt file",
+    "title": "Import / Export Course List",
+    "description": "Copy or download your selected courses as text, or import a list from a .txt file.",
+    "exportTab": "Export",
+    "importTab": "Import",
+    "exportDescription": "Your selected courses in text format. Copy and paste this list anywhere or save it as a .txt file.",
     "empty": "No courses selected",
     "copied": "Copied!",
-    "copy": "Copy to Clipboard"
+    "copy": "Copy to Clipboard",
+    "copyFailed": "Could not copy to the clipboard.",
+    "download": "Download .txt",
+    "importDescription": "Choose a .txt file with one course per line. Valid courses are added to your current selection; invalid lines are reported and skipped.",
+    "formatLabel": "Expected format",
+    "formatExample": "Course Title - COURSECODE - SECTION",
+    "chooseFile": "Choose .txt file",
+    "fileErrorTitle": "Could not import this file",
+    "importedTitle": "{count, plural, one {Added # course} other {Added # courses}} to your selection",
+    "nothingImportedTitle": "No courses were added",
+    "skippedTitle": "{count, plural, one {Skipped # invalid line} other {Skipped # invalid lines}}",
+    "lineError": "Line {line}: {message}",
+    "toastImported": "{count, plural, one {Imported # course} other {Imported # courses}}",
+    "toastSkipped": "{count, plural, one {# invalid line was skipped.} other {# invalid lines were skipped.}}",
+    "toastNothingImported": "No valid courses found in the file",
+    "fileErrors": {
+      "invalidFileType": "Please choose a plain text (.txt) file.",
+      "fileTooLarge": "The file is larger than {maxKb} KB.",
+      "notText": "The file is not readable UTF-8 text.",
+      "emptyFile": "The file is empty."
+    },
+    "lineErrors": {
+      "invalidFormat": "Expected “Course Title - Course Code - Section”.",
+      "sectionNotFound": "Section {section} is not in the current course catalog.",
+      "courseMismatch": "Section {section} belongs to {actualCourse}, not {course}.",
+      "titleMismatch": "The course title does not match the catalog for section {section}.",
+      "alreadySelected": "Section {section} is already in your selection.",
+      "duplicateLine": "Section {section} appears more than once in the file.",
+      "courseAlreadySelected": "Another section of {course} is already selected."
+    }
   },
   "ExportCalendar": {
     "button": "Export calendar file (.ics)",

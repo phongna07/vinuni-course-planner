@@ -12,13 +12,13 @@ import {
   CourseFiltersContent,
 } from "@/components/course-filters";
 import { ExportCalendarButton } from "@/components/export-calendar-button";
+import { ImportExportButton } from "@/components/import-export-button";
 import { LanguageToggle } from "@/components/language-toggle";
 import { PlanningDisclaimerDialog } from "@/components/planning-disclaimer-dialog";
 import { SelectedCourses } from "@/components/selected-courses";
 import { SupportProjectButton } from "@/components/support-project-button";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
-import { ViewListButton } from "@/components/view-list-button";
 import { WeeklyCalendar } from "@/components/weekly-calendar";
 import { APP_CONFIG } from "@/config";
 import coursesData from "@/data/courses.json";
@@ -38,6 +38,7 @@ export function CoursePlanner() {
   const {
     selectedCourses,
     addCourse,
+    addCourses,
     removeCourse,
     clearAllCourses,
     replaceAllCourses,
@@ -128,7 +129,12 @@ export function CoursePlanner() {
               })}
             </h2>
             <div className="flex items-center justify-end gap-2">
-              <ViewListButton courses={selectedCourses} />
+              <ImportExportButton
+                catalog={courses}
+                courses={selectedCourses}
+                onImport={addCourses}
+                disabled={!isLoaded}
+              />
               <ExportCalendarButton courses={selectedCourses} />
               <CourseFilters
                 filters={filters}

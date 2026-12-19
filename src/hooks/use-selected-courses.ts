@@ -141,6 +141,23 @@ export function useSelectedCourses() {
     });
   }, []);
 
+  const addCourses = useCallback((courses: Course[]) => {
+    setSelectedCourses((prev) => {
+      const sections = new Set(prev.map((c) => c.Section));
+      const courseCodes = new Set(prev.map((c) => c.Course));
+      const toAdd = courses.filter((course) => {
+        if (sections.has(course.Section) || courseCodes.has(course.Course)) {
+          return false;
+        }
+        sections.add(course.Section);
+        courseCodes.add(course.Course);
+        return true;
+      });
+      if (toAdd.length === 0) return prev;
+      return updateCoursesWithConflicts([...prev, ...toAdd]);
+    });
+  }, []);
+
   const removeCourse = useCallback((sectionId: string) => {
     setSelectedCourses((prev) => {
       const filtered = prev.filter((c) => c.Section !== sectionId);
@@ -174,6 +191,7 @@ export function useSelectedCourses() {
   return {
     selectedCourses,
     addCourse,
+    addCourses,
     removeCourse,
     clearAllCourses,
     replaceAllCourses,
