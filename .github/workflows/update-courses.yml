@@ -51,20 +51,39 @@ jobs:
         if: always()
         run: rm -f monitor/auth.json
 
-      - name: Detect course data changes
-        id: course_data
+      - name: Detect raw course data changes
+        id: raw_data
         run: |
           if git diff --quiet -- scripts/raw-data.js; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "Course data is unchanged."
+            echo "Raw course data is unchanged."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            echo "Course data changed."
+            echo "Raw course data changed."
           fi
 
       - name: Install all dependencies
-        if: steps.course_data.outputs.changed == 'true'
+        if: steps.raw_data.outputs.changed == 'true'
         run: bun ci
+
+      - name: Parse course data
+        if: steps.raw_data.outputs.changed == 'true'
+        run: bun run parse
+
+      # Raw fields the planner does not use (enrolment counts, audit timestamps)
+      # change often. Publish only when the parsed catalog itself changes, so the
+      # metadata's lastUpdated reflects real course changes.
+      - name: Detect parsed course changes
+        id: course_data
+        if: steps.raw_data.outputs.changed == 'true'
+        run: |
+          if git diff --quiet -- src/data/courses.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Parsed course data is unchanged; skipping commit."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Parsed course data changed."
+          fi
 
       - name: Build application
         if: steps.course_data.outputs.changed == 'true'
@@ -77,9 +96,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- scripts/raw-data.js src/data/courses.json src/data/courses.meta.json
-          if git diff --cached --quiet; then
-            echo "No generated changes to commit."
-            exit 0
-          fi
           git commit -m "chore: update course data"
           git push origin HEAD:main

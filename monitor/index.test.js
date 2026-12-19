@@ -11,6 +11,7 @@ const {
     getHeadlessOption,
     sanitizeCoursePages,
     serializeRawData,
+    sortObjectKeys,
     validateCoursePage,
     writeRawDataAtomically,
 } = require('./index');
@@ -65,6 +66,35 @@ test('serialization removes volatile request identifiers', () => {
     assert.equal(output.includes('requestId'), false);
     assert.equal(output.includes('traceId'), false);
     assert.deepEqual(JSON.parse(json), stablePages);
+});
+
+test('sortObjectKeys sorts nested object keys and preserves array order', () => {
+    const sorted = sortObjectKeys({
+        b: 1,
+        a: [{ z: 1, y: 2 }, { x: [3, 1, 2] }],
+        c: { e: null, d: 'value' },
+    });
+
+    assert.deepEqual(Object.keys(sorted), ['a', 'b', 'c']);
+    assert.deepEqual(Object.keys(sorted.a[0]), ['y', 'z']);
+    assert.deepEqual(sorted.a[1].x, [3, 1, 2]);
+    assert.deepEqual(Object.keys(sorted.c), ['d', 'e']);
+});
+
+test('serialization ignores field order returned by the API', () => {
+    const first = createPage(1, 1, 0);
+    const second = createPage(1, 1, 0);
+    first.data.result = [{ id: '1-0', children: [], nhanSuList: [] }];
+    second.data.result = [{ nhanSuList: [], id: '1-0', children: [] }];
+    second.data = {
+        result: second.data.result,
+        total: 1,
+        limit: 100,
+        skip: 0,
+        page: 1,
+    };
+
+    assert.equal(serializeRawData([first]), serializeRawData([second]));
 });
 
 test('fetchAllCoursePages derives and fetches more than four pages', async () => {

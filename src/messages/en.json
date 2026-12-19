@@ -20,7 +20,7 @@
   "Home": {
     "termName": "Spring 2027 Semester",
     "noticeTitle": "Course Data Notice:",
-    "notice": "The course schedule was last updated on {lastUpdated} (Vietnam time). Please note that schedules may change at any time. We recommend double-checking course information on VinUniDigi before finalizing your registration.",
+    "notice": "Course data last changed on {lastUpdated} (Vietnam time). This date only moves when course details change, not each time we check VinUniDigi. Please note that schedules may change at any time. We recommend double-checking course information on VinUniDigi before finalizing your registration.",
     "curriculumTitle": "Check your curriculum first:",
     "curriculumNotice": "VinUni's official Academic Catalogs include curriculum PDFs for every program. Review your program's study plan there before choosing courses.",
     "curriculumLink": "Open Academic Catalogs",
