@@ -22,7 +22,7 @@ const COURSE_SORT = {
 const COURSE_CONDITION = {
     loai: 'C',
     trangThaiLop: 'Mở',
-    idDot: '6adc70502cf3fdcc91e2b393',
+    idDot: '6b26313d6903f1dc165c68f1',
 };
 
 const BROWSER_HEADER_NAMES = [

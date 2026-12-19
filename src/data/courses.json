@@ -1,5 +1,632 @@
 [
     {
+        "Course": "ACCT2010",
+        "Course Title": "Introduction to Financial Accounting",
+        "Section": "ACCT2010-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thị Hương Liên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "ACCT2010",
+        "Course Title": "Introduction to Financial Accounting",
+        "Section": "ACCT2010-20262-02",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Vân Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ACCT2010",
+        "Course Title": "Introduction to Financial Accounting",
+        "Section": "ACCT2010-SPR27-03",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Vân Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ACCT2020",
+        "Course Title": "Introduction to Managerial Accounting",
+        "Section": "ACCT2020-20262-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thị Kim Oanh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "ACCT2020",
+        "Course Title": "Introduction to Managerial Accounting",
+        "Section": "ACCT2020-20262-02",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thị Kim Oanh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ACCT2020",
+        "Course Title": "Introduction to Managerial Accounting",
+        "Section": "ACCT2020-20262-03",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thị Hương Liên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ACCT2020",
+        "Course Title": "Introduction to Managerial Accounting",
+        "Section": "ACCT2020-20262-04",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thị Hương Liên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "BANA3050",
+        "Course Title": "Management Information System",
+        "Section": "BANA3050-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Eduard Merc",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "BANA3050",
+        "Course Title": "Management Information System",
+        "Section": "BANA3050-20262-02",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Eduard Merc",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "BANA3050",
+        "Course Title": "Management Information System",
+        "Section": "BANA3050-20262-03",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Eduard Merc",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "BANA4010",
+        "Course Title": "Data Communication and Visualization",
+        "Section": "BANA4010-20262-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Nayak Abhishek Shashikant",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "BANA4020",
+        "Course Title": "Computational Machine Learning for Business Analytics",
+        "Section": "BANA4020-SPR27-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Phạm Tuấn Minh",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:30AM to 12:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "BANA4030",
+        "Course Title": "Advanced Machine Learning for Business Analysts",
+        "Section": "BANA4030-20262-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Park Sung Yong",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "BANA4040",
+        "Course Title": "Predictive Analytics",
+        "Section": "BANA4040-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Phạm Tuấn Minh",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:30AM to 12:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "CECS1030",
+        "Course Title": "Computational and Algorithmic Thinking",
+        "Section": "CECS1030-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Cha Sung Deok",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "3:30PM to 5:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CECS1031",
+        "Course Title": "Computational Thinking",
+        "Section": "CECS1031-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "2.00",
+        "Instructor": "Cha Sung Deok, Nguyễn Bá Thành Bắc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "3:30PM to 5:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CECS1040",
+        "Course Title": "Introduction to AI Literacy",
+        "Section": "CECS1040-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "2.00",
+        "Instructor": "Qin Zengchang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "10:30AM to 12:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CECS1040",
+        "Course Title": "Introduction to AI Literacy",
+        "Section": "CECS1040-20262-02",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "2.00",
+        "Instructor": "Ngô Phương Nam, Soriano Marcolino Leandro",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "10:30AM to 12:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CECS1050",
+        "Course Title": "Introduction to Data Literacy",
+        "Section": "CECS1050-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "2.00",
+        "Instructor": "El Haj Mahmoud",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "10:30AM to 12:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CECS1050",
+        "Course Title": "Introduction to Data Literacy",
+        "Section": "CECS1050-20262-02",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "2.00",
+        "Instructor": "Lý Quang Việt, Nguyễn Phước Quý Duy, Nguyễn Ngọc Trâm",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CHEM2010",
+        "Course Title": "Chemistry",
+        "Section": "CHEM2010-20262-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Yin Chun Yang, Kumar Vikrant, Lê Phạm Phương Nam, Phạm Minh Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 10:50AM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CHEM2010",
+        "Course Title": "Chemistry",
+        "Section": "CHEM2010-20262-02",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Yin Chun Yang, Kumar Vikrant, Lê Phạm Phương Nam, Phạm Minh Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CHEM2010",
+        "Course Title": "Chemistry",
+        "Section": "CHEM2010-20262-03",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Yin Chun Yang, Kumar Vikrant, Lê Phạm Phương Nam, Phạm Minh Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CHS1000",
+        "Course Title": "Introduction to Healthcare Informatics",
+        "Section": "CHS1000-20262-01",
+        "Dates": "3/19/2027 to 5/28/2027",
+        "Credits": "2.00",
+        "Instructor": "Dương Đình Nam, Hoàng Bảo Long",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "CISM2020",
+        "Course Title": "Big Data Management for Revenue Enhancement",
+        "Section": "CISM2020-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Duy Dũng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP2050",
+        "Course Title": "Artificial Intelligence",
+        "Section": "COMP2050-20262-01",
+        "Dates": "2/15/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Nguyễn Hà Thanh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 10:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP2050",
+        "Course Title": "Artificial Intelligence",
+        "Section": "COMP2050-20262-02",
+        "Dates": "2/15/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Nguyễn Hà Thanh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Friday",
+                "time": "3:30PM to 5:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP3010",
+        "Course Title": "Algorithm Design",
+        "Section": "COMP3010-20262-01",
+        "Dates": "2/16/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Wong Kok Seng, Nguyễn Trần Hữu Thỉnh, Trần Tiến Đạt",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "3:30PM to 4:45PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "3:30PM to 4:45PM"
+            },
+            {
+                "day": "Friday",
+                "time": "10:30AM to 12:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP3050",
+        "Course Title": "Networks",
+        "Section": "COMP3050-20262-01",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Sanei Saeid, Nguyễn Đăng An",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Friday",
+                "time": "10:30AM to 12:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP4010",
+        "Course Title": "Data Visualization",
+        "Section": "COMP4010-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Trần Huy Hoàng, Nguyễn Lê Tuấn, Lê Duy Dũng, Nguyễn Thị Anh, Lương Quốc An",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP4010",
+        "Course Title": "Data Visualization",
+        "Section": "COMP4010-20262-02",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Duy Dũng, Lương Quốc An, Trần Huy Hoàng, Nguyễn Thị Anh, Nguyễn Lê Tuấn",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP4020",
+        "Course Title": "Natural Language Processing",
+        "Section": "COMP4020-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "El Haj Mahmoud, Nguyễn Huy Hùng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "3:30PM to 5:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "DATA1010",
+        "Course Title": "Introduction to Data Science",
+        "Section": "DATA1010-20262-01",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Chu Thị Mai Hồng, Lê Chí Bách",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "DATA1010",
+        "Course Title": "Introduction to Data Science",
+        "Section": "DATA1010-20262-02",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Chu Thị Mai Hồng, Đào Văn Tùng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON1010",
+        "Course Title": "Introduction to Microeconomics",
+        "Section": "ECON1010-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Barkley Thurston Daniel",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON1010",
+        "Course Title": "Introduction to Microeconomics",
+        "Section": "ECON1010-20262-02",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Barkley Thurston Daniel",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON1010",
+        "Course Title": "Introduction to Microeconomics",
+        "Section": "ECON1010-SPR27-03",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Vũ Hải",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
         "Course": "FAID1010",
         "Course Title": "First Aid (a component in Healthy Lifestyle)",
         "Section": "FAIDFAL2615",
@@ -326,6 +953,115 @@
             {
                 "day": "Saturday",
                 "time": "1:30PM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "IDEA1011",
+        "Course Title": "Big Ideas: AI and the Knowledge Revolution",
+        "Section": "IDEA1011-20262-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Hải Đăng, Vũ Minh Cảnh, Muhammad Riaz Ahmad",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "IDEA1012",
+        "Course Title": "Big Ideas: Sustainability in Business Course",
+        "Section": "IDEA1012-20262-01",
+        "Dates": "3/24/2027 to 5/26/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Thu Giang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "IDEA1014",
+        "Course Title": "Big Ideas: Climate Change, Nutrition, and Health",
+        "Section": "IDEA1014-20262-02",
+        "Dates": "2/16/2027 to 3/25/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Khánh Linh, Bùi Phương Linh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:30PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 3:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "OLSM3110",
+        "Course Title": "Total Quality Management",
+        "Section": "OLSM3110-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thu Giang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "STAT2020",
+        "Course Title": "Business Statistics",
+        "Section": "STAT2020-20262-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "STAT2020",
+        "Course Title": "Business Statistics",
+        "Section": "STAT2020-20262-02",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "STUT1870",
+        "Course Title": "Study Tour",
+        "Section": "STUT1870-20262-01",
+        "Dates": "4/2/2027 to 5/28/2027",
+        "Credits": "1.00",
+        "Instructor": "Hồ Hồng Hải",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
             }
         ]
     }
