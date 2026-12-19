@@ -130,13 +130,12 @@ bun install
 bun run monitor:login
 ```
 
-After the login flow reaches Microsoft 365 and the browser closes, upload the file as the `VINUNI_AUTH_JSON` repository secret with [GitHub CLI](https://cli.github.com/):
+After the login flow reaches Microsoft Copilot and the browser closes, compress the file and upload it as the `VINUNI_AUTH_JSON` repository secret with [GitHub CLI](https://cli.github.com/):
 
 ```bash
 gh auth login
-gh secret set VINUNI_AUTH_JSON \
-  --repo phongna07/vinuni-course-planner \
-  < monitor/auth.json
+gzip -9c monitor/auth.json | base64 -w0 | gh secret set VINUNI_AUTH_JSON \
+  --repo phongna07/vinuni-course-planner
 ```
 
 Confirm that the secret name exists without revealing its value:
@@ -145,7 +144,7 @@ Confirm that the secret name exists without revealing its value:
 gh secret list --repo phongna07/vinuni-course-planner
 ```
 
-The authentication state is JSON and can be stored directly; base64 encoding is unnecessary and is not encryption. The workflow creates `monitor/auth.json` with restrictive permissions immediately before the query and removes it before installing or building the application.
+The raw storage state exceeds GitHub's 48 KB secret size limit, so it is gzip-compressed and then base64-encoded; the workflow reverses both steps. Base64 is not encryption. The workflow creates `monitor/auth.json` with restrictive permissions immediately before the query and removes it before installing or building the application.
 
 When the stored session expires, rerun `bun run monitor:login` and the same `gh secret set` command to replace it. If the file is ever exposed, revoke the session before generating and uploading a replacement.
 

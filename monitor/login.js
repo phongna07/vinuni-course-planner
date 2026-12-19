@@ -17,7 +17,7 @@ async function saveAuth() {
 
     // Wait for you to finish logging in. 
     // Adjust the URL to whatever page your university redirects to after success.
-    await page.waitForURL('**m365.cloud.microsoft/chat**', { timeout: 300000 });
+    await page.waitForURL('**copilot.cloud.microsoft/**', { timeout: 300000 });
 
     // Save storage state (cookies, local storage, etc.) to a file
     await context.storageState({ path: AUTH_PATH });

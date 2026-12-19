@@ -40,7 +40,8 @@ jobs:
             exit 1
           fi
           umask 077
-          printf '%s' "$VINUNI_AUTH_JSON" > monitor/auth.json
+          # The secret holds gzip-compressed, base64-encoded storage state to fit GitHub's 48 KB limit.
+          printf '%s' "$VINUNI_AUTH_JSON" | base64 -d | gunzip > monitor/auth.json
           bun -e 'JSON.parse(await Bun.file("monitor/auth.json").text())'
 
       - name: Query current course data
