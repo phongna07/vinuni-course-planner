@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { GraduationCap } from "lucide-react";
+import { BookOpen, ExternalLink, GraduationCap } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
 
 import { AutoFitSection } from "@/components/auto-fit-section";
@@ -17,6 +17,7 @@ import { PlanningDisclaimerDialog } from "@/components/planning-disclaimer-dialo
 import { SelectedCourses } from "@/components/selected-courses";
 import { SupportProjectButton } from "@/components/support-project-button";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { Button } from "@/components/ui/button";
 import { ViewListButton } from "@/components/view-list-button";
 import { WeeklyCalendar } from "@/components/weekly-calendar";
 import { APP_CONFIG } from "@/config";
@@ -89,6 +90,33 @@ export function CoursePlanner() {
             <span className="font-semibold">📋 {t("noticeTitle")}</span>{" "}
             {t("notice", { lastUpdated })}
           </p>
+        </div>
+
+        <div className="mb-6 flex flex-col gap-3 rounded-lg border border-sky-200 bg-sky-50 p-4 sm:flex-row sm:items-center sm:justify-between dark:border-sky-800 dark:bg-sky-950">
+          <div className="flex items-start gap-3">
+            <BookOpen
+              className="mt-0.5 h-5 w-5 shrink-0 text-sky-700 dark:text-sky-300"
+              aria-hidden="true"
+            />
+            <p className="text-sm text-sky-900 dark:text-sky-100">
+              <span className="font-semibold">{t("curriculumTitle")}</span>{" "}
+              {t("curriculumNotice")}
+            </p>
+          </div>
+          <Button
+            asChild
+            size="sm"
+            className="shrink-0 self-start bg-sky-700 text-white hover:bg-sky-800 sm:self-auto dark:bg-sky-600 dark:hover:bg-sky-500"
+          >
+            <a
+              href={APP_CONFIG.links.academicCatalogs}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("curriculumLink")}
+              <ExternalLink aria-hidden="true" />
+            </a>
+          </Button>
         </div>
 
         <section className="mb-6">

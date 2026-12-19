@@ -3,6 +3,10 @@ export const APP_CONFIG = {
     name: "VinUni Course Planner",
     description: "Plan your semester schedule at VinUniversity",
   },
+  links: {
+    academicCatalogs:
+      "https://policy.vinuni.edu.vn/publication/academic-catalogs/",
+  },
   analytics: {
     googleMeasurementId: "G-S00YVDJTZX",
   },
