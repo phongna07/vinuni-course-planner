@@ -627,6 +627,169 @@
         ]
     },
     {
+        "Course": "ECON1010",
+        "Course Title": "Introduction to Microeconomics",
+        "Section": "ECON1010-SPR27-04",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Vũ Hải",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON1020",
+        "Course Title": "Introductory Macroeconomics",
+        "Section": "ECON1020-20262-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thành Công",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON1020",
+        "Course Title": "Introductory Macroeconomics",
+        "Section": "ECON1020-20262-02",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thành Công",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON1020",
+        "Course Title": "Introductory Macroeconomics",
+        "Section": "ECON1020-20262-03",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Hà Chi",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON1020",
+        "Course Title": "Introductory Macroeconomics",
+        "Section": "ECON1020-20262-04",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Hà Chi",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ELEC2030",
+        "Course Title": "Computer Systems Programming",
+        "Section": "ELEC2030-20262-01",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Danh Cường, Trần Gia Khánh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 2:45PM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 2:45PM"
+            }
+        ]
+    },
+    {
+        "Course": "ELEC3010",
+        "Course Title": "Digital Logic and Computer Organization",
+        "Section": "ELEC3010-20262-01",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Phạm Ngọc Nam, Nguyễn Duy Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "11:00AM to 12:15PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00AM to 12:15PM"
+            },
+            {
+                "day": "Friday",
+                "time": "10:30AM to 12:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "ELEC3040",
+        "Course Title": "Digital Signal and Image Processing",
+        "Section": "ELEC3040-20262-01",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Kamel Nidal",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:15AM"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:15AM"
+            }
+        ]
+    },
+    {
+        "Course": "ELEC4030",
+        "Course Title": "Computer Networks and Telecommunications",
+        "Section": "ELEC4030-20262-01",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Sanei Saeid, Nguyễn Đăng An",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Friday",
+                "time": "10:30AM to 11:45AM"
+            }
+        ]
+    },
+    {
         "Course": "FAID1010",
         "Course Title": "First Aid (a component in Healthy Lifestyle)",
         "Section": "FAIDFAL2615",
@@ -989,6 +1152,21 @@
     {
         "Course": "IDEA1014",
         "Course Title": "Big Ideas: Climate Change, Nutrition, and Health",
+        "Section": "IDEA1014-20262-01",
+        "Dates": "2/16/2027 to 5/11/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Khánh Linh, Nguyễn Thanh Tuấn",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "IDEA1014",
+        "Course Title": "Big Ideas: Climate Change, Nutrition, and Health",
         "Section": "IDEA1014-20262-02",
         "Dates": "2/16/2027 to 3/25/2027",
         "Credits": "2.00",
@@ -1002,6 +1180,321 @@
             {
                 "day": "Thursday",
                 "time": "1:30PM to 3:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "LAW2010",
+        "Course Title": "Business Law",
+        "Section": "LAW2010-20262-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Đào Trọng Khôi",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "LAW2010",
+        "Course Title": "Business Law",
+        "Section": "LAW2010-20262-02",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Đào Trọng Khôi",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA1011",
+        "Course Title": "Introduction to Managing Skills",
+        "Section": "MANA1011-20262-01",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Kramer Marc David",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA1011",
+        "Course Title": "Introduction to Managing Skills",
+        "Section": "MANA1011-20262-02",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Kramer Marc David",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA1011",
+        "Course Title": "Introduction to Managing Skills",
+        "Section": "MANA1011-20262-03",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Vanhove David Rene Joffre",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA1011",
+        "Course Title": "Introduction to Managing Skills",
+        "Section": "MANA1011-20262-04",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Vanhove David Rene Joffre",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA3021",
+        "Course Title": "Business Ethics (VinCore)",
+        "Section": "MANA3021-20262-01",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Đinh Anh Tuấn",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA3021",
+        "Course Title": "Business Ethics (VinCore)",
+        "Section": "MANA3021-20262-02",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Đinh Anh Tuấn",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA3021",
+        "Course Title": "Business Ethics (VinCore)",
+        "Section": "MANA3021-20262-03",
+        "Dates": "2/18/2027 to 4/22/2027",
+        "Credits": "2.00",
+        "Instructor": "Bùi Thị Minh Hồng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA3030",
+        "Course Title": "Organizational Behaviour",
+        "Section": "MANA3030-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Phan Hạnh Thảo",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA3030",
+        "Course Title": "Organizational Behaviour",
+        "Section": "MANA3030-20262-02",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Phan Hạnh Thảo",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA3040",
+        "Course Title": "Human Resource Management",
+        "Section": "MANA3040-SPR27-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA3040",
+        "Course Title": "Human Resource Management",
+        "Section": "MANA3040-SPR27-02",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA4000",
+        "Course Title": "Business Model Innovation and Design",
+        "Section": "MANA4000-20262-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Đinh Anh Tuấn",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA4010",
+        "Course Title": "Strategic Management",
+        "Section": "MANA4010-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Kim Young Un",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA4010",
+        "Course Title": "Strategic Management",
+        "Section": "MANA4010-20262-02",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Kim Young Un",
+        "Delivery Method": "Hybrid",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA4150",
+        "Course Title": "Business Research Methods",
+        "Section": "MANA4150-20262-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Trà My",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MANA4150",
+        "Course Title": "Business Research Methods",
+        "Section": "MANA4150-20262-11",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Trà My",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MARK1010",
+        "Course Title": "Marketing",
+        "Section": "MARK1010-20262-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Đào Quỳnh Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "MARK1010",
+        "Course Title": "Marketing",
+        "Section": "MARK1010-20262-02",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Đào Quỳnh Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "MARK1010",
+        "Course Title": "Marketing",
+        "Section": "MARK1010-20262-03",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Đào Quỳnh Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
             }
         ]
     },
