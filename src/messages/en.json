@@ -36,7 +36,9 @@
     "noFilterMatches": "No courses match your filters.",
     "resetFilters": "Reset filters",
     "noCourses": "No courses found.",
-    "conflictsWith": "Conflicts with: {courses}"
+    "conflictsWith": "Conflicts with: {courses}",
+    "showMore": "Show {count, number} more",
+    "resultsCount": "Showing {shown, number} of {total, number} sections"
   },
   "Filters": {
     "title": "Filters",

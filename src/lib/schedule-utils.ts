@@ -375,10 +375,13 @@ export function getConflicts(courses: Course[]): Map<string, string[]> {
     conflicts.set(course.Section, []);
   }
 
+  // Parse each section once instead of once per pair.
+  const profiles = courses.map(getCourseTimeProfile);
+
   // Check each pair of courses
   for (let i = 0; i < courses.length; i++) {
     for (let j = i + 1; j < courses.length; j++) {
-      if (coursesConflict(courses[i], courses[j])) {
+      if (timeProfilesConflict(profiles[i], profiles[j])) {
         conflicts.get(courses[i].Section)?.push(courses[j].Section);
         conflicts.get(courses[j].Section)?.push(courses[i].Section);
       }
@@ -474,45 +477,51 @@ export interface TimeFilterOptions {
 }
 
 /**
- * Check if a course matches the time filter criteria
- * - Returns false if any schedule slot fails the day/time criteria
+ * Check if a course matches the day and time filter criteria.
+ * Every meeting must fall on an allowed day and fit entirely inside the
+ * selected time window.
  */
 export function courseMatchesTimeFilter(
   course: Course,
   options: TimeFilterOptions
 ): boolean {
-  // If no filters are active, all courses pass
+  return timeProfileMatchesFilter(getCourseTimeProfile(course), options);
+}
+
+/**
+ * Same as `courseMatchesTimeFilter`, for a section whose schedule has already
+ * been parsed. Times are compared in minutes, so a class ending at 12:15 PM
+ * does not fit a window that ends at 12 PM.
+ */
+export function timeProfileMatchesFilter(
+  profile: CourseTimeProfile,
+  options: TimeFilterOptions
+): boolean {
   if (!options.hasActiveFilters) {
     return true;
   }
 
-  const slots = parseSchedule(course);
-
-  // Course must have at least one slot that matches all criteria
-  // Using .every() to ensure ALL time slots pass the filter
-  // (course should only show if it fits entirely within the filter)
-  return slots.every((slot) => {
-    // Check day filter
-    if (options.days[slot.day] === false) {
-      return false;
-    }
-
-    // Check start time filter (course must start at or after this hour)
-    if (
-      options.timeRange.startHour !== null &&
-      slot.startHour < options.timeRange.startHour
-    ) {
-      return false;
-    }
-
-    // Check end time filter (course must end at or before this hour)
-    if (
-      options.timeRange.endHour !== null &&
-      slot.endHour > options.timeRange.endHour
-    ) {
-      return false;
-    }
-
+  const { startHour, endHour } = options.timeRange;
+  const hasDayFilter = Object.values(options.days).some(
+    (enabled) => enabled === false
+  );
+  if (!hasDayFilter && startHour === null && endHour === null) {
+    // Only non-time filters (such as hiding conflicts) are active.
     return true;
-  });
+  }
+
+  // A section without readable meeting times cannot be confirmed to fit.
+  if (profile.meetings.length === 0) {
+    return false;
+  }
+
+  const earliestStart = startHour === null ? null : toMinutes(startHour, 0);
+  const latestEnd = endHour === null ? null : toMinutes(endHour, 0);
+
+  return profile.meetings.every(
+    (meeting) =>
+      options.days[meeting.day] !== false &&
+      (earliestStart === null || meeting.start >= earliestStart) &&
+      (latestEnd === null || meeting.end <= latestEnd)
+  );
 }

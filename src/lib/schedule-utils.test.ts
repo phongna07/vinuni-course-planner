@@ -5,10 +5,13 @@ import type { Course, DayOfWeek, ParsedTimeSlot } from "@/types/course";
 import { DAYS_OF_WEEK } from "@/types/course";
 
 import {
+  courseMatchesTimeFilter,
   getCalendarBlockPosition,
   getCalendarTimeRange,
   getCourseColor,
+  getConflicts,
   getVisibleCalendarDays,
+  type TimeFilterOptions,
 } from "./schedule-utils";
 
 const weekdays = DAYS_OF_WEEK.slice(0, 5);
@@ -124,4 +127,97 @@ test("getCalendarBlockPosition returns percentage position and duration", () => 
       height: 10,
     }
   );
+});
+
+const allDays = Object.fromEntries(
+  DAYS_OF_WEEK.map((day) => [day, true])
+) as Record<DayOfWeek, boolean>;
+
+function timeFilter(
+  overrides: Partial<TimeFilterOptions["timeRange"]> = {},
+  days: Partial<Record<DayOfWeek, boolean>> = {}
+): TimeFilterOptions {
+  return {
+    days: { ...allDays, ...days },
+    timeRange: { startHour: null, endHour: null, ...overrides },
+    hasActiveFilters: true,
+  };
+}
+
+test("courseMatchesTimeFilter rejects classes that end minutes after the window", () => {
+  const morningFilter = timeFilter({ endHour: 12 });
+
+  assert.equal(
+    courseMatchesTimeFilter(
+      createCourse(["Monday"], "9:00AM to 12:15PM"),
+      morningFilter
+    ),
+    false
+  );
+  assert.equal(
+    courseMatchesTimeFilter(
+      createCourse(["Monday"], "9:00AM to 12:00PM"),
+      morningFilter
+    ),
+    true
+  );
+});
+
+test("courseMatchesTimeFilter rejects classes that start minutes before the window", () => {
+  const noEarlyFilter = timeFilter({ startHour: 9 });
+
+  assert.equal(
+    courseMatchesTimeFilter(
+      createCourse(["Monday"], "8:30AM to 10:00AM"),
+      noEarlyFilter
+    ),
+    false
+  );
+  assert.equal(
+    courseMatchesTimeFilter(
+      createCourse(["Monday"], "9:00AM to 10:00AM"),
+      noEarlyFilter
+    ),
+    true
+  );
+});
+
+test("courseMatchesTimeFilter requires every meeting to fall on an allowed day", () => {
+  assert.equal(
+    courseMatchesTimeFilter(
+      createCourse(["Monday", "Saturday"]),
+      timeFilter({}, { Saturday: false })
+    ),
+    false
+  );
+});
+
+test("courseMatchesTimeFilter rejects unreadable times only when a day or time filter is set", () => {
+  const unreadable = createCourse(["Monday"], "TBA");
+
+  assert.equal(
+    courseMatchesTimeFilter(unreadable, timeFilter({ endHour: 12 })),
+    false
+  );
+  assert.equal(courseMatchesTimeFilter(unreadable, timeFilter()), true);
+});
+
+test("getConflicts reports overlapping sections in both directions", () => {
+  const first = { ...createCourse(["Monday"]), Section: "A" };
+  const second = {
+    ...createCourse(["Monday"], "10:00AM to 11:00AM"),
+    Course: "TEST2020",
+    Section: "B",
+  };
+  const third = {
+    ...createCourse(["Tuesday"]),
+    Course: "TEST3030",
+    Section: "C",
+  };
+
+  const conflicts = getConflicts([first, second, third]);
+
+  assert.deepEqual(conflicts.get("A"), ["B"]);
+  assert.deepEqual(conflicts.get("B"), ["A"]);
+  assert.deepEqual(conflicts.get("C"), []);
 });

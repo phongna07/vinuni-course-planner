@@ -1,8 +1,9 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useMemo } from "react";
 import { Course, SelectedCourse } from "@/types/course";
 import { updateCoursesWithConflicts } from "@/lib/schedule-utils";
+import { getAddableCourses } from "@/lib/course-selection";
 import coursesData from "@/data/courses.json";
 import { APP_CONFIG } from "@/config";
 import { toast } from "sonner";
@@ -129,34 +130,18 @@ export function useSelectedCourses() {
     }
   }, [selectedCourses, isLoaded]);
 
-  const addCourse = useCallback((course: Course) => {
-    setSelectedCourses((prev) => {
-      // Check if already selected (by Section)
-      if (prev.some((c) => c.Section === course.Section)) {
-        return prev;
-      }
-      // Add course and recalculate conflicts
-      const newCourses = [...prev, course];
-      return updateCoursesWithConflicts(newCourses);
-    });
-  }, []);
-
   const addCourses = useCallback((courses: Course[]) => {
     setSelectedCourses((prev) => {
-      const sections = new Set(prev.map((c) => c.Section));
-      const courseCodes = new Set(prev.map((c) => c.Course));
-      const toAdd = courses.filter((course) => {
-        if (sections.has(course.Section) || courseCodes.has(course.Course)) {
-          return false;
-        }
-        sections.add(course.Section);
-        courseCodes.add(course.Course);
-        return true;
-      });
+      const toAdd = getAddableCourses(prev, courses);
       if (toAdd.length === 0) return prev;
       return updateCoursesWithConflicts([...prev, ...toAdd]);
     });
   }, []);
+
+  const addCourse = useCallback(
+    (course: Course) => addCourses([course]),
+    [addCourses],
+  );
 
   const removeCourse = useCallback((sectionId: string) => {
     setSelectedCourses((prev) => {
@@ -174,18 +159,23 @@ export function useSelectedCourses() {
     setSelectedCourses(updateCoursesWithConflicts(courses));
   }, []);
 
-  const isCourseSelected = useCallback(
-    (sectionId: string) => {
-      return selectedCourses.some((c) => c.Section === sectionId);
-    },
+  const selectedSections = useMemo(
+    () => new Set(selectedCourses.map((course) => course.Section)),
+    [selectedCourses],
+  );
+  const selectedCourseCodes = useMemo(
+    () => new Set(selectedCourses.map((course) => course.Course)),
     [selectedCourses],
   );
 
+  const isCourseSelected = useCallback(
+    (sectionId: string) => selectedSections.has(sectionId),
+    [selectedSections],
+  );
+
   const isCourseCodeSelected = useCallback(
-    (courseCode: string) => {
-      return selectedCourses.some((c) => c.Course === courseCode);
-    },
-    [selectedCourses],
+    (courseCode: string) => selectedCourseCodes.has(courseCode),
+    [selectedCourseCodes],
   );
 
   return {

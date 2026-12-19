@@ -9,6 +9,7 @@ import {
   User,
   Calendar,
   AlertTriangle,
+  ChevronDown,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
@@ -19,6 +20,7 @@ import {
   CommandInput,
   CommandItem,
   CommandList,
+  CommandSeparator,
 } from "@/components/ui/command";
 import {
   Popover,
@@ -27,11 +29,14 @@ import {
 } from "@/components/ui/popover";
 import { Badge } from "@/components/ui/badge";
 import { Course, DayOfWeek } from "@/types/course";
-import {
-  courseMatchesTimeFilter,
-  coursesConflict,
-} from "@/lib/schedule-utils";
+import { getCourseTimeProfile } from "@/lib/schedule-utils";
 import { getInstructorDisplayName } from "@/lib/course-utils";
+import { tokenizeSearchQuery } from "@/lib/course-search";
+import {
+  COURSE_RESULTS_PAGE_SIZE,
+  findCourseResults,
+  indexCourses,
+} from "@/lib/course-results";
 import { CourseFilters as CourseFiltersType } from "@/hooks/use-course-filters";
 
 interface CourseSelectorProps {
@@ -66,61 +71,70 @@ export function CourseSelector({
 }: CourseSelectorProps) {
   const [open, setOpen] = useState(false);
   const [searchValue, setSearchValue] = useState("");
+  const [visibleLimit, setVisibleLimit] = useState(COURSE_RESULTS_PAGE_SIZE);
   const t = useTranslations("CourseSelector");
   const tCommon = useTranslations("Common");
   const tDays = useTranslations("Days");
 
-  // Filter courses based on search value and time filters
-  const filteredCourses = useMemo(() => {
-    let result = courses;
+  // Parse schedules and build search text once per catalog, not per keystroke.
+  const indexedCourses = useMemo(
+    () =>
+      indexCourses(courses, {
+        dayLabels: (day: DayOfWeek) => [tDays(day), tDays(`${day}Short`)],
+        unassignedLabel: tCommon("unassigned"),
+      }),
+    [courses, tCommon, tDays],
+  );
 
-    // Apply time filters first
-    if (hasActiveFilters) {
-      result = result.filter((course) =>
-        courseMatchesTimeFilter(course, {
+  const selectedProfiles = useMemo(
+    () =>
+      selectedCourses.map((course) => ({
+        course,
+        profile: getCourseTimeProfile(course),
+      })),
+    [selectedCourses],
+  );
+
+  // Render up to `visibleLimit` matches and count the rest for "Show more".
+  const { results: filteredCourses, total: totalMatches } = useMemo(
+    () =>
+      findCourseResults(indexedCourses, {
+        terms: tokenizeSearchQuery(searchValue),
+        timeFilter: {
           days: filters.days,
           timeRange: filters.timeRange,
           hasActiveFilters,
-        })
-      );
-    }
+        },
+        hideConflicts: filters.hideConflicts,
+        selected: selectedProfiles,
+        limit: visibleLimit,
+      }),
+    [
+      indexedCourses,
+      selectedProfiles,
+      searchValue,
+      filters,
+      hasActiveFilters,
+      visibleLimit,
+    ],
+  );
+  const hiddenMatches = totalMatches - filteredCourses.length;
 
-    // Filter out conflicting courses if hideConflicts is enabled
-    if (filters.hideConflicts && selectedCourses.length > 0) {
-      result = result.filter((course) => {
-        // Don't filter out already selected courses
-        if (selectedCourses.some((sc) => sc.Section === course.Section)) {
-          return true;
-        }
-        // Check if this course conflicts with any selected course
-        return !selectedCourses.some((selectedCourse) =>
-          coursesConflict(course, selectedCourse)
-        );
-      });
-    }
+  // A new search or a reopened list starts again from the first page.
+  const handleSearchChange = (value: string) => {
+    setSearchValue(value);
+    setVisibleLimit(COURSE_RESULTS_PAGE_SIZE);
+  };
 
-    // Then apply text search
-    if (searchValue.trim()) {
-      const search = searchValue.toLowerCase().trim();
-      result = result.filter((course) => {
-        // Include schedule in searchable text
-        const scheduleText = course.Schedule.map(
-          (s) => `${s.day} ${s.time}`
-        ).join(" ");
-        const instructorDisplayName = getInstructorDisplayName(
-          course.Instructor
-        );
-        const searchableText =
-          `${course.Course} ${course["Course Title"]} ${course.Section} ${instructorDisplayName} ${scheduleText}`.toLowerCase();
-        return searchableText.includes(search);
-      });
+  const handleOpenChange = (nextOpen: boolean) => {
+    setOpen(nextOpen);
+    if (!nextOpen) {
+      setVisibleLimit(COURSE_RESULTS_PAGE_SIZE);
     }
-
-    return result.slice(0, 100); // Limit results for performance
-  }, [courses, searchValue, filters, hasActiveFilters, selectedCourses]);
+  };
 
   return (
-    <Popover open={open} onOpenChange={setOpen}>
+    <Popover open={open} onOpenChange={handleOpenChange}>
       <PopoverTrigger asChild>
         <Button
           variant="outline"
@@ -140,7 +154,7 @@ export function CourseSelector({
           <CommandInput
             placeholder={t("placeholder")}
             value={searchValue}
-            onValueChange={setSearchValue}
+            onValueChange={handleSearchChange}
           />
           <CommandList className="max-h-[400px]">
             <CommandEmpty>
@@ -163,7 +177,7 @@ export function CourseSelector({
               )}
             </CommandEmpty>
             <CommandGroup>
-              {filteredCourses.map((course) => {
+              {filteredCourses.map(({ course, conflictingCourses }) => {
                 const isSelected = isCourseSelected(course.Section);
                 const isCourseCodeAlreadyAdded = isCourseCodeSelected(
                   course.Course
@@ -173,10 +187,6 @@ export function CourseSelector({
                   tCommon("unassigned"),
                 );
 
-                // Check for conflicts with selected courses
-                const conflictingCourses = selectedCourses.filter((selected) =>
-                  coursesConflict(course, selected)
-                );
                 const hasConflict = conflictingCourses.length > 0;
 
                 // Disable if this exact section is selected OR if any section of this course is already added
@@ -190,7 +200,7 @@ export function CourseSelector({
                       if (!isDisabled) {
                         onSelectCourse(course);
                       }
-                      setOpen(false);
+                      handleOpenChange(false);
                       setSearchValue("");
                     }}
                     className={cn(
@@ -262,6 +272,35 @@ export function CourseSelector({
                 );
               })}
             </CommandGroup>
+            {hiddenMatches > 0 && (
+              <>
+                <CommandSeparator />
+                <CommandGroup>
+                  <CommandItem
+                    value="__show-more-courses__"
+                    onSelect={() =>
+                      setVisibleLimit(
+                        (limit) => limit + COURSE_RESULTS_PAGE_SIZE,
+                      )
+                    }
+                    className="flex cursor-pointer flex-col items-center gap-0.5 py-2 text-center"
+                  >
+                    <span className="flex items-center gap-1 font-medium">
+                      <ChevronDown className="h-4 w-4" aria-hidden="true" />
+                      {t("showMore", {
+                        count: Math.min(hiddenMatches, COURSE_RESULTS_PAGE_SIZE),
+                      })}
+                    </span>
+                    <span className="text-xs text-muted-foreground">
+                      {t("resultsCount", {
+                        shown: filteredCourses.length,
+                        total: totalMatches,
+                      })}
+                    </span>
+                  </CommandItem>
+                </CommandGroup>
+              </>
+            )}
           </CommandList>
         </Command>
       </PopoverContent>

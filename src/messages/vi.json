@@ -36,7 +36,9 @@
     "noFilterMatches": "Không có môn học nào phù hợp với bộ lọc.",
     "resetFilters": "Đặt lại bộ lọc",
     "noCourses": "Không tìm thấy môn học.",
-    "conflictsWith": "Trùng lịch với: {courses}"
+    "conflictsWith": "Trùng lịch với: {courses}",
+    "showMore": "Hiện thêm {count, number} lớp",
+    "resultsCount": "Đang hiện {shown, number}/{total, number} lớp học phần"
   },
   "Filters": {
     "title": "Bộ lọc",

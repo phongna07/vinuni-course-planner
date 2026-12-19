@@ -4,67 +4,20 @@ import { useState, useEffect, useCallback, useMemo } from "react";
 import { useTranslations } from "next-intl";
 import { DayOfWeek, DAYS_OF_WEEK } from "@/types/course";
 import { APP_CONFIG } from "@/config";
+import {
+  applyPresetToFilters,
+  type CourseFilters,
+  DEFAULT_DAYS,
+  DEFAULT_FILTERS,
+} from "@/lib/course-filters";
 
-export interface TimeRange {
-  startHour: number | null; // null = any start time
-  endHour: number | null; // null = any end time
-}
-
-export interface CourseFilters {
-  days: Record<DayOfWeek, boolean>;
-  timeRange: TimeRange;
-  preset: string | null;
-  hideConflicts: boolean;
-}
-
-export interface TimePreset {
-  days?: Partial<Record<DayOfWeek, boolean>>;
-  startHour?: number | null;
-  endHour?: number | null;
-}
-
-export type TimePresetKey =
-  | "morning"
-  | "afternoon"
-  | "evening"
-  | "noEarly"
-  | "weekdays";
-
-export const TIME_PRESETS: Record<TimePresetKey, TimePreset> = {
-  morning: {
-    endHour: 12,
-  },
-  afternoon: {
-    startHour: 12,
-    endHour: 17,
-  },
-  evening: {
-    startHour: 17,
-  },
-  noEarly: {
-    startHour: 9,
-  },
-  weekdays: {
-    days: { Saturday: false, Sunday: false },
-  },
-};
-
-const DEFAULT_DAYS: Record<DayOfWeek, boolean> = {
-  Monday: true,
-  Tuesday: true,
-  Wednesday: true,
-  Thursday: true,
-  Friday: true,
-  Saturday: true,
-  Sunday: true,
-};
-
-const DEFAULT_FILTERS: CourseFilters = {
-  days: { ...DEFAULT_DAYS },
-  timeRange: { startHour: null, endHour: null },
-  preset: null,
-  hideConflicts: false,
-};
+export type {
+  CourseFilters,
+  TimePreset,
+  TimePresetKey,
+  TimeRange,
+} from "@/lib/course-filters";
+export { TIME_PRESETS } from "@/lib/course-filters";
 
 export function useCourseFilters() {
   const [filters, setFilters] = useState<CourseFilters>(DEFAULT_FILTERS);
@@ -156,27 +109,9 @@ export function useCourseFilters() {
     return parts.join(", ");
   }, [filters, t, tDays]);
 
-  // Apply a preset
+  // Apply a preset (keeps the independent conflict toggle)
   const applyPreset = useCallback((presetKey: string | null) => {
-    if (!presetKey || !(presetKey in TIME_PRESETS)) {
-      // Clear preset and reset to defaults
-      setFilters(DEFAULT_FILTERS);
-      return;
-    }
-
-    const preset = TIME_PRESETS[presetKey as TimePresetKey];
-    setFilters({
-      days: {
-        ...DEFAULT_DAYS,
-        ...(preset.days || {}),
-      },
-      timeRange: {
-        startHour: preset.startHour ?? null,
-        endHour: preset.endHour ?? null,
-      },
-      preset: presetKey,
-      hideConflicts: false,
-    });
+    setFilters((prev) => applyPresetToFilters(prev, presetKey));
   }, []);
 
   // Update days (clears preset)
