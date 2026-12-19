@@ -223,6 +223,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69315f3f3164826b39d4",
@@ -2767,9 +2769,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -2785,7 +2785,7 @@ export const TABLES = [
               "_id": "6adb440d49a00d2cc4d0d8ee"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -3004,6 +3004,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69462cf3fdcc91e0f548",
@@ -5548,9 +5550,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -5566,7 +5566,7 @@ export const TABLES = [
               "_id": "6adb4430ba9bbfdb30d999bd"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -5785,6 +5785,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc695a2cf3fdcc91e0f55e",
@@ -8329,9 +8331,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -8347,7 +8347,7 @@ export const TABLES = [
               "_id": "6adb446ad85003b4c9e465e2"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -8566,6 +8566,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc696fc2fca4918fe5ba58",
@@ -11110,9 +11112,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -11128,7 +11128,7 @@ export const TABLES = [
               "_id": "6adb449648c3649390cf0439"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -11347,6 +11347,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6982ace0350322feaa84",
@@ -13481,9 +13483,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -13499,7 +13499,7 @@ export const TABLES = [
               "_id": "6adb458248c3649390cf043a"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -13718,6 +13718,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6996490eb7efa4ee283d",
@@ -16262,9 +16264,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -16280,7 +16280,7 @@ export const TABLES = [
               "_id": "6adb462049a00d2cc4d0d8ef"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -16499,10 +16499,10 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
-          "listLopHpKn": [],
           "lopHpHcList": [],
           "nhanSuList": [],
-          "children": [],
+          "listLopHpKn": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -16518,7 +16518,7 @@ export const TABLES = [
               "_id": "6adb4664ba9bbfdb30d999be"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -16737,6 +16737,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69cb2cf3fdcc91e0f5b7",
@@ -19281,9 +19283,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -19299,7 +19299,7 @@ export const TABLES = [
               "_id": "6adb469ed85003b4c9e465e3"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -19518,6 +19518,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69db490eb7efa4ee2861",
@@ -22062,9 +22064,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -22080,7 +22080,7 @@ export const TABLES = [
               "_id": "6adb46f448c3649390cf043b"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -22299,6 +22299,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69eb490eb7efa4ee2870",
@@ -24843,9 +24845,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -24861,7 +24861,7 @@ export const TABLES = [
               "_id": "6adb471340d5b9c307ca267f"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -25080,6 +25080,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69d12cf3fdcc91e0f5bc",
@@ -27624,9 +27626,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -27642,7 +27642,7 @@ export const TABLES = [
               "_id": "6adb474148c3649390cf043c"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -27861,6 +27861,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69e6490eb7efa4ee2868",
@@ -30405,9 +30407,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -30423,7 +30423,7 @@ export const TABLES = [
               "_id": "6adb475f40d5b9c307ca2680"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -30642,6 +30642,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69faace0350322feaad5",
@@ -33186,9 +33188,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -33204,7 +33204,7 @@ export const TABLES = [
               "_id": "6adb47f749a00d2cc4d0d8f0"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -33423,6 +33423,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6a25ace0350322feaae0",
@@ -35967,9 +35969,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -35985,7 +35985,7 @@ export const TABLES = [
               "_id": "6adb487ad85003b4c9e465e4"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -36204,6 +36204,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69902cf3fdcc91e0f598",
@@ -38748,9 +38750,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -38766,7 +38766,7 @@ export const TABLES = [
               "_id": "6adb48ae49a00d2cc4d0d8f1"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -38985,6 +38985,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6981c2fca4918fe5ba70",
@@ -41529,9 +41531,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -41547,7 +41547,7 @@ export const TABLES = [
               "_id": "6adb48e0ba9bbfdb30d999bf"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -41766,6 +41766,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc6973ace0350322feaa68",
@@ -44310,9 +44312,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -44328,7 +44328,7 @@ export const TABLES = [
               "_id": "6adb4911d85003b4c9e465e5"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -44547,6 +44547,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69622bd663a005202a5c",
@@ -47091,9 +47093,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -47109,7 +47109,7 @@ export const TABLES = [
               "_id": "6adb496348c3649390cf043d"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -47328,6 +47328,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc694f5f3f3164826b39ea",
@@ -49872,9 +49874,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -49890,7 +49890,7 @@ export const TABLES = [
               "_id": "6adb493dd85003b4c9e465e6"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -50109,6 +50109,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc69415f3f3164826b39d6",
@@ -52653,9 +52655,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -52671,7 +52671,7 @@ export const TABLES = [
               "_id": "6adb499d40d5b9c307ca2681"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -52890,6 +52890,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc692f2cf3fdcc91e0f52a",
@@ -55434,9 +55436,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -55452,7 +55452,7 @@ export const TABLES = [
               "_id": "6adb49c6e0a0a2694b14af48"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         },
         {
@@ -55671,6 +55671,8 @@ export const TABLES = [
             "updatedAt": "2026-10-23T11:12:16.358Z",
             "maNhomTietHoc": null
           },
+          "lopHpHcList": [],
+          "nhanSuList": [],
           "listLopHpKn": [
             {
               "_id": "6adc691d490eb7efa4ee27b6",
@@ -58215,9 +58217,7 @@ export const TABLES = [
               }
             }
           ],
-          "lopHpHcList": [],
-          "nhanSuList": [],
-          "children": [],
+          "thoiKhoaBieuGhepList": [],
           "thoiKhoaBieuGocList": [
             {
               "hinhThucGiangDay": "Trực tiếp",
@@ -58233,7 +58233,7 @@ export const TABLES = [
               "_id": "6adb49ec48c3649390cf043e"
             }
           ],
-          "thoiKhoaBieuGhepList": [],
+          "children": [],
           "soLuongWaitlist": 0
         }
       ]
