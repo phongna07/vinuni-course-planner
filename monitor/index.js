@@ -9,7 +9,7 @@ const PORTAL_URL =
 const API_ORIGIN = 'https://one-apigw.vinuni.edu.vn';
 const COURSE_LIST_PATH =
     '/connect/qldt/dang-ky-tin-chi/sinh-vien/lop-hoc-phan/' +
-    'by-hoc-phan/hoc-ky/20261/loai/tat-ca/page';
+    'by-hoc-phan/hoc-ky/20262/loai/tat-ca/page';
 
 const AUTH_PATH = path.join(__dirname, 'auth.json');
 const RAW_DATA_PATH = path.join(__dirname, '..', 'scripts', 'raw-data.js');
@@ -22,7 +22,7 @@ const COURSE_SORT = {
 const COURSE_CONDITION = {
     loai: 'C',
     trangThaiLop: 'Mở',
-    idDot: '6a8bfb8e26633a76cfe6f432',
+    idDot: '6adc70502cf3fdcc91e2b393',
 };
 
 const BROWSER_HEADER_NAMES = [

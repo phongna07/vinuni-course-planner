@@ -1,6 +1,6 @@
 # VinUni Course Planner
 
-VinUni Course Planner is an independent web app for exploring Fall 2026 course sections and building a workable semester schedule before registration. It turns the VinUniDigi course list into a searchable, visual planning experience with automatic conflict detection, credit totals, and calendar export.
+VinUni Course Planner is an independent web app for exploring Spring 2027 course sections and building a workable semester schedule before registration. It turns the VinUniDigi course list into a searchable, visual planning experience with automatic conflict detection, credit totals, and calendar export.
 
 ![VinUni Course Planner preview](public/preview.png)
 

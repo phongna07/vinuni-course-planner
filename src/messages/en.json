@@ -18,7 +18,7 @@
     "system": "System"
   },
   "Home": {
-    "termName": "Fall 2026 Semester",
+    "termName": "Spring 2027 Semester",
     "noticeTitle": "Course Data Notice:",
     "notice": "The course schedule was last updated on {lastUpdated} (Vietnam time). Please note that schedules may change at any time. We recommend double-checking course information on VinUniDigi before finalizing your registration.",
     "searchHeading": "Search Courses for {term} ({count, plural, one {Total: # course} other {Total: # courses}})",

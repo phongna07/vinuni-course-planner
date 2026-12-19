@@ -7,7 +7,7 @@ export const APP_CONFIG = {
     googleMeasurementId: "G-S00YVDJTZX",
   },
   countdown: {
-    targetDateTime: "2026-08-28T15:00:00+07:00",
+    targetDateTime: "2026-12-24T15:00:00+07:00",
     timeZone: "Asia/Bangkok",
   },
   calendar: {
