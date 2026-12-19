@@ -255,8 +255,29 @@ function sanitizeCoursePages(pages) {
     return pages.map(({ success, data }) => ({ success, data }));
 }
 
+/**
+ * Recursively sort object keys. The course-list API returns record fields in
+ * a nondeterministic order, which would otherwise rewrite raw-data.js on every
+ * fetch even when nothing changed. Array order is meaningful and is preserved.
+ */
+function sortObjectKeys(value) {
+    if (Array.isArray(value)) {
+        return value.map(sortObjectKeys);
+    }
+
+    if (value && typeof value === 'object') {
+        return Object.fromEntries(
+            Object.keys(value)
+                .sort()
+                .map((key) => [key, sortObjectKeys(value[key])])
+        );
+    }
+
+    return value;
+}
+
 function serializeRawData(pages) {
-    const stablePages = sanitizeCoursePages(pages);
+    const stablePages = sortObjectKeys(sanitizeCoursePages(pages));
 
     return `export const TABLES = ${JSON.stringify(stablePages, null, 2)};\n`;
 }
@@ -369,6 +390,7 @@ module.exports = {
     getHeadlessOption,
     sanitizeCoursePages,
     serializeRawData,
+    sortObjectKeys,
     validateCoursePage,
     writeRawDataAtomically,
 };

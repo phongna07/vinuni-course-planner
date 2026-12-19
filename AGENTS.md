@@ -52,7 +52,7 @@ The catalog can contain thousands of sections, and the course search re-filters 
 
 ## Course Data Updates
 
-Refresh `scripts/raw-data.js` with `bun run monitor:headless` (or the manually dispatched `Update course data` GitHub Actions workflow), run `bun run parse`, and commit `scripts/raw-data.js` together with both generated files in `src/data/`. Verify the diff for unexpected course removals or malformed schedules. The monitor's endpoint, academic term, and registration round live in `monitor/index.js` and must be reviewed each registration period. The metadata date is derived from the Git history of `scripts/raw-data.js`, with Vietnam time used for uncommitted previews; unchanged input leaves the generated files untouched.
+Refresh `scripts/raw-data.js` with `bun run monitor:headless` (or the manually dispatched `Update course data` GitHub Actions workflow), run `bun run parse`, and commit `scripts/raw-data.js` together with both generated files in `src/data/` only when `src/data/courses.json` changed; otherwise discard the raw-data change. The monitor sorts object keys so API field order does not create diffs, but raw fields the parser ignores (enrolment counts, audit timestamps) still change often, and committing them would advance `lastUpdated` without any visible course change. The workflow applies the same rule. Verify the diff for unexpected course removals or malformed schedules. The monitor's endpoint, academic term, and registration round live in `monitor/index.js` and must be reviewed each registration period. The metadata date is derived from the Git history of `scripts/raw-data.js`, with Vietnam time used for uncommitted previews; unchanged input leaves the generated files untouched.
 
 ## Commit & Pull Request Guidelines
 
