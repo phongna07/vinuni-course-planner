@@ -1,20 +1,5 @@
 [
     {
-        "Course": "ACCT2010",
-        "Course Title": "Introduction to Financial Accounting",
-        "Section": "ACCT2010-20262-02",
-        "Dates": "2/17/2027 to 5/26/2027",
-        "Credits": "3.00",
-        "Instructor": "Nguyễn Vân Anh",
-        "Delivery Method": "Classroom",
-        "Schedule": [
-            {
-                "day": "Wednesday",
-                "time": "1:30PM to 4:30PM"
-            }
-        ]
-    },
-    {
         "Course": "FAID1010",
         "Course Title": "First Aid (a component in Healthy Lifestyle)",
         "Section": "FAIDFAL2615",
