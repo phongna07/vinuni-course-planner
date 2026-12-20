@@ -387,6 +387,56 @@
         ]
     },
     {
+        "Course": "COMP1020",
+        "Course Title": "Object Oriented Programming and Data Structures",
+        "Section": "COMP1020-20262-01",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Wong Kok Seng, Phạm Ngọc Tân, Cha Sung Deok, Tạ Anh Khoa, Nguyễn Tiến Hùng, Phạm Việt Hùng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "4:00PM to 6:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP1020",
+        "Course Title": "Object Oriented Programming and Data Structures",
+        "Section": "COMP1020-20262-02",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "4.00",
+        "Instructor": "Phạm Việt Hùng, Wong Kok Seng, Cha Sung Deok, Phạm Ngọc Tân, Tạ Anh Khoa, Nguyễn Tiến Hùng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:30AM to 11:45AM"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:30AM to 11:45AM"
+            }
+        ]
+    },
+    {
         "Course": "COMP2050",
         "Course Title": "Artificial Intelligence",
         "Section": "COMP2050-20262-01",
@@ -531,6 +581,63 @@
             },
             {
                 "day": "Thursday",
+                "time": "3:30PM to 5:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP4030",
+        "Course Title": "Cybersecurity",
+        "Section": "COMP4030-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Đình Đức Nhã",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 3:20PM"
+            },
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP4040",
+        "Course Title": "Data Mining and Big Data Analytics",
+        "Section": "COMP4040-20262-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Tuấn Bình",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Friday",
+                "time": "3:30PM to 5:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMP4040",
+        "Course Title": "Data Mining and Big Data Analytics",
+        "Section": "COMP4040-20262-02",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Tuấn Bình",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Friday",
                 "time": "3:30PM to 5:20PM"
             }
         ]
@@ -698,6 +805,29 @@
             {
                 "day": "Wednesday",
                 "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ELEC2020",
+        "Course Title": "Signals and Information",
+        "Section": "ELEC2020-20262-01",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "4.00",
+        "Instructor": "Kamel Nidal, Lê Hữu Hoàng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "3:30PM to 5:20PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "3:30PM to 4:45PM"
+            },
+            {
+                "day": "Friday",
+                "time": "3:30PM to 4:45PM"
             }
         ]
     },
@@ -1414,6 +1544,306 @@
         ]
     },
     {
+        "Course": "HASS1020",
+        "Course Title": "Marxism-Leninism Political Economy (Global Political Economy)",
+        "Section": "HASS1020-SPR27-01",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Huy Thám, Hoàng Trung Kiên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1020",
+        "Course Title": "Marxism-Leninism Political Economy (Global Political Economy)",
+        "Section": "HASS1020-SPR27-02",
+        "Dates": "2/19/2027 to 4/23/2027",
+        "Credits": "2.00",
+        "Instructor": "Đoàn Xuân Thủy, Chu Minh Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "8:30AM to 11:30AM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1020",
+        "Course Title": "Marxism-Leninism Political Economy (Global Political Economy)",
+        "Section": "HASS1020-SPR27-03",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Phạm Anh, Nguyễn Thị Ngọc Trâm",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1030",
+        "Course Title": "Scientific Socialism (Politics and Social Change)",
+        "Section": "HASS1030-SPR27-01",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Đỗ Thị Thạch, Phó Thị Ngọc Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1030",
+        "Course Title": "Scientific Socialism (Politics and Social Change)",
+        "Section": "HASS1030-SPR27-02",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Đỗ Thị Thạch, Lê Khánh Phương Uyên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1030",
+        "Course Title": "Scientific Socialism (Politics and Social Change)",
+        "Section": "HASS1030-SPR27-03",
+        "Dates": "2/18/2027 to 4/22/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Thị Hoa, Nguyễn Quang Minh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1030",
+        "Course Title": "Scientific Socialism (Politics and Social Change)",
+        "Section": "HASS1030-SPR27-04",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Khuất Thị Thanh Vân, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1030",
+        "Course Title": "Scientific Socialism (Politics and Social Change)",
+        "Section": "HASS1030-SPR27-05",
+        "Dates": "2/18/2027 to 4/22/2027",
+        "Credits": "2.00",
+        "Instructor": "Phạm Hoàng Giang, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1030",
+        "Course Title": "Scientific Socialism (Politics and Social Change)",
+        "Section": "HASS1030-SPR27-06",
+        "Dates": "2/20/2027 to 4/24/2027",
+        "Credits": "2.00",
+        "Instructor": "Ngô Đăng Toàn, Nguyễn Quang Minh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Saturday",
+                "time": "1:00PM to 4:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1041",
+        "Course Title": "Ho Chi Minh Ideology (Vietnam History and Culture II)",
+        "Section": "HASS1041-SPR27-01",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Doãn Thị Chín, Hoàng Trung Kiên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1041",
+        "Course Title": "Ho Chi Minh Ideology (Vietnam History and Culture II)",
+        "Section": "HASS1041-SPR27-02",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Doãn Thị Chín, Hoàng Trung Kiên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1041",
+        "Course Title": "Ho Chi Minh Ideology (Vietnam History and Culture II)",
+        "Section": "HASS1041-SPR27-03",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Trần Thị Minh Tuyết, Phạm Minh Đức",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1041",
+        "Course Title": "Ho Chi Minh Ideology (Vietnam History and Culture II)",
+        "Section": "HASS1041-SPR27-04",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Trần Thị Minh Tuyết, Phạm Minh Đức",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1041",
+        "Course Title": "Ho Chi Minh Ideology (Vietnam History and Culture II)",
+        "Section": "HASS1041-SPR27-05",
+        "Dates": "2/19/2027 to 4/23/2027",
+        "Credits": "2.00",
+        "Instructor": "Lê Thị Thảo, Nguyễn Kim Duy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:00PM to 4:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1041",
+        "Course Title": "Ho Chi Minh Ideology (Vietnam History and Culture II)",
+        "Section": "HASS1041-SPR27-06",
+        "Dates": "2/20/2027 to 4/24/2027",
+        "Credits": "2.00",
+        "Instructor": "Phùng Chí Kiên, Hoàng Trung Kiên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Saturday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1050",
+        "Course Title": "History of the Communist Party (Vietnam History and Culture I)",
+        "Section": "HASS1050-SPR27-01",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Mạnh Hà, Hoàng Trung Kiên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1050",
+        "Course Title": "History of the Communist Party (Vietnam History and Culture I)",
+        "Section": "HASS1050-SPR27-02",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Mạnh Hà, Nguyễn Kim Duy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1050",
+        "Course Title": "History of the Communist Party (Vietnam History and Culture I)",
+        "Section": "HASS1050-SPR27-03",
+        "Dates": "2/18/2027 to 4/22/2027",
+        "Credits": "2.00",
+        "Instructor": "Phan Thị Lệ Dung, Phó Thị Ngọc Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1050",
+        "Course Title": "History of the Communist Party (Vietnam History and Culture I)",
+        "Section": "HASS1050-SPR27-04",
+        "Dates": "2/19/2027 to 4/23/2027",
+        "Credits": "2.00",
+        "Instructor": "Vũ Thị Hồng Dung, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1050",
+        "Course Title": "History of the Communist Party (Vietnam History and Culture I)",
+        "Section": "HASS1050-SPR27-05",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Thị Lan Phương, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
         "Course": "IDEA1011",
         "Course Title": "Big Ideas: AI and the Knowledge Revolution",
         "Section": "IDEA1011-20262-01",
@@ -1474,6 +1904,66 @@
             {
                 "day": "Thursday",
                 "time": "1:30PM to 3:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "LAW1010",
+        "Course Title": "Introduction to Law",
+        "Section": "LAW1010-SPR27-01",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Đặng Minh Tuấn, Đậu Công Hiệp",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 10:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "LAW1010",
+        "Course Title": "Introduction to Law",
+        "Section": "LAW1010-SPR27-02",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Đặng Minh Tuấn, Đậu Công Hiệp",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "11:00AM to 12:50PM"
+            }
+        ]
+    },
+    {
+        "Course": "LAW1010",
+        "Course Title": "Introduction to Law",
+        "Section": "LAW1010-SPR27-03",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Đặng Minh Tuấn, Đậu Công Hiệp",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "LAW1010",
+        "Course Title": "Introduction to Law",
+        "Section": "LAW1010-SPR27-04",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Trần Điệp Thành, Phó Thị Ngọc Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:50AM"
             }
         ]
     },
@@ -2016,6 +2506,25 @@
             },
             {
                 "day": "Thursday",
+                "time": "3:30PM to 4:45PM"
+            }
+        ]
+    },
+    {
+        "Course": "MECE3030",
+        "Course Title": "Dynamics",
+        "Section": "MECE3030-20262-01",
+        "Dates": "2/17/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Đỗ Thọ Trường",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "3:30PM to 4:45PM"
+            },
+            {
+                "day": "Friday",
                 "time": "3:30PM to 4:45PM"
             }
         ]
@@ -3246,6 +3755,21 @@
             {
                 "day": "Tuesday",
                 "time": "3:30PM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PHYS2030",
+        "Course Title": "Physics III",
+        "Section": "PHYS2030-20262-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "2.00",
+        "Instructor": "Lê Văn Quỳnh, Vũ Khắc Đạt",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 3:20PM"
             }
         ]
     },

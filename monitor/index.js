@@ -21,11 +21,18 @@ const COURSE_SORT = {
     maHocPhan: 1,
     ten: 1,
 };
-const COURSE_CONDITION = {
+const SEMESTER_CONDITION = {
     loai: 'C',
     trangThaiLop: 'Mở',
+};
+// Sections attached to the registration round, as the portal lists them.
+const ROUND_CONDITION = {
+    ...SEMESTER_CONDITION,
     idDot: '6b26313d6903f1dc165c68f1',
 };
+// The round list omits open sections of the term that are not (yet) attached
+// to the round, so both lists are fetched and merged by section id.
+const COURSE_CONDITIONS = [ROUND_CONDITION, SEMESTER_CONDITION];
 
 const BROWSER_HEADER_NAMES = [
     'accept-language',
@@ -117,12 +124,12 @@ async function loadPageAndCaptureAuthorization(page, loadPage) {
     }
 }
 
-function buildCourseListUrl(pageNumber) {
+function buildCourseListUrl(pageNumber, condition = ROUND_CONDITION) {
     const url = new URL(COURSE_LIST_PATH, API_ORIGIN);
     url.searchParams.set('page', String(pageNumber));
     url.searchParams.set('limit', String(COURSE_LIMIT));
     url.searchParams.set('sort', JSON.stringify(COURSE_SORT));
-    url.searchParams.set('condition', JSON.stringify(COURSE_CONDITION));
+    url.searchParams.set('condition', JSON.stringify(condition));
     return url;
 }
 
@@ -170,9 +177,11 @@ async function fetchCoursePage(
     pageNumber,
     authorization,
     browserHeaders,
+    condition = ROUND_CONDITION,
     fetchImplementation = fetch
 ) {
-    const response = await fetchImplementation(buildCourseListUrl(pageNumber), {
+    const url = buildCourseListUrl(pageNumber, condition);
+    const response = await fetchImplementation(url, {
         method: 'GET',
         headers: {
             ...browserHeaders,
@@ -218,10 +227,11 @@ class InconsistentSnapshotError extends Error {
 async function fetchCoursePagesOnce(
     authorization,
     browserHeaders,
-    fetchPage
+    fetchPage,
+    condition
 ) {
     const firstPage = validateCoursePage(
-        await fetchPage(1, authorization, browserHeaders),
+        await fetchPage(1, authorization, browserHeaders, condition),
         1
     );
     const { limit, total } = firstPage.data;
@@ -229,7 +239,7 @@ async function fetchCoursePagesOnce(
     const remainingPages = await Promise.all(
         Array.from({ length: pageCount - 1 }, (_, index) => index + 2)
             .map((pageNumber) =>
-                fetchPage(pageNumber, authorization, browserHeaders)
+                fetchPage(pageNumber, authorization, browserHeaders, condition)
             )
     );
     const pages = [firstPage, ...remainingPages].map((page, index) =>
@@ -273,14 +283,16 @@ async function fetchAllCoursePages(
         attempts = SNAPSHOT_ATTEMPTS,
         retryDelayMs = SNAPSHOT_RETRY_DELAY_MS,
         wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
-    } = {}
+    } = {},
+    condition = ROUND_CONDITION
 ) {
     for (let attempt = 1; ; attempt += 1) {
         try {
             return await fetchCoursePagesOnce(
                 authorization,
                 browserHeaders,
-                fetchPage
+                fetchPage,
+                condition
             );
         } catch (error) {
             if (
@@ -297,6 +309,56 @@ async function fetchAllCoursePages(
             await wait(retryDelayMs);
         }
     }
+}
+
+function compareCourseRecords(first, second) {
+    for (const key of ['maHocPhan', 'ten', '_id']) {
+        const a = String(first[key] ?? '');
+        const b = String(second[key] ?? '');
+
+        if (a !== b) return a < b ? -1 : 1;
+    }
+
+    return 0;
+}
+
+/**
+ * Merge several course-list snapshots into one deduplicated, deterministically
+ * ordered list, re-paginated in the API's page shape so the parser can keep
+ * validating page numbers and totals. Records are identified by `_id`; the
+ * first snapshot that contains a record wins.
+ */
+function mergeCoursePages(snapshots, limit = COURSE_LIMIT) {
+    const recordsById = new Map();
+
+    for (const pages of snapshots) {
+        for (const page of pages) {
+            for (const record of page.data.result) {
+                if (typeof record?._id !== 'string' || record._id === '') {
+                    throw new Error('Course-list record is missing an _id');
+                }
+
+                if (!recordsById.has(record._id)) {
+                    recordsById.set(record._id, record);
+                }
+            }
+        }
+    }
+
+    const records = [...recordsById.values()].sort(compareCourseRecords);
+    const total = records.length;
+    const pageCount = Math.max(1, Math.ceil(total / limit));
+
+    return Array.from({ length: pageCount }, (_, index) => ({
+        success: true,
+        data: {
+            limit,
+            page: index + 1,
+            result: records.slice(index * limit, (index + 1) * limit),
+            skip: index * limit,
+            total,
+        },
+    }));
 }
 
 function sanitizeCoursePages(pages) {
@@ -375,20 +437,35 @@ async function fetchAndWriteCourseData(
         fetchPage = fetchCoursePage,
         outputPath = RAW_DATA_PATH,
         retry,
+        conditions = COURSE_CONDITIONS,
     } = {}
 ) {
-    const pages = await fetchAllCoursePages(
-        authorization,
-        browserHeaders,
-        fetchPage,
-        retry
-    );
+    const snapshots = [];
+
+    // Sequential, so the two lists are fetched as close together as possible
+    // without doubling the concurrent load on the API.
+    for (const condition of conditions) {
+        snapshots.push(await fetchAllCoursePages(
+            authorization,
+            browserHeaders,
+            fetchPage,
+            retry,
+            condition
+        ));
+    }
+
+    const pages = mergeCoursePages(snapshots);
     const changed = await writeRawDataAtomically(
         serializeRawData(pages),
         outputPath
     );
 
-    return { changed, pageCount: pages.length, recordCount: pages[0].data.total };
+    return {
+        changed,
+        pageCount: pages.length,
+        recordCount: pages[0].data.total,
+        snapshotCounts: snapshots.map((snapshot) => snapshot[0].data.total),
+    };
 }
 
 async function captureAuthorization(headless) {
@@ -417,13 +494,17 @@ async function runAutomation() {
 
     console.log(`[${timestamp()}] Bearer token captured.`);
 
-    const { changed, pageCount, recordCount } =
+    const { changed, pageCount, recordCount, snapshotCounts } =
         await fetchAndWriteCourseData(authorization, browserHeaders);
     const status = changed ? 'Updated' : 'No changes to';
 
     console.log(
+        `[${timestamp()}] Fetched ${snapshotCounts[0]} round sections and ` +
+        `${snapshotCounts[1]} semester sections.`
+    );
+    console.log(
         `[${timestamp()}] ${status} scripts/raw-data.js with ` +
-        `${recordCount} records across ${pageCount} pages.`
+        `${recordCount} merged records across ${pageCount} pages.`
     );
 }
 
@@ -438,6 +519,7 @@ module.exports = {
     fetchAllCoursePages,
     fetchAndWriteCourseData,
     getHeadlessOption,
+    mergeCoursePages,
     sanitizeCoursePages,
     serializeRawData,
     sortObjectKeys,

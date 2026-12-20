@@ -9,6 +9,7 @@ const {
     fetchAllCoursePages,
     fetchAndWriteCourseData,
     getHeadlessOption,
+    mergeCoursePages,
     sanitizeCoursePages,
     serializeRawData,
     sortObjectKeys,
@@ -28,7 +29,7 @@ function createPage(page, total, resultCount, overrides = {}) {
             total,
             result: Array.from(
                 { length: resultCount },
-                (_, index) => ({ id: `${page}-${index}` })
+                (_, index) => ({ _id: `${page}-${index}` })
             ),
         },
         ...overrides,
@@ -202,6 +203,77 @@ test('a complete changed fetch replaces the raw-data file', async (t) => {
         outputPath: filePath,
     });
 
-    assert.deepEqual(result, { changed: true, pageCount: 1, recordCount: 1 });
+    assert.deepEqual(result, {
+        changed: true,
+        pageCount: 1,
+        recordCount: 1,
+        snapshotCounts: [1, 1],
+    });
     assert.match(fs.readFileSync(filePath, 'utf8'), /^export const TABLES = /);
+});
+
+function createSnapshot(records, limit = 100) {
+    return [{ success: true, data: { page: 1, limit, total: records.length, result: records } }];
+}
+
+test('mergeCoursePages keeps one copy of sections present in both lists', () => {
+    const round = createSnapshot([
+        { _id: 'a', maHocPhan: 'COMP1010', ten: 'COMP1010-01', source: 'round' },
+    ]);
+    const semester = createSnapshot([
+        { _id: 'a', maHocPhan: 'COMP1010', ten: 'COMP1010-01', source: 'semester' },
+        { _id: 'b', maHocPhan: 'ACCT2010', ten: 'ACCT2010-01' },
+    ]);
+
+    const [page] = mergeCoursePages([round, semester]);
+
+    assert.equal(page.data.total, 2);
+    assert.deepEqual(page.data.result.map((record) => record._id), ['b', 'a']);
+    assert.equal(page.data.result[1].source, 'round');
+});
+
+test('mergeCoursePages re-paginates into consistent pages', () => {
+    const records = Array.from({ length: 5 }, (_, index) => ({
+        _id: `id-${index}`,
+        maHocPhan: `C${index}`,
+        ten: `C${index}-01`,
+    }));
+
+    const pages = mergeCoursePages([createSnapshot(records.slice(0, 3)), createSnapshot(records)], 2);
+
+    assert.deepEqual(pages.map(({ data }) => [data.page, data.skip, data.total, data.result.length]), [
+        [1, 0, 5, 2],
+        [2, 2, 5, 2],
+        [3, 4, 5, 1],
+    ]);
+});
+
+test('mergeCoursePages rejects records without an id', () => {
+    assert.throws(
+        () => mergeCoursePages([createSnapshot([{ maHocPhan: 'X' }])]),
+        /missing an _id/
+    );
+});
+
+test('fetchAndWriteCourseData fetches the round and semester lists', async (t) => {
+    const filePath = createTemporaryFile(t);
+    const conditions = [];
+    const fetchPage = async (pageNumber, authorization, headers, condition) => {
+        conditions.push(condition);
+        const records = condition.idDot
+            ? [{ _id: 'in-round', maHocPhan: 'B' }]
+            : [{ _id: 'in-round', maHocPhan: 'B' }, { _id: 'extra', maHocPhan: 'A' }];
+        return createSnapshot(records)[0];
+    };
+
+    const result = await fetchAndWriteCourseData('Bearer token', {}, {
+        fetchPage,
+        outputPath: filePath,
+    });
+
+    assert.equal(conditions.length, 2);
+    assert.equal(typeof conditions[0].idDot, 'string');
+    assert.equal('idDot' in conditions[1], false);
+    assert.deepEqual(result.snapshotCounts, [1, 2]);
+    assert.equal(result.recordCount, 2);
 });
