@@ -1495,6 +1495,97 @@
         ]
     },
     {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-03",
+        "Dates": "2/16/2027 to 4/22/2027",
+        "Credits": "2.00",
+        "Instructor": "Losavio Antonio Martin, Lương Thị Hồng Lan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:00PM to 1:50PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:00PM to 1:50PM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-04",
+        "Dates": "2/15/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Đỗ Hà Trang, Losavio Antonio Martin",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "10:30AM to 11:20AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:30AM to 11:20AM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-05",
+        "Dates": "2/15/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Nichols Jon William, Đỗ Hà Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 9:50AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 9:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-102",
+        "Dates": "2/16/2027 to 4/22/2027",
+        "Credits": "2.00",
+        "Instructor": "Losavio Antonio Martin, Đỗ Hà Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "12:00PM to 12:50PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00PM to 12:50PM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1040",
+        "Course Title": "Interpersonal and Multimedia Communication",
+        "Section": "ENGL1040-SPR27-01",
+        "Dates": "2/18/2027 to 4/22/2027",
+        "Credits": "2.00",
+        "Instructor": "Tan Kok Kee, Lương Thị Hồng Lan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "11:00AM to 12:50PM"
+            }
+        ]
+    },
+    {
         "Course": "ENTR3010",
         "Course Title": "Entrepreneurship Perspectives",
         "Section": "ENTR3010-20262-01",
@@ -2497,6 +2588,21 @@
         ]
     },
     {
+        "Course": "KORE1010",
+        "Course Title": "Korean Language and Culture",
+        "Section": "KORE1010-SPR27-01",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Kim Keum Hee, Phạm Khánh Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "2:00PM to 3:50PM"
+            }
+        ]
+    },
+    {
         "Course": "LAW1010",
         "Course Title": "Introduction to Law",
         "Section": "LAW1010-SPR27-01",
@@ -2530,7 +2636,7 @@
         "Course": "LAW1010",
         "Course Title": "Introduction to Law",
         "Section": "LAW1010-SPR27-03",
-        "Dates": "2/16/2027 to 4/20/2027",
+        "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "2.00",
         "Instructor": "Đặng Minh Tuấn, Đậu Công Hiệp",
         "Delivery Method": "Classroom",
@@ -2545,7 +2651,7 @@
         "Course": "LAW1010",
         "Course Title": "Introduction to Law",
         "Section": "LAW1010-SPR27-04",
-        "Dates": "2/17/2027 to 4/21/2027",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "2.00",
         "Instructor": "Trần Điệp Thành, Phó Thị Ngọc Huyền",
         "Delivery Method": "Classroom",
@@ -2583,6 +2689,59 @@
             {
                 "day": "Monday",
                 "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "LEAD1031",
+        "Course Title": "Leadership and Teambuilding Bootcamp",
+        "Section": "LEAD1031-SPR27-01",
+        "Dates": "3/13/2027 to 3/13/2027",
+        "Credits": "2.00",
+        "Instructor": "Myles Liam Lynch, Nguyễn Thị Hoàng Ánh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Saturday",
+                "time": "5:00AM to 8:55PM"
+            }
+        ]
+    },
+    {
+        "Course": "LEAD1031",
+        "Course Title": "Leadership and Teambuilding Bootcamp",
+        "Section": "LEAD1031-SPR27-02",
+        "Dates": "3/20/2027 to 3/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Myles Liam Lynch, Nguyễn Thị Hoàng Ánh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Saturday",
+                "time": "5:00AM to 8:55PM"
+            },
+            {
+                "day": "Sunday",
+                "time": "5:00AM to 8:55PM"
+            }
+        ]
+    },
+    {
+        "Course": "LEAD1031",
+        "Course Title": "Leadership and Teambuilding Bootcamp",
+        "Section": "LEAD1031-SPR27-06",
+        "Dates": "4/17/2027 to 4/18/2027",
+        "Credits": "2.00",
+        "Instructor": "Myles Liam Lynch, Nguyễn Thị Hoàng Ánh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Saturday",
+                "time": "5:00AM to 8:55PM"
+            },
+            {
+                "day": "Sunday",
+                "time": "5:00AM to 8:55PM"
             }
         ]
     },
@@ -4423,6 +4582,81 @@
         ]
     },
     {
+        "Course": "PSYC3041",
+        "Course Title": "Educational Psychology",
+        "Section": "PSYC3041-SPR27-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Hoàng Thị Thanh Huệ, Phùng Mai Linh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "PSYC3061",
+        "Course Title": "Psychopathology",
+        "Section": "PSYC3061-SPR27-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Gelzhiser Justin Adam, Chu Minh Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PSYC3071",
+        "Course Title": "Workplace Training and Interventions",
+        "Section": "PSYC3071-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Ngô Mai Trang, Đỗ Hà Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "2:30PM to 5:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PSYC3080",
+        "Course Title": "Theories of Counseling and Psychotherapy",
+        "Section": "PSYC3080-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Gelzhiser Justin Adam, Đỗ Hà Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PSYC3100",
+        "Course Title": "Teams in Organizations",
+        "Section": "PSYC3100-SPR27-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Gelzhiser Justin Adam, Phùng Mai Linh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
         "Course": "STAT1011",
         "Course Title": "Statistics for Social Sciences",
         "Section": "STAT1011-SPR27-01",
@@ -4508,6 +4742,21 @@
         "Schedule": [
             {
                 "day": "Monday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "THINK1010",
+        "Course Title": "Critical and Creative Thinking",
+        "Section": "THINK1010-SPR27-02",
+        "Dates": "2/19/2027 to 4/23/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Quang Minh, Michael John Clark",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
                 "time": "1:30PM to 3:20PM"
             }
         ]
