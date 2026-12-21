@@ -3922,9 +3922,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27d13376870fd94b53856c",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b2891a176870fd94b5388d5",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b2891a276870fd94b5388d6",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b2891a276870fd94b5388d7",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b2891a276870fd94b5388d8",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b2891a276870fd94b5388d9",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "11:00",
               "gioKetThuc": "12:49",
               "id": "0",
@@ -4016,7 +4036,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "nt40T3doQ-w4QJVfKlPHb",
+          "syncSessionId": "dd8zk3Gq8wLTcTFs06XJl",
           "ten": "ARTS1030_22-SPR27-01",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -4155,6 +4175,71 @@ export const TABLES = [
               "thoiGianKetThuc": "2027-04-19T05:49:00.000Z",
               "tietBatDau": 73,
               "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2891a176870fd94b5388d5",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-26",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-26T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-26T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2891a276870fd94b5388d6",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-03",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-03T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-03T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2891a276870fd94b5388d7",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-10",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-10T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-10T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2891a276870fd94b5388d8",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-17",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-17T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-17T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2891a276870fd94b5388d9",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-24",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-24T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-24T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
             }
           ],
           "thongTinDonVi": null,
@@ -4167,9 +4252,9 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-21T02:12:04.793Z",
-          "updatedById": "3fea9468-6a43-41e0-adfc-6bb2dc3b2a7a",
-          "updatedByUsername": "hang.tt@vinuni.edu.vn",
+          "updatedAt": "2026-12-21T02:40:40.473Z",
+          "updatedById": "13ab9a13-7b32-4de8-9e7e-1c4d3cfcdb9b",
+          "updatedByUsername": "huyen.pa@vinuni.edu.vn",
           "urlFileKy": null,
           "xepTkb": true
         },
@@ -59747,9 +59832,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27cac976870fd94b5384cf",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b288fa07aed5877b25f794c",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b288fa07aed5877b25f794d",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b288fa17aed5877b25f794e",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b288fa17aed5877b25f794f",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b288fa17aed5877b25f7950",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "13:00",
               "gioKetThuc": "13:49",
               "id": "0",
@@ -59805,9 +59910,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27cb5476870fd94b5384db",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b288fa17aed5877b25f7951",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b288fa17aed5877b25f7952",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b288fa17aed5877b25f7953",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b288fa17aed5877b25f7954",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b288fa17aed5877b25f7955",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "13:00",
               "gioKetThuc": "13:49",
               "id": "1",
@@ -59899,7 +60024,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "u0zBsa6P488R_NTGkCdrf",
+          "syncSessionId": "kWbRAnly_ZIu1Hin4tfpr",
           "ten": "ENGL1030-SPR27-01",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -59909,6 +60034,97 @@ export const TABLES = [
           },
           "thoiGianNopDiem": null,
           "thoiKhoaBieuList": [
+            {
+              "_id": "6b27cac876870fd94b5384c6",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-15",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-15T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-15T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b27cac976870fd94b5384c7",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-22",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-22T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-22T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b27cac976870fd94b5384c8",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-01",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-01T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-01T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b27cac976870fd94b5384c9",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-08",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-08T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-08T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b27cac976870fd94b5384ca",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-15",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-15T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-15T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b27cac976870fd94b5384cb",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-22",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-22T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-22T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b27cac976870fd94b5384cc",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-29",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-29T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-29T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
             {
               "_id": "6b27cac976870fd94b5384cd",
               "hinhThucGiangDay": "Trực tiếp",
@@ -60079,93 +60295,132 @@ export const TABLES = [
               "tietKetThuc": 106
             },
             {
-              "_id": "6b27cac976870fd94b5384c7",
+              "_id": "6b288fa07aed5877b25f794c",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Lý thuyết",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-02-22",
+              "ngay": "2027-04-26",
               "nhanSuSsoId": null,
               "phongHoc": null,
-              "thoiGianBatDau": "2027-02-22T06:00:00.000Z",
-              "thoiGianKetThuc": "2027-02-22T06:49:00.000Z",
+              "thoiGianBatDau": "2027-04-26T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-26T06:49:00.000Z",
               "tietBatDau": 97,
               "tietKetThuc": 106
             },
             {
-              "_id": "6b27cac976870fd94b5384c8",
+              "_id": "6b288fa07aed5877b25f794d",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Lý thuyết",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-03-01",
+              "ngay": "2027-05-03",
               "nhanSuSsoId": null,
               "phongHoc": null,
-              "thoiGianBatDau": "2027-03-01T06:00:00.000Z",
-              "thoiGianKetThuc": "2027-03-01T06:49:00.000Z",
+              "thoiGianBatDau": "2027-05-03T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-03T06:49:00.000Z",
               "tietBatDau": 97,
               "tietKetThuc": 106
             },
             {
-              "_id": "6b27cac976870fd94b5384c9",
+              "_id": "6b288fa17aed5877b25f794e",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Lý thuyết",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-03-08",
+              "ngay": "2027-05-10",
               "nhanSuSsoId": null,
               "phongHoc": null,
-              "thoiGianBatDau": "2027-03-08T06:00:00.000Z",
-              "thoiGianKetThuc": "2027-03-08T06:49:00.000Z",
+              "thoiGianBatDau": "2027-05-10T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-10T06:49:00.000Z",
               "tietBatDau": 97,
               "tietKetThuc": 106
             },
             {
-              "_id": "6b27cac976870fd94b5384ca",
+              "_id": "6b288fa17aed5877b25f794f",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Lý thuyết",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-03-15",
+              "ngay": "2027-05-17",
               "nhanSuSsoId": null,
               "phongHoc": null,
-              "thoiGianBatDau": "2027-03-15T06:00:00.000Z",
-              "thoiGianKetThuc": "2027-03-15T06:49:00.000Z",
+              "thoiGianBatDau": "2027-05-17T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-17T06:49:00.000Z",
               "tietBatDau": 97,
               "tietKetThuc": 106
             },
             {
-              "_id": "6b27cac876870fd94b5384c6",
+              "_id": "6b288fa17aed5877b25f7950",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Lý thuyết",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-02-15",
+              "ngay": "2027-05-24",
               "nhanSuSsoId": null,
               "phongHoc": null,
-              "thoiGianBatDau": "2027-02-15T06:00:00.000Z",
-              "thoiGianKetThuc": "2027-02-15T06:49:00.000Z",
+              "thoiGianBatDau": "2027-05-24T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-24T06:49:00.000Z",
               "tietBatDau": 97,
               "tietKetThuc": 106
             },
             {
-              "_id": "6b27cac976870fd94b5384cb",
+              "_id": "6b288fa17aed5877b25f7951",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Lý thuyết",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-03-22",
+              "ngay": "2027-04-28",
               "nhanSuSsoId": null,
               "phongHoc": null,
-              "thoiGianBatDau": "2027-03-22T06:00:00.000Z",
-              "thoiGianKetThuc": "2027-03-22T06:49:00.000Z",
+              "thoiGianBatDau": "2027-04-28T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-28T06:49:00.000Z",
               "tietBatDau": 97,
               "tietKetThuc": 106
             },
             {
-              "_id": "6b27cac976870fd94b5384cc",
+              "_id": "6b288fa17aed5877b25f7952",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Lý thuyết",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-03-29",
+              "ngay": "2027-05-05",
               "nhanSuSsoId": null,
               "phongHoc": null,
-              "thoiGianBatDau": "2027-03-29T06:00:00.000Z",
-              "thoiGianKetThuc": "2027-03-29T06:49:00.000Z",
+              "thoiGianBatDau": "2027-05-05T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-05T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fa17aed5877b25f7953",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-12",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-12T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-12T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fa17aed5877b25f7954",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-19",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-19T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-19T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fa17aed5877b25f7955",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-26",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-26T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-26T06:49:00.000Z",
               "tietBatDau": 97,
               "tietKetThuc": 106
             }
@@ -60180,9 +60435,9 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-21T02:20:26.205Z",
-          "updatedById": "3fea9468-6a43-41e0-adfc-6bb2dc3b2a7a",
-          "updatedByUsername": "hang.tt@vinuni.edu.vn",
+          "updatedAt": "2026-12-21T02:32:06.329Z",
+          "updatedById": "13ab9a13-7b32-4de8-9e7e-1c4d3cfcdb9b",
+          "updatedByUsername": "huyen.pa@vinuni.edu.vn",
           "urlFileKy": null,
           "xepTkb": true
         },
@@ -60359,9 +60614,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27cce97aed5877b25f75ac",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b53889a",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b53889b",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b53889c",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b53889d",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b53889e",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "13:00",
               "gioKetThuc": "13:49",
               "id": "0",
@@ -60417,9 +60692,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27ccea7aed5877b25f75b6",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b53889f",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b5388a0",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b5388a1",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b5388a2",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b288fc976870fd94b5388a3",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "13:00",
               "gioKetThuc": "13:49",
               "id": "1",
@@ -60558,7 +60853,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "EA6KbPMCcfBrZbDN3zwWs",
+          "syncSessionId": "H1rjCyT2tXkp7lvEYHww1",
           "ten": "ENGL1030-SPR27-03",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -60827,6 +61122,136 @@ export const TABLES = [
               "thoiGianKetThuc": "2027-04-22T06:49:00.000Z",
               "tietBatDau": 97,
               "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b53889a",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-27",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-27T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-27T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b53889b",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-04",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-04T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-04T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b53889c",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-11",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-11T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-11T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b53889d",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-18",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-18T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-18T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b53889e",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-25",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-25T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-25T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b53889f",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-29",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-29T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-29T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b5388a0",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-06",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-06T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-06T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b5388a1",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-13",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-13T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-13T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b5388a2",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-20",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-20T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-20T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
+            },
+            {
+              "_id": "6b288fc976870fd94b5388a3",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-27",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-27T06:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-27T06:49:00.000Z",
+              "tietBatDau": 97,
+              "tietKetThuc": 106
             }
           ],
           "thongTinDonVi": null,
@@ -60839,9 +61264,9 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-21T02:21:22.927Z",
-          "updatedById": "3fea9468-6a43-41e0-adfc-6bb2dc3b2a7a",
-          "updatedByUsername": "hang.tt@vinuni.edu.vn",
+          "updatedAt": "2026-12-21T02:32:50.107Z",
+          "updatedById": "13ab9a13-7b32-4de8-9e7e-1c4d3cfcdb9b",
+          "updatedByUsername": "huyen.pa@vinuni.edu.vn",
           "urlFileKy": null,
           "xepTkb": true
         },
@@ -61014,9 +61439,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27cdcd76870fd94b538503",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388a6",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388a7",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388a8",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388a9",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388aa",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,13,14,15,16,17,18,19,20",
               "gioBatDau": "10:30",
               "gioKetThuc": "11:19",
               "id": "0",
@@ -61072,9 +61517,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27cdce76870fd94b53850d",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388ab",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388ac",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388ad",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388ae",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b288ffc76870fd94b5388af",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "10:30",
               "gioKetThuc": "11:19",
               "id": "1",
@@ -61213,7 +61678,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "lLkrqra-ku0_E74UMS-nI",
+          "syncSessionId": "pGpYQl93BcejWPB7_pu_2",
           "ten": "ENGL1030-SPR27-04",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -61469,6 +61934,136 @@ export const TABLES = [
               "thoiGianKetThuc": "2027-04-21T04:19:00.000Z",
               "tietBatDau": 67,
               "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388a6",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-26",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-26T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-04-26T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388a7",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-03",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-03T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-03T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388a8",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-10",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-10T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-10T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388a9",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-17",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-17T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-17T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388aa",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-24",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-24T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-24T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388ab",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-28",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-28T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-04-28T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388ac",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-05",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-05T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-05T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388ad",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-12",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-12T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-12T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388ae",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-19",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-19T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-19T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
+            },
+            {
+              "_id": "6b288ffc76870fd94b5388af",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-26",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-26T03:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-26T04:19:00.000Z",
+              "tietBatDau": 67,
+              "tietKetThuc": 76
             }
           ],
           "thongTinDonVi": null,
@@ -61481,9 +62076,9 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-21T02:24:40.901Z",
-          "updatedById": "3fea9468-6a43-41e0-adfc-6bb2dc3b2a7a",
-          "updatedByUsername": "hang.tt@vinuni.edu.vn",
+          "updatedAt": "2026-12-21T02:33:43.452Z",
+          "updatedById": "13ab9a13-7b32-4de8-9e7e-1c4d3cfcdb9b",
+          "updatedByUsername": "huyen.pa@vinuni.edu.vn",
           "urlFileKy": null,
           "xepTkb": true
         },
@@ -61660,9 +62255,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27ce6e76870fd94b53851d",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b28902c76870fd94b5388b2",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b28902c76870fd94b5388b3",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b28902c76870fd94b5388b4",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b28902c76870fd94b5388b5",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b28902d76870fd94b5388b6",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "09:00",
               "gioKetThuc": "09:49",
               "id": "0",
@@ -61718,9 +62333,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27ce6f76870fd94b538527",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b28902d76870fd94b5388b7",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b28902d76870fd94b5388b8",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b28902d76870fd94b5388b9",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b28902d76870fd94b5388ba",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b28902d76870fd94b5388bb",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "09:00",
               "gioKetThuc": "09:49",
               "id": "1",
@@ -61859,7 +62494,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "--saI_JOyJEOJZgQiPd0S",
+          "syncSessionId": "ZtnyUavLy7C7aC3cQHKZ6",
           "ten": "ENGL1030-SPR27-05",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -61869,6 +62504,32 @@ export const TABLES = [
           },
           "thoiGianNopDiem": null,
           "thoiKhoaBieuList": [
+            {
+              "_id": "6b27ce6e76870fd94b538517",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-08",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-08T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-08T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b27ce6e76870fd94b538519",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-22",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-22T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-22T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
             {
               "_id": "6b27ce6e76870fd94b538514",
               "hinhThucGiangDay": "Trực tiếp",
@@ -61909,19 +62570,6 @@ export const TABLES = [
               "tietKetThuc": 58
             },
             {
-              "_id": "6b27ce6e76870fd94b538517",
-              "hinhThucGiangDay": "Trực tiếp",
-              "loaiHinhHocTap": "Lý thuyết",
-              "maNhomTietHoc": "FALL26",
-              "ngay": "2027-03-08",
-              "nhanSuSsoId": null,
-              "phongHoc": null,
-              "thoiGianBatDau": "2027-03-08T02:00:00.000Z",
-              "thoiGianKetThuc": "2027-03-08T02:49:00.000Z",
-              "tietBatDau": 49,
-              "tietKetThuc": 58
-            },
-            {
               "_id": "6b27ce6e76870fd94b538518",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Lý thuyết",
@@ -61931,19 +62579,6 @@ export const TABLES = [
               "phongHoc": null,
               "thoiGianBatDau": "2027-03-15T02:00:00.000Z",
               "thoiGianKetThuc": "2027-03-15T02:49:00.000Z",
-              "tietBatDau": 49,
-              "tietKetThuc": 58
-            },
-            {
-              "_id": "6b27ce6e76870fd94b538519",
-              "hinhThucGiangDay": "Trực tiếp",
-              "loaiHinhHocTap": "Lý thuyết",
-              "maNhomTietHoc": "FALL26",
-              "ngay": "2027-03-22",
-              "nhanSuSsoId": null,
-              "phongHoc": null,
-              "thoiGianBatDau": "2027-03-22T02:00:00.000Z",
-              "thoiGianKetThuc": "2027-03-22T02:49:00.000Z",
               "tietBatDau": 49,
               "tietKetThuc": 58
             },
@@ -62128,6 +62763,136 @@ export const TABLES = [
               "thoiGianKetThuc": "2027-04-21T02:49:00.000Z",
               "tietBatDau": 49,
               "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902c76870fd94b5388b2",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-26",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-26T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-26T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902c76870fd94b5388b3",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-03",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-03T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-03T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902c76870fd94b5388b4",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-10",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-10T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-10T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902c76870fd94b5388b5",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-17",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-17T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-17T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902d76870fd94b5388b6",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-24",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-24T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-24T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902d76870fd94b5388b7",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-28",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-28T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-28T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902d76870fd94b5388b8",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-05",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-05T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-05T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902d76870fd94b5388b9",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-12",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-12T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-12T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902d76870fd94b5388ba",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-19",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-19T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-19T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
+            },
+            {
+              "_id": "6b28902d76870fd94b5388bb",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-26",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-26T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-26T02:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 58
             }
           ],
           "thongTinDonVi": null,
@@ -62140,9 +62905,9 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-21T02:25:32.123Z",
-          "updatedById": "3fea9468-6a43-41e0-adfc-6bb2dc3b2a7a",
-          "updatedByUsername": "hang.tt@vinuni.edu.vn",
+          "updatedAt": "2026-12-21T02:34:30.168Z",
+          "updatedById": "13ab9a13-7b32-4de8-9e7e-1c4d3cfcdb9b",
+          "updatedByUsername": "huyen.pa@vinuni.edu.vn",
           "urlFileKy": null,
           "xepTkb": true
         },
@@ -62319,9 +63084,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27cc7276870fd94b5384eb",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b2890ae7aed5877b25f795b",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b2890ae7aed5877b25f795c",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b2890ae7aed5877b25f795d",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b2890ae7aed5877b25f795e",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b2890ae7aed5877b25f795f",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "12:00",
               "gioKetThuc": "12:49",
               "id": "0",
@@ -62377,9 +63162,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27cc7276870fd94b5384f5",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b2890ae7aed5877b25f7960",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b2890ae7aed5877b25f7961",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b2890af7aed5877b25f7962",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b2890af7aed5877b25f7963",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b2890af7aed5877b25f7964",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "12:00",
               "gioKetThuc": "12:49",
               "id": "1",
@@ -62518,7 +63323,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "wgZWlsnlMwxN69e7NWqBp",
+          "syncSessionId": "91sO6NdYaSEKBvhq9MheF",
           "ten": "ENGL1030-SPR27-102",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -62528,32 +63333,6 @@ export const TABLES = [
           },
           "thoiGianNopDiem": null,
           "thoiKhoaBieuList": [
-            {
-              "_id": "6b27cc7176870fd94b5384e2",
-              "hinhThucGiangDay": "Trực tiếp",
-              "loaiHinhHocTap": "Lý thuyết",
-              "maNhomTietHoc": "FALL26",
-              "ngay": "2027-02-16",
-              "nhanSuSsoId": null,
-              "phongHoc": null,
-              "thoiGianBatDau": "2027-02-16T05:00:00.000Z",
-              "thoiGianKetThuc": "2027-02-16T05:49:00.000Z",
-              "tietBatDau": 85,
-              "tietKetThuc": 94
-            },
-            {
-              "_id": "6b27cc7176870fd94b5384e3",
-              "hinhThucGiangDay": "Trực tiếp",
-              "loaiHinhHocTap": "Lý thuyết",
-              "maNhomTietHoc": "FALL26",
-              "ngay": "2027-02-23",
-              "nhanSuSsoId": null,
-              "phongHoc": null,
-              "thoiGianBatDau": "2027-02-23T05:00:00.000Z",
-              "thoiGianKetThuc": "2027-02-23T05:49:00.000Z",
-              "tietBatDau": 85,
-              "tietKetThuc": 94
-            },
             {
               "_id": "6b27cc7176870fd94b5384e4",
               "hinhThucGiangDay": "Trực tiếp",
@@ -62603,6 +63382,32 @@ export const TABLES = [
               "phongHoc": null,
               "thoiGianBatDau": "2027-03-23T05:00:00.000Z",
               "thoiGianKetThuc": "2027-03-23T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b27cc7176870fd94b5384e2",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-16",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-16T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-16T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b27cc7176870fd94b5384e3",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-23",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-23T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-23T05:49:00.000Z",
               "tietBatDau": 85,
               "tietKetThuc": 94
             },
@@ -62787,6 +63592,136 @@ export const TABLES = [
               "thoiGianKetThuc": "2027-04-22T05:49:00.000Z",
               "tietBatDau": 85,
               "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890ae7aed5877b25f795b",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-27",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-27T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-27T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890ae7aed5877b25f795c",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-04",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-04T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-04T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890ae7aed5877b25f795d",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-11",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-11T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-11T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890ae7aed5877b25f795e",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-18",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-18T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-18T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890ae7aed5877b25f795f",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-25",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-25T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-25T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890ae7aed5877b25f7960",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-29",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-29T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-29T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890ae7aed5877b25f7961",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-06",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-06T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-06T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890af7aed5877b25f7962",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-13",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-13T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-13T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890af7aed5877b25f7963",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-20",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-20T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-20T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2890af7aed5877b25f7964",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-27",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-27T05:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-27T05:49:00.000Z",
+              "tietBatDau": 85,
+              "tietKetThuc": 94
             }
           ],
           "thongTinDonVi": null,
@@ -62799,9 +63734,9 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-21T02:26:32.237Z",
-          "updatedById": "3fea9468-6a43-41e0-adfc-6bb2dc3b2a7a",
-          "updatedByUsername": "hang.tt@vinuni.edu.vn",
+          "updatedAt": "2026-12-21T02:36:39.367Z",
+          "updatedById": "13ab9a13-7b32-4de8-9e7e-1c4d3cfcdb9b",
+          "updatedByUsername": "huyen.pa@vinuni.edu.vn",
           "urlFileKy": null,
           "xepTkb": true
         },
@@ -62978,9 +63913,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27cf877aed5877b25f75d1",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b2891107aed5877b25f7967",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b2891107aed5877b25f7968",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b2891107aed5877b25f7969",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b2891107aed5877b25f796a",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b2891107aed5877b25f796b",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "11:00",
               "gioKetThuc": "12:49",
               "id": "0",
@@ -63119,7 +64074,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "AAKs7CCwSrh3qAuIo4OHT",
+          "syncSessionId": "V_efELUiMGUdKxHBdD4pS",
           "ten": "ENGL1040-SPR27-01",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -63195,6 +64150,45 @@ export const TABLES = [
               "tietKetThuc": 94
             },
             {
+              "_id": "6b2891107aed5877b25f7968",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-06",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-06T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-06T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2891107aed5877b25f7969",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-13",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-13T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-13T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2891107aed5877b25f796a",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-20",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-20T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-20T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
+            },
+            {
               "_id": "6b27cf877aed5877b25f75cd",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Lý thuyết",
@@ -63258,6 +64252,32 @@ export const TABLES = [
               "thoiGianKetThuc": "2027-04-22T05:49:00.000Z",
               "tietBatDau": 73,
               "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2891107aed5877b25f7967",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-29",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-29T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-29T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
+            },
+            {
+              "_id": "6b2891107aed5877b25f796b",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-27",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-27T04:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-27T05:49:00.000Z",
+              "tietBatDau": 73,
+              "tietKetThuc": 94
             }
           ],
           "thongTinDonVi": null,
@@ -63270,9 +64290,9 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-21T02:27:25.259Z",
-          "updatedById": "3fea9468-6a43-41e0-adfc-6bb2dc3b2a7a",
-          "updatedByUsername": "hang.tt@vinuni.edu.vn",
+          "updatedAt": "2026-12-21T02:38:12.675Z",
+          "updatedById": "13ab9a13-7b32-4de8-9e7e-1c4d3cfcdb9b",
+          "updatedByUsername": "huyen.pa@vinuni.edu.vn",
           "urlFileKy": null,
           "xepTkb": true
         },
@@ -86456,9 +87476,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27cfe97aed5877b25f75e1",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b2891487aed5877b25f796e",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b2891487aed5877b25f796f",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b2891497aed5877b25f7970",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b2891497aed5877b25f7971",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b2891497aed5877b25f7972",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "09:00",
               "gioKetThuc": "10:49",
               "id": "0",
@@ -86597,7 +87637,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "qRX-j4JCv_eIdvE5lh8Hk",
+          "syncSessionId": "434Ie0wnaKMeRg9CPyqhP",
           "ten": "HASS1100-SPR27-01",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -86736,6 +87776,71 @@ export const TABLES = [
               "thoiGianKetThuc": "2027-03-16T03:49:00.000Z",
               "tietBatDau": 49,
               "tietKetThuc": 70
+            },
+            {
+              "_id": "6b2891487aed5877b25f796e",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-27",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-27T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-27T03:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 70
+            },
+            {
+              "_id": "6b2891487aed5877b25f796f",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-04",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-04T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-04T03:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 70
+            },
+            {
+              "_id": "6b2891497aed5877b25f7970",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-11",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-11T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-11T03:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 70
+            },
+            {
+              "_id": "6b2891497aed5877b25f7971",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-18",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-18T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-18T03:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 70
+            },
+            {
+              "_id": "6b2891497aed5877b25f7972",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-25",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-25T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-25T03:49:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 70
             }
           ],
           "thongTinDonVi": null,
@@ -86748,9 +87853,9 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-21T02:19:22.650Z",
-          "updatedById": "96fd79ef-e768-4aab-8fb3-626f284642be",
-          "updatedByUsername": "linh.nt5@vinuni.edu.vn",
+          "updatedAt": "2026-12-21T02:39:10.911Z",
+          "updatedById": "13ab9a13-7b32-4de8-9e7e-1c4d3cfcdb9b",
+          "updatedByUsername": "huyen.pa@vinuni.edu.vn",
           "urlFileKy": null,
           "xepTkb": true
         },
@@ -86927,9 +88032,29 @@ export const TABLES = [
                 {
                   "tkbId": "6b27d05976870fd94b53855e",
                   "tuan": 15
+                },
+                {
+                  "tkbId": "6b28916876870fd94b5388ce",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b28916876870fd94b5388cf",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b28916976870fd94b5388d0",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b28916976870fd94b5388d1",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b28916976870fd94b5388d2",
+                  "tuan": 20
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "13:30",
               "gioKetThuc": "15:19",
               "id": "0",
@@ -87068,7 +88193,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "MVnoeu_LptqN7F1g97tTm",
+          "syncSessionId": "51bZPyAdaZiN-f5EU1wpH",
           "ten": "HASS1100-SPR27-02",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -87207,6 +88332,71 @@ export const TABLES = [
               "thoiGianKetThuc": "2027-04-23T08:19:00.000Z",
               "tietBatDau": 103,
               "tietKetThuc": 124
+            },
+            {
+              "_id": "6b28916876870fd94b5388ce",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-30",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-30T06:30:00.000Z",
+              "thoiGianKetThuc": "2027-04-30T08:19:00.000Z",
+              "tietBatDau": 103,
+              "tietKetThuc": 124
+            },
+            {
+              "_id": "6b28916876870fd94b5388cf",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-07",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-07T06:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-07T08:19:00.000Z",
+              "tietBatDau": 103,
+              "tietKetThuc": 124
+            },
+            {
+              "_id": "6b28916976870fd94b5388d0",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-14",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-14T06:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-14T08:19:00.000Z",
+              "tietBatDau": 103,
+              "tietKetThuc": 124
+            },
+            {
+              "_id": "6b28916976870fd94b5388d1",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-21",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-21T06:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-21T08:19:00.000Z",
+              "tietBatDau": 103,
+              "tietKetThuc": 124
+            },
+            {
+              "_id": "6b28916976870fd94b5388d2",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Lý thuyết",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-28",
+              "nhanSuSsoId": null,
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-28T06:30:00.000Z",
+              "thoiGianKetThuc": "2027-05-28T08:19:00.000Z",
+              "tietBatDau": 103,
+              "tietKetThuc": 124
             }
           ],
           "thongTinDonVi": null,
@@ -87219,9 +88409,9 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-21T02:19:33.248Z",
-          "updatedById": "96fd79ef-e768-4aab-8fb3-626f284642be",
-          "updatedByUsername": "linh.nt5@vinuni.edu.vn",
+          "updatedAt": "2026-12-21T02:39:44.157Z",
+          "updatedById": "13ab9a13-7b32-4de8-9e7e-1c4d3cfcdb9b",
+          "updatedByUsername": "huyen.pa@vinuni.edu.vn",
           "urlFileKy": null,
           "xepTkb": true
         },
