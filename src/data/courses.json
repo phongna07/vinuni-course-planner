@@ -105,6 +105,36 @@
         ]
     },
     {
+        "Course": "ARTS1030_22",
+        "Course Title": "Arts Appreciation and Application",
+        "Section": "ARTS1030_22-SPR27-01",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "1.00",
+        "Instructor": "Trịnh Thị Thúy Liên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "11:00AM to 12:50PM"
+            }
+        ]
+    },
+    {
+        "Course": "ARTS1030_22",
+        "Course Title": "Arts Appreciation and Application",
+        "Section": "ARTS1030_22-SPR27-02",
+        "Dates": "2/18/2027 to 4/22/2027",
+        "Credits": "1.00",
+        "Instructor": "Trịnh Thị Thúy Liên, Phùng Mai Linh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "11:00AM to 12:50PM"
+            }
+        ]
+    },
+    {
         "Course": "BANA3050",
         "Course Title": "Management Information System",
         "Section": "BANA3050-20262-01",
@@ -206,6 +236,126 @@
             {
                 "day": "Tuesday",
                 "time": "9:30AM to 12:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "CAS1020",
+        "Course Title": "Global Perspectives",
+        "Section": "CAS1020-SPR27-01",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "David Koh Wee Hock, Phùng Mai Linh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CAS1020",
+        "Course Title": "Global Perspectives",
+        "Section": "CAS1020-SPR27-02",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "David Koh Wee Hock, Nguyễn Kim Duy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CAS1030",
+        "Course Title": "First Year Seminar",
+        "Section": "CAS1030-SPR27-01",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Eremin Arkadii, Chu Minh Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "3:30PM to 5:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CAS1030",
+        "Course Title": "First Year Seminar",
+        "Section": "CAS1030-SPR27-02",
+        "Dates": "2/18/2027 to 4/22/2027",
+        "Credits": "2.00",
+        "Instructor": "Eremin Arkadii, Lương Thị Hồng Lan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "3:30PM to 5:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CAS1030",
+        "Course Title": "First Year Seminar",
+        "Section": "CAS1030-SPR27-03",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Tran Khai Hoai, Lê Khánh Phương Uyên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 10:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "CAS2010",
+        "Course Title": "Applied Ethics",
+        "Section": "CAS2010-SPR27-01",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Quang Minh, Michael John Clark, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "CAS2020",
+        "Course Title": "Logic and Scientific Method",
+        "Section": "CAS2020-SPR27-01",
+        "Dates": "2/19/2027 to 4/23/2027",
+        "Credits": "2.00",
+        "Instructor": "Collin James, Phạm Minh Đức, Phó Thị Ngọc Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "CAS3020",
+        "Course Title": "Digital Arts and Sciences",
+        "Section": "CAS3020-SPR27-01",
+        "Dates": "2/15/2027 to 4/12/2027",
+        "Credits": "2.00",
+        "Instructor": "Phùng Mai Linh, Braganca Ricardo",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:20PM"
             }
         ]
     },
@@ -382,6 +532,246 @@
         "Schedule": [
             {
                 "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM1010",
+        "Course Title": "Introduction to Communication",
+        "Section": "COMM1010-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Guimond David, Phạm Khánh Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM2011",
+        "Course Title": "Introduction to Data Visualization with Tableau",
+        "Section": "COMM2011-SPR27-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Daniel Peter Ruelle",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM2011",
+        "Course Title": "Introduction to Data Visualization with Tableau",
+        "Section": "COMM2011-SPR27-102",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Daniel Peter Ruelle",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM2021",
+        "Course Title": "Communication Modalities",
+        "Section": "COMM2021-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Nichols Jon William, Lương Thị Hồng Lan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM2021",
+        "Course Title": "Communication Modalities",
+        "Section": "COMM2021-SPR27-02",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nichols Jon William, Lê Khánh Phương Uyên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM2031",
+        "Course Title": "Media Writing and Messaging",
+        "Section": "COMM2031-SPR27-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Christine Mitchell, Lê Khánh Phương Uyên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM2041",
+        "Course Title": "Strategic Thinking for Communicators",
+        "Section": "COMM2041-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thùy Dương, Lê Khánh Phương Uyên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM3010",
+        "Course Title": "Media Production",
+        "Section": "COMM3010-SPR27-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Braganca Ricardo, Nguyễn Minh Hoàng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM3020",
+        "Course Title": "Social Media Management",
+        "Section": "COMM3020-SPR27-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thùy Dương, Christine Mitchell, Phạm Khánh Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM3020",
+        "Course Title": "Social Media Management",
+        "Section": "COMM3020-SPR27-02",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Christine Mitchell, Nguyễn Thùy Dương",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM3071",
+        "Course Title": "Digital Design Thinking",
+        "Section": "COMM3071-SPR27-01",
+        "Dates": "2/20/2027 to 5/29/2027",
+        "Credits": "3.00",
+        "Instructor": "Vũ Tuyên Hoàng, Nguyễn Minh Hoàng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Saturday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM3090",
+        "Course Title": "Digital Media Futures",
+        "Section": "COMM3090-SPR27-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Christine Mitchell, Phạm Khánh Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM4030",
+        "Course Title": "Advanced Media Production",
+        "Section": "COMM4030-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Braganca Ricardo, Nguyễn Minh Hoàng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM4041",
+        "Course Title": "Crisis Communication",
+        "Section": "COMM4041-SPR27-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Diong Fong Wei, Phạm Khánh Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM4070",
+        "Course Title": "The Agency",
+        "Section": "COMM4070-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Diong Fong Wei, Trịnh Thị Thúy Liên, Lê Khánh Phương Uyên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "COMM4090",
+        "Course Title": "Communication and Public Diplomacy",
+        "Section": "COMM4090-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Phương Tú, Nguyễn Thị Hoàng Ánh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
                 "time": "9:00AM to 12:00PM"
             }
         ]
@@ -721,6 +1111,21 @@
     {
         "Course": "ECON1010",
         "Course Title": "Introduction to Microeconomics",
+        "Section": "ECON1010-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Barkley Thurston Daniel, Ngô Hương Giang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON1010",
+        "Course Title": "Introduction to Microeconomics",
         "Section": "ECON1010-SPR27-03",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
@@ -805,6 +1210,111 @@
             {
                 "day": "Wednesday",
                 "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON2011",
+        "Course Title": "Basic Econometrics",
+        "Section": "ECON2011-SPR27-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thị Ngọc Trâm, Ostermeijer Francis Jonathan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON2020",
+        "Course Title": "Introductory Macroeconomics",
+        "Section": "ECON2020-SPR27-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Hà Chi, Ngô Hương Giang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON3010",
+        "Course Title": "Intermediate Microeconomics",
+        "Section": "ECON3010-SPR27-01",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "3.00",
+        "Instructor": "Ngô Hương Giang, Barkley Thurston Daniel",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON3040",
+        "Course Title": "Big Data in Economics",
+        "Section": "ECON3040-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Vũ Hải, Nguyễn Thị Ngọc Trâm",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON3060",
+        "Course Title": "Development Economics",
+        "Section": "ECON3060-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thị Ngọc Trâm, Khúc Văn Quý",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON4011",
+        "Course Title": "Economic Growth and Development in Vietnam",
+        "Section": "ECON4011-SPR27-01",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Jason Andrew Picard",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON4061",
+        "Course Title": "Financial Crisis",
+        "Section": "ECON4061-SPR27-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Thị Ngọc Trâm, Lê Duy Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:30AM to 12:30PM"
             }
         ]
     },
@@ -962,6 +1472,25 @@
             {
                 "day": "Thursday",
                 "time": "10:30AM to 11:45AM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-01",
+        "Dates": "2/15/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Lương Thị Hồng Lan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:00PM to 1:50PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:00PM to 1:50PM"
             }
         ]
     },
@@ -1532,7 +2061,7 @@
         "Course": "HASS1010",
         "Course Title": "Marxism-Leninism Philosophy (Philosophy Science and Society)",
         "Section": "HASS1010-SPR27-04",
-        "Dates": "2/19/2027 to 4/23/2027",
+        "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Phạm Văn Đức, Nguyễn Kim Duy",
         "Delivery Method": "Classroom",
@@ -1844,6 +2373,36 @@
         ]
     },
     {
+        "Course": "HASS1100",
+        "Course Title": "Introduction to International Relations",
+        "Section": "HASS1100-SPR27-01",
+        "Dates": "2/16/2027 to 4/20/2027",
+        "Credits": "2.00",
+        "Instructor": "Lê Lêna, Hoàng Trung Kiên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 10:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1100",
+        "Course Title": "Introduction to International Relations",
+        "Section": "HASS1100-SPR27-02",
+        "Dates": "2/19/2027 to 4/23/2027",
+        "Credits": "2.00",
+        "Instructor": "Lương Thị Hồng Lan, Nguyễn Hồng Hải",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
         "Course": "IDEA1011",
         "Course Title": "Big Ideas: AI and the Knowledge Revolution",
         "Section": "IDEA1011-20262-01",
@@ -1870,6 +2429,21 @@
             {
                 "day": "Wednesday",
                 "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "IDEA1013",
+        "Course Title": "Big Ideas: Globalization and World Order",
+        "Section": "IDEA1013-SPR27-02",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Phương Tú, Đỗ Hà Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:20PM"
             }
         ]
     },
@@ -1908,10 +2482,25 @@
         ]
     },
     {
+        "Course": "IDEA1015",
+        "Course Title": "Big Ideas: Why Do Empires Rise and Fall?",
+        "Section": "IDEA1015-SPR27-01",
+        "Dates": "2/19/2027 to 4/23/2027",
+        "Credits": "2.00",
+        "Instructor": "Jason Andrew Picard, Hoàng Trung Kiên, Phó Thị Ngọc Huyền",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "3:15PM to 5:05PM"
+            }
+        ]
+    },
+    {
         "Course": "LAW1010",
         "Course Title": "Introduction to Law",
         "Section": "LAW1010-SPR27-01",
-        "Dates": "2/16/2027 to 4/20/2027",
+        "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "2.00",
         "Instructor": "Đặng Minh Tuấn, Đậu Công Hiệp",
         "Delivery Method": "Classroom",
@@ -1926,7 +2515,7 @@
         "Course": "LAW1010",
         "Course Title": "Introduction to Law",
         "Section": "LAW1010-SPR27-02",
-        "Dates": "2/16/2027 to 4/20/2027",
+        "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "2.00",
         "Instructor": "Đặng Minh Tuấn, Đậu Công Hiệp",
         "Delivery Method": "Classroom",
@@ -3417,6 +4006,21 @@
         ]
     },
     {
+        "Course": "PERF1010",
+        "Course Title": "Artistic Performance and Application",
+        "Section": "PERF1010-SPR27-01",
+        "Dates": "2/17/2027 to 4/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Lê Khánh Phương Uyên, Nguyễn Minh Hoàng, Trịnh Thị Thúy Liên",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "11:00AM to 12:50PM"
+            }
+        ]
+    },
+    {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
         "Section": "PHYS1010-20262-01",
@@ -3774,6 +4378,66 @@
         ]
     },
     {
+        "Course": "PSYC2010",
+        "Course Title": "Biological Foundation of Behavior",
+        "Section": "PSYC2010-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Chu Minh Ngọc, Gelzhiser Justin Adam",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PSYC2020",
+        "Course Title": "Research Methods in Psychology",
+        "Section": "PSYC2020-SPR27-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "David Stewart Barron, Đỗ Hà Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "PSYC2040",
+        "Course Title": "Developmental Psychology",
+        "Section": "PSYC2040-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Ngô Mai Trang, Phùng Mai Linh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "10:15AM to 1:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "STAT1011",
+        "Course Title": "Statistics for Social Sciences",
+        "Section": "STAT1011-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Lê Duy Anh, Nguyễn Thị Ngọc Trâm",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
         "Course": "STAT1030",
         "Course Title": "Probability-Statistics and Epidemiology",
         "Section": "STAT1030-20262-01",
@@ -3830,6 +4494,66 @@
             {
                 "day": "Friday",
                 "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "THINK1010",
+        "Course Title": "Critical and Creative Thinking",
+        "Section": "THINK1010-SPR27-01",
+        "Dates": "2/22/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Michael John Clark, Nguyễn Quang Minh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "THINK1010",
+        "Course Title": "Critical and Creative Thinking",
+        "Section": "THINK1010-SPR27-03",
+        "Dates": "2/18/2027 to 4/22/2027",
+        "Credits": "2.00",
+        "Instructor": "Collin James, Phó Thị Ngọc Huyền, Nguyễn Quang Minh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-01",
+        "Dates": "2/18/2027 to 2/18/2027",
+        "Credits": "0.00",
+        "Instructor": "Trịnh Thị Thúy Liên, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "5:30PM to 7:25PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-02",
+        "Dates": "3/1/2027 to 5/3/2027",
+        "Credits": "0.00",
+        "Instructor": "Phạm Thị Vân, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "5:45PM to 7:15PM"
             }
         ]
     }
