@@ -123,7 +123,7 @@
         "Course": "ARTS1030_22",
         "Course Title": "Arts Appreciation and Application",
         "Section": "ARTS1030_22-SPR27-02",
-        "Dates": "2/18/2027 to 4/22/2027",
+        "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "1.00",
         "Instructor": "Trịnh Thị Thúy Liên, Phùng Mai Linh",
         "Delivery Method": "Classroom",
@@ -318,7 +318,7 @@
         "Course": "CAS2010",
         "Course Title": "Applied Ethics",
         "Section": "CAS2010-SPR27-01",
-        "Dates": "2/17/2027 to 4/21/2027",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "2.00",
         "Instructor": "Nguyễn Quang Minh, Michael John Clark, Đầu Bảo Ngọc",
         "Delivery Method": "Classroom",
@@ -1554,6 +1554,25 @@
     {
         "Course": "ENGL1030",
         "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-06",
+        "Dates": "2/15/2027 to 5/26/2027",
+        "Credits": "2.00",
+        "Instructor": "Nichols Jon William, Lương Thị Hồng Lan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "10:30AM to 11:20AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:30AM to 11:20AM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
         "Section": "ENGL1030-SPR27-102",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "2.00",
@@ -2527,7 +2546,7 @@
         "Course": "IDEA1013",
         "Course Title": "Big Ideas: Globalization and World Order",
         "Section": "IDEA1013-SPR27-02",
-        "Dates": "2/15/2027 to 4/19/2027",
+        "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "2.00",
         "Instructor": "Nguyễn Phương Tú, Đỗ Hà Trang",
         "Delivery Method": "Classroom",
@@ -2576,7 +2595,7 @@
         "Course": "IDEA1015",
         "Course Title": "Big Ideas: Why Do Empires Rise and Fall?",
         "Section": "IDEA1015-SPR27-01",
-        "Dates": "2/19/2027 to 4/23/2027",
+        "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "2.00",
         "Instructor": "Jason Andrew Picard, Hoàng Trung Kiên, Phó Thị Ngọc Huyền",
         "Delivery Method": "Classroom",
@@ -2599,6 +2618,21 @@
             {
                 "day": "Monday",
                 "time": "2:00PM to 3:50PM"
+            }
+        ]
+    },
+    {
+        "Course": "KORE1010",
+        "Course Title": "Korean Language and Culture",
+        "Section": "KORE1010-SPR27-02",
+        "Dates": "2/15/2027 to 4/19/2027",
+        "Credits": "2.00",
+        "Instructor": "Phạm Khánh Huyền, Kim Keum Hee",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "10:00AM to 11:50AM"
             }
         ]
     },
@@ -2712,6 +2746,63 @@
         "Course Title": "Leadership and Teambuilding Bootcamp",
         "Section": "LEAD1031-SPR27-02",
         "Dates": "3/20/2027 to 3/21/2027",
+        "Credits": "2.00",
+        "Instructor": "Myles Liam Lynch, Nguyễn Thị Hoàng Ánh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Saturday",
+                "time": "5:00AM to 8:55PM"
+            },
+            {
+                "day": "Sunday",
+                "time": "5:00AM to 8:55PM"
+            }
+        ]
+    },
+    {
+        "Course": "LEAD1031",
+        "Course Title": "Leadership and Teambuilding Bootcamp",
+        "Section": "LEAD1031-SPR27-03",
+        "Dates": "3/27/2027 to 3/28/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Thị Hoàng Ánh, Myles Liam Lynch",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Saturday",
+                "time": "5:00AM to 8:55PM"
+            },
+            {
+                "day": "Sunday",
+                "time": "5:00AM to 8:55PM"
+            }
+        ]
+    },
+    {
+        "Course": "LEAD1031",
+        "Course Title": "Leadership and Teambuilding Bootcamp",
+        "Section": "LEAD1031-SPR27-04",
+        "Dates": "4/3/2027 to 4/4/2027",
+        "Credits": "2.00",
+        "Instructor": "Myles Liam Lynch, Nguyễn Thị Hoàng Ánh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Saturday",
+                "time": "5:00AM to 8:55PM"
+            },
+            {
+                "day": "Sunday",
+                "time": "5:00AM to 8:55PM"
+            }
+        ]
+    },
+    {
+        "Course": "LEAD1031",
+        "Course Title": "Leadership and Teambuilding Bootcamp",
+        "Section": "LEAD1031-SPR27-05",
+        "Dates": "4/10/2027 to 4/11/2027",
         "Credits": "2.00",
         "Instructor": "Myles Liam Lynch, Nguyễn Thị Hoàng Ánh",
         "Delivery Method": "Classroom",
@@ -4168,7 +4259,7 @@
         "Course": "PERF1010",
         "Course Title": "Artistic Performance and Application",
         "Section": "PERF1010-SPR27-01",
-        "Dates": "2/17/2027 to 4/21/2027",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "2.00",
         "Instructor": "Lê Khánh Phương Uyên, Nguyễn Minh Hoàng, Trịnh Thị Thúy Liên",
         "Delivery Method": "Classroom",
@@ -4735,7 +4826,7 @@
         "Course": "THINK1010",
         "Course Title": "Critical and Creative Thinking",
         "Section": "THINK1010-SPR27-01",
-        "Dates": "2/22/2027 to 4/19/2027",
+        "Dates": "2/22/2027 to 5/24/2027",
         "Credits": "2.00",
         "Instructor": "Michael John Clark, Nguyễn Quang Minh",
         "Delivery Method": "Classroom",
@@ -4750,7 +4841,7 @@
         "Course": "THINK1010",
         "Course Title": "Critical and Creative Thinking",
         "Section": "THINK1010-SPR27-02",
-        "Dates": "2/19/2027 to 4/23/2027",
+        "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "2.00",
         "Instructor": "Nguyễn Quang Minh, Michael John Clark",
         "Delivery Method": "Classroom",
@@ -4765,7 +4856,7 @@
         "Course": "THINK1010",
         "Course Title": "Critical and Creative Thinking",
         "Section": "THINK1010-SPR27-03",
-        "Dates": "2/18/2027 to 4/22/2027",
+        "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "2.00",
         "Instructor": "Collin James, Phó Thị Ngọc Huyền, Nguyễn Quang Minh",
         "Delivery Method": "Classroom",
