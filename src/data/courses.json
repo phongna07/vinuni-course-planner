@@ -2,7 +2,7 @@
     {
         "Course": "ACCT2010",
         "Course Title": "Introduction to Financial Accounting",
-        "Section": "ACCT2010-20262-01",
+        "Section": "ACCT2010-SPR27-01",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thị Hương Liên",
@@ -17,7 +17,7 @@
     {
         "Course": "ACCT2010",
         "Course Title": "Introduction to Financial Accounting",
-        "Section": "ACCT2010-20262-02",
+        "Section": "ACCT2010-SPR27-02",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Vân Anh",
@@ -47,7 +47,7 @@
     {
         "Course": "ACCT2020",
         "Course Title": "Introduction to Managerial Accounting",
-        "Section": "ACCT2020-20262-01",
+        "Section": "ACCT2020-SPR27-01",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thị Kim Oanh",
@@ -62,7 +62,7 @@
     {
         "Course": "ACCT2020",
         "Course Title": "Introduction to Managerial Accounting",
-        "Section": "ACCT2020-20262-02",
+        "Section": "ACCT2020-SPR27-02",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thị Kim Oanh",
@@ -77,7 +77,7 @@
     {
         "Course": "ACCT2020",
         "Course Title": "Introduction to Managerial Accounting",
-        "Section": "ACCT2020-20262-03",
+        "Section": "ACCT2020-SPR27-03",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thị Hương Liên",
@@ -92,7 +92,7 @@
     {
         "Course": "ACCT2020",
         "Course Title": "Introduction to Managerial Accounting",
-        "Section": "ACCT2020-20262-04",
+        "Section": "ACCT2020-SPR27-04",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thị Hương Liên",
@@ -105,11 +105,11 @@
         ]
     },
     {
-        "Course": "ARTS1030_22",
+        "Course": "ARTS1030",
         "Course Title": "Arts Appreciation and Application",
-        "Section": "ARTS1030_22-SPR27-01",
+        "Section": "ARTS1030-SPR27-01",
         "Dates": "2/15/2027 to 5/24/2027",
-        "Credits": "1.00",
+        "Credits": "2.00",
         "Instructor": "Trịnh Thị Thúy Liên",
         "Delivery Method": "Classroom",
         "Schedule": [
@@ -120,11 +120,11 @@
         ]
     },
     {
-        "Course": "ARTS1030_22",
+        "Course": "ARTS1030",
         "Course Title": "Arts Appreciation and Application",
-        "Section": "ARTS1030_22-SPR27-02",
+        "Section": "ARTS1030-SPR27-02",
         "Dates": "2/18/2027 to 5/27/2027",
-        "Credits": "1.00",
+        "Credits": "2.00",
         "Instructor": "Trịnh Thị Thúy Liên, Phùng Mai Linh",
         "Delivery Method": "Classroom",
         "Schedule": [
@@ -137,7 +137,7 @@
     {
         "Course": "BANA3050",
         "Course Title": "Management Information System",
-        "Section": "BANA3050-20262-01",
+        "Section": "BANA3050-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Eduard Merc",
@@ -152,7 +152,7 @@
     {
         "Course": "BANA3050",
         "Course Title": "Management Information System",
-        "Section": "BANA3050-20262-02",
+        "Section": "BANA3050-SPR27-02",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Eduard Merc",
@@ -167,7 +167,7 @@
     {
         "Course": "BANA3050",
         "Course Title": "Management Information System",
-        "Section": "BANA3050-20262-03",
+        "Section": "BANA3050-SPR27-03",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Eduard Merc",
@@ -182,7 +182,7 @@
     {
         "Course": "BANA4010",
         "Course Title": "Data Communication and Visualization",
-        "Section": "BANA4010-20262-01",
+        "Section": "BANA4010-SPR27-01",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Nayak Abhishek Shashikant",
@@ -212,7 +212,7 @@
     {
         "Course": "BANA4030",
         "Course Title": "Advanced Machine Learning for Business Analysts",
-        "Section": "BANA4030-20262-01",
+        "Section": "BANA4030-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Park Sung Yong",
@@ -243,7 +243,7 @@
         "Course": "CAS1020",
         "Course Title": "Global Perspectives",
         "Section": "CAS1020-SPR27-01",
-        "Dates": "2/17/2027 to 4/21/2027",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "2.00",
         "Instructor": "David Koh Wee Hock, Phùng Mai Linh",
         "Delivery Method": "Classroom",
@@ -258,7 +258,7 @@
         "Course": "CAS1020",
         "Course Title": "Global Perspectives",
         "Section": "CAS1020-SPR27-02",
-        "Dates": "2/16/2027 to 4/20/2027",
+        "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "2.00",
         "Instructor": "David Koh Wee Hock, Nguyễn Kim Duy",
         "Delivery Method": "Classroom",
@@ -273,7 +273,7 @@
         "Course": "CAS1030",
         "Course Title": "First Year Seminar",
         "Section": "CAS1030-SPR27-01",
-        "Dates": "2/17/2027 to 4/21/2027",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "2.00",
         "Instructor": "Eremin Arkadii, Chu Minh Ngọc",
         "Delivery Method": "Classroom",
@@ -288,7 +288,7 @@
         "Course": "CAS1030",
         "Course Title": "First Year Seminar",
         "Section": "CAS1030-SPR27-02",
-        "Dates": "2/18/2027 to 4/22/2027",
+        "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "2.00",
         "Instructor": "Eremin Arkadii, Lương Thị Hồng Lan",
         "Delivery Method": "Classroom",
@@ -303,7 +303,7 @@
         "Course": "CAS1030",
         "Course Title": "First Year Seminar",
         "Section": "CAS1030-SPR27-03",
-        "Dates": "2/15/2027 to 4/19/2027",
+        "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "2.00",
         "Instructor": "Tran Khai Hoai, Lê Khánh Phương Uyên",
         "Delivery Method": "Classroom",
@@ -333,7 +333,7 @@
         "Course": "CAS2020",
         "Course Title": "Logic and Scientific Method",
         "Section": "CAS2020-SPR27-01",
-        "Dates": "2/19/2027 to 4/23/2027",
+        "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "2.00",
         "Instructor": "Collin James, Phạm Minh Đức, Phó Thị Ngọc Huyền",
         "Delivery Method": "Classroom",
@@ -345,24 +345,39 @@
         ]
     },
     {
+        "Course": "CAS3010",
+        "Course Title": "Global Development and Sustainability",
+        "Section": "CAS3010-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "2.00",
+        "Instructor": "Khúc Văn Quý",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
         "Course": "CAS3020",
         "Course Title": "Digital Arts and Sciences",
         "Section": "CAS3020-SPR27-01",
-        "Dates": "2/15/2027 to 4/12/2027",
+        "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "2.00",
         "Instructor": "Phùng Mai Linh, Braganca Ricardo",
         "Delivery Method": "Classroom",
         "Schedule": [
             {
                 "day": "Monday",
-                "time": "1:30PM to 3:20PM"
+                "time": "9:00AM to 10:50AM"
             }
         ]
     },
     {
         "Course": "CECS1030",
         "Course Title": "Computational and Algorithmic Thinking",
-        "Section": "CECS1030-20262-01",
+        "Section": "CECS1030-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Cha Sung Deok",
@@ -377,7 +392,7 @@
     {
         "Course": "CECS1031",
         "Course Title": "Computational Thinking",
-        "Section": "CECS1031-20262-01",
+        "Section": "CECS1031-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "2.00",
         "Instructor": "Cha Sung Deok, Nguyễn Bá Thành Bắc",
@@ -392,7 +407,7 @@
     {
         "Course": "CECS1040",
         "Course Title": "Introduction to AI Literacy",
-        "Section": "CECS1040-20262-01",
+        "Section": "CECS1040-SPR27-01",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "2.00",
         "Instructor": "Qin Zengchang",
@@ -407,7 +422,7 @@
     {
         "Course": "CECS1040",
         "Course Title": "Introduction to AI Literacy",
-        "Section": "CECS1040-20262-02",
+        "Section": "CECS1040-SPR27-02",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "2.00",
         "Instructor": "Ngô Phương Nam, Soriano Marcolino Leandro",
@@ -422,7 +437,7 @@
     {
         "Course": "CECS1050",
         "Course Title": "Introduction to Data Literacy",
-        "Section": "CECS1050-20262-01",
+        "Section": "CECS1050-SPR27-01",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "2.00",
         "Instructor": "El Haj Mahmoud",
@@ -437,7 +452,7 @@
     {
         "Course": "CECS1050",
         "Course Title": "Introduction to Data Literacy",
-        "Section": "CECS1050-20262-02",
+        "Section": "CECS1050-SPR27-02",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "2.00",
         "Instructor": "Lý Quang Việt, Nguyễn Phước Quý Duy, Nguyễn Ngọc Trâm",
@@ -452,7 +467,7 @@
     {
         "Course": "CHEM2010",
         "Course Title": "Chemistry",
-        "Section": "CHEM2010-20262-01",
+        "Section": "CHEM2010-SPR27-01",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Yin Chun Yang, Kumar Vikrant, Lê Phạm Phương Nam, Phạm Minh Trang",
@@ -471,7 +486,7 @@
     {
         "Course": "CHEM2010",
         "Course Title": "Chemistry",
-        "Section": "CHEM2010-20262-02",
+        "Section": "CHEM2010-SPR27-02",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Yin Chun Yang, Kumar Vikrant, Lê Phạm Phương Nam, Phạm Minh Trang",
@@ -490,7 +505,7 @@
     {
         "Course": "CHEM2010",
         "Course Title": "Chemistry",
-        "Section": "CHEM2010-20262-03",
+        "Section": "CHEM2010-SPR27-03",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Yin Chun Yang, Kumar Vikrant, Lê Phạm Phương Nam, Phạm Minh Trang",
@@ -509,7 +524,7 @@
     {
         "Course": "CHS1000",
         "Course Title": "Introduction to Healthcare Informatics",
-        "Section": "CHS1000-20262-01",
+        "Section": "CHS1000-SPR27-01",
         "Dates": "3/19/2027 to 5/28/2027",
         "Credits": "2.00",
         "Instructor": "Dương Đình Nam, Hoàng Bảo Long",
@@ -524,7 +539,7 @@
     {
         "Course": "CISM2020",
         "Course Title": "Big Data Management for Revenue Enhancement",
-        "Section": "CISM2020-20262-01",
+        "Section": "CISM2020-SPR27-01",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Lê Duy Dũng",
@@ -569,7 +584,7 @@
     {
         "Course": "COMM2011",
         "Course Title": "Introduction to Data Visualization with Tableau",
-        "Section": "COMM2011-SPR27-102",
+        "Section": "COMM2011-SPR27-02",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Daniel Peter Ruelle",
@@ -577,7 +592,7 @@
         "Schedule": [
             {
                 "day": "Wednesday",
-                "time": "1:30PM to 4:30PM"
+                "time": "1:30PM to 3:20PM"
             }
         ]
     },
@@ -779,7 +794,7 @@
     {
         "Course": "COMP1020",
         "Course Title": "Object Oriented Programming and Data Structures",
-        "Section": "COMP1020-20262-01",
+        "Section": "COMP1020-SPR27-01",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Wong Kok Seng, Phạm Ngọc Tân, Cha Sung Deok, Tạ Anh Khoa, Nguyễn Tiến Hùng, Phạm Việt Hùng",
@@ -806,7 +821,7 @@
     {
         "Course": "COMP1020",
         "Course Title": "Object Oriented Programming and Data Structures",
-        "Section": "COMP1020-20262-02",
+        "Section": "COMP1020-SPR27-02",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Phạm Việt Hùng, Wong Kok Seng, Cha Sung Deok, Phạm Ngọc Tân, Tạ Anh Khoa, Nguyễn Tiến Hùng",
@@ -829,7 +844,7 @@
     {
         "Course": "COMP2050",
         "Course Title": "Artificial Intelligence",
-        "Section": "COMP2050-20262-01",
+        "Section": "COMP2050-SPR27-01",
         "Dates": "2/15/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Nguyễn Hà Thanh",
@@ -852,7 +867,7 @@
     {
         "Course": "COMP2050",
         "Course Title": "Artificial Intelligence",
-        "Section": "COMP2050-20262-02",
+        "Section": "COMP2050-SPR27-02",
         "Dates": "2/15/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Nguyễn Hà Thanh",
@@ -875,7 +890,7 @@
     {
         "Course": "COMP3010",
         "Course Title": "Algorithm Design",
-        "Section": "COMP3010-20262-01",
+        "Section": "COMP3010-SPR27-01",
         "Dates": "2/16/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Wong Kok Seng, Nguyễn Trần Hữu Thỉnh, Trần Tiến Đạt",
@@ -898,7 +913,7 @@
     {
         "Course": "COMP3050",
         "Course Title": "Networks",
-        "Section": "COMP3050-20262-01",
+        "Section": "COMP3050-SPR27-01",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Sanei Saeid, Nguyễn Đăng An",
@@ -921,7 +936,7 @@
     {
         "Course": "COMP4010",
         "Course Title": "Data Visualization",
-        "Section": "COMP4010-20262-01",
+        "Section": "COMP4010-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Trần Huy Hoàng, Nguyễn Lê Tuấn, Lê Duy Dũng, Nguyễn Thị Anh, Lương Quốc An",
@@ -940,7 +955,7 @@
     {
         "Course": "COMP4010",
         "Course Title": "Data Visualization",
-        "Section": "COMP4010-20262-02",
+        "Section": "COMP4010-SPR27-02",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Lê Duy Dũng, Lương Quốc An, Trần Huy Hoàng, Nguyễn Thị Anh, Nguyễn Lê Tuấn",
@@ -959,7 +974,7 @@
     {
         "Course": "COMP4020",
         "Course Title": "Natural Language Processing",
-        "Section": "COMP4020-20262-01",
+        "Section": "COMP4020-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "El Haj Mahmoud, Nguyễn Huy Hùng",
@@ -978,7 +993,7 @@
     {
         "Course": "COMP4030",
         "Course Title": "Cybersecurity",
-        "Section": "COMP4030-20262-01",
+        "Section": "COMP4030-SPR27-01",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Đình Đức Nhã",
@@ -997,7 +1012,7 @@
     {
         "Course": "COMP4040",
         "Course Title": "Data Mining and Big Data Analytics",
-        "Section": "COMP4040-20262-01",
+        "Section": "COMP4040-SPR27-01",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Tuấn Bình",
@@ -1016,7 +1031,7 @@
     {
         "Course": "COMP4040",
         "Course Title": "Data Mining and Big Data Analytics",
-        "Section": "COMP4040-20262-02",
+        "Section": "COMP4040-SPR27-02",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Tuấn Bình",
@@ -1035,7 +1050,7 @@
     {
         "Course": "DATA1010",
         "Course Title": "Introduction to Data Science",
-        "Section": "DATA1010-20262-01",
+        "Section": "DATA1010-SPR27-01",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Chu Thị Mai Hồng, Lê Chí Bách",
@@ -1058,7 +1073,7 @@
     {
         "Course": "DATA1010",
         "Course Title": "Introduction to Data Science",
-        "Section": "DATA1010-20262-02",
+        "Section": "DATA1010-SPR27-02",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Chu Thị Mai Hồng, Đào Văn Tùng",
@@ -1096,21 +1111,6 @@
     {
         "Course": "ECON1010",
         "Course Title": "Introduction to Microeconomics",
-        "Section": "ECON1010-20262-02",
-        "Dates": "2/18/2027 to 5/27/2027",
-        "Credits": "3.00",
-        "Instructor": "Barkley Thurston Daniel",
-        "Delivery Method": "Classroom",
-        "Schedule": [
-            {
-                "day": "Thursday",
-                "time": "9:00AM to 12:00PM"
-            }
-        ]
-    },
-    {
-        "Course": "ECON1010",
-        "Course Title": "Introduction to Microeconomics",
         "Section": "ECON1010-SPR27-01",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
@@ -1119,6 +1119,21 @@
         "Schedule": [
             {
                 "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "ECON1010",
+        "Course Title": "Introduction to Microeconomics",
+        "Section": "ECON1010-SPR27-02",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "3.00",
+        "Instructor": "Barkley Thurston Daniel",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
                 "time": "9:00AM to 12:00PM"
             }
         ]
@@ -1156,7 +1171,7 @@
     {
         "Course": "ECON1020",
         "Course Title": "Introductory Macroeconomics",
-        "Section": "ECON1020-20262-01",
+        "Section": "ECON1020-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thành Công",
@@ -1171,7 +1186,7 @@
     {
         "Course": "ECON1020",
         "Course Title": "Introductory Macroeconomics",
-        "Section": "ECON1020-20262-02",
+        "Section": "ECON1020-SPR27-02",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thành Công",
@@ -1186,7 +1201,7 @@
     {
         "Course": "ECON1020",
         "Course Title": "Introductory Macroeconomics",
-        "Section": "ECON1020-20262-03",
+        "Section": "ECON1020-SPR27-03",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Lê Hà Chi",
@@ -1201,7 +1216,7 @@
     {
         "Course": "ECON1020",
         "Course Title": "Introductory Macroeconomics",
-        "Section": "ECON1020-20262-04",
+        "Section": "ECON1020-SPR27-04",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Lê Hà Chi",
@@ -1284,7 +1299,7 @@
         "Schedule": [
             {
                 "day": "Friday",
-                "time": "1:30PM to 4:30PM"
+                "time": "9:00AM to 12:00PM"
             }
         ]
     },
@@ -1321,7 +1336,7 @@
     {
         "Course": "ELEC2020",
         "Course Title": "Signals and Information",
-        "Section": "ELEC2020-20262-01",
+        "Section": "ELEC2020-SPR27-01",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Kamel Nidal, Lê Hữu Hoàng",
@@ -1344,7 +1359,7 @@
     {
         "Course": "ELEC2030",
         "Course Title": "Computer Systems Programming",
-        "Section": "ELEC2030-20262-01",
+        "Section": "ELEC2030-SPR27-01",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Danh Cường, Trần Gia Khánh",
@@ -1363,7 +1378,7 @@
     {
         "Course": "ELEC3010",
         "Course Title": "Digital Logic and Computer Organization",
-        "Section": "ELEC3010-20262-01",
+        "Section": "ELEC3010-SPR27-01",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Phạm Ngọc Nam, Nguyễn Duy Anh",
@@ -1386,7 +1401,7 @@
     {
         "Course": "ELEC3040",
         "Course Title": "Digital Signal and Image Processing",
-        "Section": "ELEC3040-20262-01",
+        "Section": "ELEC3040-SPR27-01",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Kamel Nidal",
@@ -1409,7 +1424,7 @@
     {
         "Course": "ELEC4030",
         "Course Title": "Computer Networks and Telecommunications",
-        "Section": "ELEC4030-20262-01",
+        "Section": "ELEC4030-SPR27-01",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Sanei Saeid, Nguyễn Đăng An",
@@ -1432,7 +1447,7 @@
     {
         "Course": "ELEC4050",
         "Course Title": "Control System Theory and Design",
-        "Section": "ELEC4050-20262-01",
+        "Section": "ELEC4050-SPR27-01",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Nguyễn Vũ Linh, Lưu Đức Toàn",
@@ -1455,7 +1470,7 @@
     {
         "Course": "ELEC4060",
         "Course Title": "Robotics and Automation",
-        "Section": "ELEC4060-20262-01",
+        "Section": "ELEC4060-SPR27-01",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Thái Mai Thành, Phan Minh Trí",
@@ -1491,6 +1506,25 @@
             {
                 "day": "Wednesday",
                 "time": "1:00PM to 1:50PM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-02",
+        "Dates": "2/16/2027 to 5/27/2027",
+        "Credits": "2.00",
+        "Instructor": "Losavio Antonio Martin, Đỗ Hà Trang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "12:00PM to 12:50PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00PM to 12:50PM"
             }
         ]
     },
@@ -1573,19 +1607,45 @@
     {
         "Course": "ENGL1030",
         "Course Title": "Academic and Professional Writing",
-        "Section": "ENGL1030-SPR27-102",
-        "Dates": "2/16/2027 to 5/27/2027",
+        "Section": "ENGL1030-SPR27-07",
+        "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "2.00",
-        "Instructor": "Losavio Antonio Martin, Đỗ Hà Trang",
+        "Instructor": "Phạm Thanh Thủy",
         "Delivery Method": "Classroom",
         "Schedule": [
             {
-                "day": "Tuesday",
-                "time": "12:00PM to 12:50PM"
-            },
+                "day": "Monday",
+                "time": "9:00AM to 10:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-08",
+        "Dates": "2/15/2027 to 5/24/2027",
+        "Credits": "2.00",
+        "Instructor": "Phạm Thanh Thủy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "11:00AM to 12:50PM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-09",
+        "Dates": "2/18/2027 to 5/27/2027",
+        "Credits": "2.00",
+        "Instructor": "Đào Hương Trà",
+        "Delivery Method": "Classroom",
+        "Schedule": [
             {
                 "day": "Thursday",
-                "time": "12:00PM to 12:50PM"
+                "time": "1:30PM to 3:20PM"
             }
         ]
     },
@@ -1607,7 +1667,7 @@
     {
         "Course": "ENTR3010",
         "Course Title": "Entrepreneurship Perspectives",
-        "Section": "ENTR3010-20262-01",
+        "Section": "ENTR3010-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Kramer Marc David",
@@ -1952,7 +2012,7 @@
     {
         "Course": "FINA2010",
         "Course Title": "Financial Management",
-        "Section": "FINA2010-20262-01",
+        "Section": "FINA2010-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Lee Sang Hoon",
@@ -1967,7 +2027,7 @@
     {
         "Course": "FINA2010",
         "Course Title": "Financial Management",
-        "Section": "FINA2010-20262-02",
+        "Section": "FINA2010-SPR27-02",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Lee Sang Hoon",
@@ -1982,7 +2042,7 @@
     {
         "Course": "FINA2010",
         "Course Title": "Financial Management",
-        "Section": "FINA2010-20262-03",
+        "Section": "FINA2010-SPR27-03",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Bảo Linh",
@@ -1997,7 +2057,7 @@
     {
         "Course": "FINA2010",
         "Course Title": "Financial Management",
-        "Section": "FINA2010-20262-04",
+        "Section": "FINA2010-SPR27-04",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Bảo Linh",
@@ -2012,7 +2072,7 @@
     {
         "Course": "FINA3010",
         "Course Title": "Corporate Finance",
-        "Section": "FINA3010-20262-01",
+        "Section": "FINA3010-SPR27-01",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Lee Sang Hoon",
@@ -2027,7 +2087,7 @@
     {
         "Course": "FINA3030",
         "Course Title": "Behavioural Finance",
-        "Section": "FINA3030-20262-01",
+        "Section": "FINA3030-SPR27-01",
         "Dates": "4/1/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Phạm Duy Mẫn",
@@ -2046,7 +2106,7 @@
     {
         "Course": "FINA3050",
         "Course Title": "Applied Econometrics",
-        "Section": "FINA3050-20262-01",
+        "Section": "FINA3050-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Bảo Linh",
@@ -2061,7 +2121,7 @@
     {
         "Course": "FINA4040",
         "Course Title": "Portfolio Management",
-        "Section": "FINA4040-20262-01",
+        "Section": "FINA4040-SPR27-01",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Lee Sang Hoon",
@@ -2074,9 +2134,54 @@
         ]
     },
     {
+        "Course": "GLOB1060",
+        "Course Title": "Global Studies: Contemporary Issues in ASEAN Economies",
+        "Section": "GLOB1060-SPR27-01",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "2.00",
+        "Instructor": "Anupama Devendrakumar, Nguyễn Kim Duy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 10:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "GLOB1080",
+        "Course Title": "Global Studies: Foreign Policy of Major Powers in the Indo-Pacific",
+        "Section": "GLOB1080-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "2.00",
+        "Instructor": "Nguyễn Hồng Hải, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "GLOB1090",
+        "Course Title": "Global Studies: Cross-cultural Encounters in Modern History",
+        "Section": "GLOB1090-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "2.00",
+        "Instructor": "Eremin Arkadii, Chu Minh Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
         "Course": "HADM1010",
         "Course Title": "Fundamentals of Foodservice Management",
-        "Section": "HADM1010-20262-01",
+        "Section": "HADM1010-SPR27-01",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Vanhove David Rene Joffre",
@@ -2091,7 +2196,7 @@
     {
         "Course": "HADM2010",
         "Course Title": "Revenue Management Principles and Practices",
-        "Section": "HADM2010-20262-01",
+        "Section": "HADM2010-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "",
@@ -2106,7 +2211,7 @@
     {
         "Course": "HADM3030",
         "Course Title": "Hospitality Planning and Development",
-        "Section": "HADM3030-20262-01",
+        "Section": "HADM3030-SPR27-01",
         "Dates": "4/5/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Eric Olson",
@@ -2148,7 +2253,7 @@
         "Schedule": [
             {
                 "day": "Tuesday",
-                "time": "1:30PM to 4:30PM"
+                "time": "1:00PM to 4:00PM"
             }
         ]
     },
@@ -2515,7 +2620,7 @@
     {
         "Course": "IDEA1011",
         "Course Title": "Big Ideas: AI and the Knowledge Revolution",
-        "Section": "IDEA1011-20262-01",
+        "Section": "IDEA1011-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "2.00",
         "Instructor": "Nguyễn Hải Đăng, Vũ Minh Cảnh, Muhammad Riaz Ahmad",
@@ -2530,7 +2635,7 @@
     {
         "Course": "IDEA1012",
         "Course Title": "Big Ideas: Sustainability in Business Course",
-        "Section": "IDEA1012-20262-01",
+        "Section": "IDEA1012-SPR27-01",
         "Dates": "3/24/2027 to 5/26/2027",
         "Credits": "2.00",
         "Instructor": "Nguyễn Thu Giang",
@@ -2560,7 +2665,7 @@
     {
         "Course": "IDEA1014",
         "Course Title": "Big Ideas: Climate Change, Nutrition, and Health",
-        "Section": "IDEA1014-20262-01",
+        "Section": "IDEA1014-SPR27-01",
         "Dates": "2/16/2027 to 5/11/2027",
         "Credits": "2.00",
         "Instructor": "Nguyễn Khánh Linh, Nguyễn Thanh Tuấn",
@@ -2575,7 +2680,7 @@
     {
         "Course": "IDEA1014",
         "Course Title": "Big Ideas: Climate Change, Nutrition, and Health",
-        "Section": "IDEA1014-20262-02",
+        "Section": "IDEA1014-SPR27-02",
         "Dates": "2/16/2027 to 3/25/2027",
         "Credits": "2.00",
         "Instructor": "Nguyễn Khánh Linh, Bùi Phương Linh",
@@ -2610,7 +2715,7 @@
         "Course": "KORE1010",
         "Course Title": "Korean Language and Culture",
         "Section": "KORE1010-SPR27-01",
-        "Dates": "2/15/2027 to 4/19/2027",
+        "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "2.00",
         "Instructor": "Kim Keum Hee, Phạm Khánh Huyền",
         "Delivery Method": "Classroom",
@@ -2625,7 +2730,7 @@
         "Course": "KORE1010",
         "Course Title": "Korean Language and Culture",
         "Section": "KORE1010-SPR27-02",
-        "Dates": "2/15/2027 to 4/19/2027",
+        "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "2.00",
         "Instructor": "Phạm Khánh Huyền, Kim Keum Hee",
         "Delivery Method": "Classroom",
@@ -2699,7 +2804,7 @@
     {
         "Course": "LAW2010",
         "Course Title": "Business Law",
-        "Section": "LAW2010-20262-01",
+        "Section": "LAW2010-SPR27-01",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Đào Trọng Khôi",
@@ -2714,7 +2819,7 @@
     {
         "Course": "LAW2010",
         "Course Title": "Business Law",
-        "Section": "LAW2010-20262-02",
+        "Section": "LAW2010-SPR27-02",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Đào Trọng Khôi",
@@ -2730,13 +2835,17 @@
         "Course": "LEAD1031",
         "Course Title": "Leadership and Teambuilding Bootcamp",
         "Section": "LEAD1031-SPR27-01",
-        "Dates": "3/13/2027 to 3/13/2027",
+        "Dates": "3/13/2027 to 3/14/2027",
         "Credits": "2.00",
         "Instructor": "Myles Liam Lynch, Nguyễn Thị Hoàng Ánh",
         "Delivery Method": "Classroom",
         "Schedule": [
             {
                 "day": "Saturday",
+                "time": "5:00AM to 8:55PM"
+            },
+            {
+                "day": "Sunday",
                 "time": "5:00AM to 8:55PM"
             }
         ]
@@ -2839,7 +2948,7 @@
     {
         "Course": "MANA1011",
         "Course Title": "Introduction to Managing Skills",
-        "Section": "MANA1011-20262-01",
+        "Section": "MANA1011-SPR27-01",
         "Dates": "2/15/2027 to 4/19/2027",
         "Credits": "2.00",
         "Instructor": "Kramer Marc David",
@@ -2854,7 +2963,7 @@
     {
         "Course": "MANA1011",
         "Course Title": "Introduction to Managing Skills",
-        "Section": "MANA1011-20262-02",
+        "Section": "MANA1011-SPR27-02",
         "Dates": "2/15/2027 to 4/19/2027",
         "Credits": "2.00",
         "Instructor": "Kramer Marc David",
@@ -2869,7 +2978,7 @@
     {
         "Course": "MANA1011",
         "Course Title": "Introduction to Managing Skills",
-        "Section": "MANA1011-20262-03",
+        "Section": "MANA1011-SPR27-03",
         "Dates": "2/16/2027 to 4/20/2027",
         "Credits": "2.00",
         "Instructor": "Vanhove David Rene Joffre",
@@ -2884,7 +2993,7 @@
     {
         "Course": "MANA1011",
         "Course Title": "Introduction to Managing Skills",
-        "Section": "MANA1011-20262-04",
+        "Section": "MANA1011-SPR27-04",
         "Dates": "2/16/2027 to 4/20/2027",
         "Credits": "2.00",
         "Instructor": "Vanhove David Rene Joffre",
@@ -2899,7 +3008,7 @@
     {
         "Course": "MANA3021",
         "Course Title": "Business Ethics (VinCore)",
-        "Section": "MANA3021-20262-01",
+        "Section": "MANA3021-SPR27-01",
         "Dates": "2/16/2027 to 4/20/2027",
         "Credits": "2.00",
         "Instructor": "Đinh Anh Tuấn",
@@ -2914,7 +3023,7 @@
     {
         "Course": "MANA3021",
         "Course Title": "Business Ethics (VinCore)",
-        "Section": "MANA3021-20262-02",
+        "Section": "MANA3021-SPR27-02",
         "Dates": "2/17/2027 to 4/21/2027",
         "Credits": "2.00",
         "Instructor": "Đinh Anh Tuấn",
@@ -2929,7 +3038,7 @@
     {
         "Course": "MANA3021",
         "Course Title": "Business Ethics (VinCore)",
-        "Section": "MANA3021-20262-03",
+        "Section": "MANA3021-SPR27-03",
         "Dates": "2/18/2027 to 4/22/2027",
         "Credits": "2.00",
         "Instructor": "Bùi Thị Minh Hồng",
@@ -2944,7 +3053,7 @@
     {
         "Course": "MANA3030",
         "Course Title": "Organizational Behaviour",
-        "Section": "MANA3030-20262-01",
+        "Section": "MANA3030-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Phan Hạnh Thảo",
@@ -2959,7 +3068,7 @@
     {
         "Course": "MANA3030",
         "Course Title": "Organizational Behaviour",
-        "Section": "MANA3030-20262-02",
+        "Section": "MANA3030-SPR27-02",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Phan Hạnh Thảo",
@@ -3004,7 +3113,7 @@
     {
         "Course": "MANA4000",
         "Course Title": "Business Model Innovation and Design",
-        "Section": "MANA4000-20262-01",
+        "Section": "MANA4000-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Đinh Anh Tuấn",
@@ -3019,7 +3128,7 @@
     {
         "Course": "MANA4010",
         "Course Title": "Strategic Management",
-        "Section": "MANA4010-20262-01",
+        "Section": "MANA4010-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Kim Young Un",
@@ -3034,7 +3143,7 @@
     {
         "Course": "MANA4010",
         "Course Title": "Strategic Management",
-        "Section": "MANA4010-20262-02",
+        "Section": "MANA4010-SPR27-02",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Kim Young Un",
@@ -3043,21 +3152,6 @@
             {
                 "day": "Tuesday",
                 "time": "1:30PM to 4:30PM"
-            }
-        ]
-    },
-    {
-        "Course": "MANA4150",
-        "Course Title": "Business Research Methods",
-        "Section": "MANA4150-20262-01",
-        "Dates": "2/19/2027 to 5/28/2027",
-        "Credits": "3.00",
-        "Instructor": "Nguyễn Trà My",
-        "Delivery Method": "Classroom",
-        "Schedule": [
-            {
-                "day": "Friday",
-                "time": "9:00AM to 12:00PM"
             }
         ]
     },
@@ -3077,9 +3171,24 @@
         ]
     },
     {
+        "Course": "MANA4150",
+        "Course Title": "Business Research Methods",
+        "Section": "MANA4150-SPR27-01",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "3.00",
+        "Instructor": "Nguyễn Trà My",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
         "Course": "MARK1010",
         "Course Title": "Marketing",
-        "Section": "MARK1010-20262-01",
+        "Section": "MARK1010-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Đào Quỳnh Anh",
@@ -3094,7 +3203,7 @@
     {
         "Course": "MARK1010",
         "Course Title": "Marketing",
-        "Section": "MARK1010-20262-02",
+        "Section": "MARK1010-SPR27-02",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Đào Quỳnh Anh",
@@ -3109,7 +3218,7 @@
     {
         "Course": "MARK1010",
         "Course Title": "Marketing",
-        "Section": "MARK1010-20262-03",
+        "Section": "MARK1010-SPR27-03",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Đào Quỳnh Anh",
@@ -3124,7 +3233,7 @@
     {
         "Course": "MARK3010",
         "Course Title": "Consumer Behavior",
-        "Section": "MARK3010-20262-01",
+        "Section": "MARK3010-SPR27-01",
         "Dates": "4/1/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "",
@@ -3143,7 +3252,7 @@
     {
         "Course": "MARK4040",
         "Course Title": "Marketing Research",
-        "Section": "MARK4040-20262-01",
+        "Section": "MARK4040-SPR27-01",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Nayak Abhishek Shashikant",
@@ -3158,7 +3267,7 @@
     {
         "Course": "MATH1020",
         "Course Title": "Calculus II",
-        "Section": "MATH1020-20262-01",
+        "Section": "MATH1020-SPR27-01",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Trần Thị Hoài Phương, Nguyễn Ngọc Doanh, Liêu Long Hồ",
@@ -3181,7 +3290,7 @@
     {
         "Course": "MATH1020",
         "Course Title": "Calculus II",
-        "Section": "MATH1020-20262-02",
+        "Section": "MATH1020-SPR27-02",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Trần Thị Hoài Phương, Liêu Long Hồ, Nguyễn Ngọc Doanh",
@@ -3204,7 +3313,7 @@
     {
         "Course": "MATH1020",
         "Course Title": "Calculus II",
-        "Section": "MATH1020-20262-03",
+        "Section": "MATH1020-SPR27-03",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Nguyễn Thị Trà My, Vũ Văn Khu, Nguyễn Thị Hà Trang, Vũ Ngọc Bình, Nguyễn Đức Trung",
@@ -3227,7 +3336,7 @@
     {
         "Course": "MATH1020",
         "Course Title": "Calculus II",
-        "Section": "MATH1020-20262-04",
+        "Section": "MATH1020-SPR27-04",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Vũ Văn Khu, Vũ Ngọc Bình, Nguyễn Đức Trung, Nguyễn Thị Hà Trang, Nguyễn Thị Trà My",
@@ -3250,7 +3359,7 @@
     {
         "Course": "MATH1040",
         "Course Title": "Business Mathematics",
-        "Section": "MATH1040-20262-01",
+        "Section": "MATH1040-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Ngọc Phan",
@@ -3265,7 +3374,7 @@
     {
         "Course": "MATH1040",
         "Course Title": "Business Mathematics",
-        "Section": "MATH1040-20262-02",
+        "Section": "MATH1040-SPR27-02",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Ngọc Phan",
@@ -3280,7 +3389,7 @@
     {
         "Course": "MATH1040",
         "Course Title": "Business Mathematics",
-        "Section": "MATH1040-20262-03",
+        "Section": "MATH1040-SPR27-03",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Ngọc Phan",
@@ -3295,7 +3404,7 @@
     {
         "Course": "MATH4010",
         "Course Title": "Advanced Probability and Statistics",
-        "Section": "MATH4010-20262-01",
+        "Section": "MATH4010-SPR27-01",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Chu Thị Mai Hồng, Đào Văn Tùng",
@@ -3314,7 +3423,7 @@
     {
         "Course": "MATH4010",
         "Course Title": "Advanced Probability and Statistics",
-        "Section": "MATH4010-20262-02",
+        "Section": "MATH4010-SPR27-02",
         "Dates": "2/19/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Chu Thị Mai Hồng, Lê Chí Bách",
@@ -3333,7 +3442,7 @@
     {
         "Course": "MECE3020",
         "Course Title": "Thermodynamics",
-        "Section": "MECE3020-20262-01",
+        "Section": "MECE3020-SPR27-01",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Hajjar Ahmad Alain, Phạm Hải Hưng",
@@ -3352,7 +3461,7 @@
     {
         "Course": "MECE3030",
         "Course Title": "Dynamics",
-        "Section": "MECE3030-20262-01",
+        "Section": "MECE3030-SPR27-01",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Thọ Trường",
@@ -3371,7 +3480,7 @@
     {
         "Course": "MECE3060",
         "Course Title": "Mechatronics",
-        "Section": "MECE3060-20262-01",
+        "Section": "MECE3060-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Vũ Linh, Nguyễn Đức Tiến",
@@ -3390,7 +3499,7 @@
     {
         "Course": "MECE4120",
         "Course Title": "Sensors and Actuators",
-        "Section": "MECE4120-20262-01",
+        "Section": "MECE4120-SPR27-01",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "4.00",
         "Instructor": "Triệu Khánh Thi, Nguyễn Thành Long, Khổng Hữu Ngọc Cường, Phùng Mạnh Dương",
@@ -3398,7 +3507,7 @@
         "Schedule": [
             {
                 "day": "Monday",
-                "time": "1:30PM to 3:20PM"
+                "time": "10:30AM to 12:20PM"
             },
             {
                 "day": "Tuesday",
@@ -3413,7 +3522,7 @@
     {
         "Course": "MEDI1011",
         "Course Title": "Introduction to Professionalism in Medicine",
-        "Section": "MEDI1011-20262-01",
+        "Section": "MEDI1011-SPR27-01",
         "Dates": "2/19/2027 to 4/23/2027",
         "Credits": "1.00",
         "Instructor": "Dương Đình Nam, Phạm Thị Vân Anh",
@@ -3428,7 +3537,7 @@
     {
         "Course": "MEDI1060",
         "Course Title": "Human Body Structure and Functions 2",
-        "Section": "MEDI1060-20262-01",
+        "Section": "MEDI1060-SPR27-02",
         "Dates": "2/15/2027 to 5/31/2027",
         "Credits": "7.00",
         "Instructor": "Nguyễn Thị Nhung, Varuneshwar Parsad, Nông Thị Kim Ngân, Nguyễn Thị Cẩm Vân, Lê Cao Thủy Tiên, Tô Thanh Thúy, Bùi Văn Giang, Nguyễn Vân Anh, Ngô Quang Duy, Nguyễn Thị Thuỳ Linh, Khuất Thị Thùy, Trần Lê Đình Duy",
@@ -3451,30 +3560,7 @@
     {
         "Course": "MEDI1060",
         "Course Title": "Human Body Structure and Functions 2",
-        "Section": "MEDI1060-20262-02",
-        "Dates": "2/15/2027 to 5/31/2027",
-        "Credits": "7.00",
-        "Instructor": "Nguyễn Thị Nhung, Varuneshwar Parsad, Nông Thị Kim Ngân, Nguyễn Thị Cẩm Vân, Lê Cao Thủy Tiên, Tô Thanh Thúy, Bùi Văn Giang, Nguyễn Vân Anh, Ngô Quang Duy, Nguyễn Thị Thuỳ Linh, Khuất Thị Thùy, Trần Lê Đình Duy",
-        "Delivery Method": "Classroom",
-        "Schedule": [
-            {
-                "day": "Monday",
-                "time": "8:30AM to 5:30PM"
-            },
-            {
-                "day": "Wednesday",
-                "time": "8:30AM to 5:30PM"
-            },
-            {
-                "day": "Friday",
-                "time": "8:30AM to 5:30PM"
-            }
-        ]
-    },
-    {
-        "Course": "MEDI1060",
-        "Course Title": "Human Body Structure and Functions 2",
-        "Section": "MEDI1060-20262-03",
+        "Section": "MEDI1060-SPR27-03",
         "Dates": "2/15/2027 to 5/31/2027",
         "Credits": "7.00",
         "Instructor": "Trần Lê Đình Duy, Nguyễn Thị Nhung, Varuneshwar Parsad, Nông Thị Kim Ngân, Nguyễn Thị Cẩm Vân, Lê Cao Thủy Tiên, Tô Thanh Thúy, Bùi Văn Giang, Nguyễn Vân Anh, Ngô Quang Duy, Nguyễn Thị Thuỳ Linh, Khuất Thị Thùy",
@@ -3497,27 +3583,16 @@
     {
         "Course": "MEDI1071",
         "Course Title": "Medical Biochemistry",
-        "Section": "MEDI1071-20262-01",
-        "Dates": "2/17/2027 to 5/26/2027",
+        "Section": "MEDI1071-SPR27-02",
+        "Dates": "2/17/2027 to 6/9/2027",
         "Credits": "3.00",
-        "Instructor": "Phạm Gia Bách, Sawyer Andrew, Phùng Chí Bách, Phạm Bảo Yên, Lê Duy Cường",
+        "Instructor": "Lê Duy Cường, Phạm Gia Bách, Sawyer Andrew, Phùng Chí Bách, Phạm Bảo Yên",
         "Delivery Method": "Classroom",
         "Schedule": [
             {
                 "day": "Wednesday",
                 "time": "9:00AM to 11:00AM"
-            }
-        ]
-    },
-    {
-        "Course": "MEDI1071",
-        "Course Title": "Medical Biochemistry",
-        "Section": "MEDI1071-20262-02",
-        "Dates": "2/18/2027 to 5/27/2027",
-        "Credits": "3.00",
-        "Instructor": "Lê Duy Cường, Phạm Gia Bách, Sawyer Andrew, Phùng Chí Bách, Phạm Bảo Yên",
-        "Delivery Method": "Classroom",
-        "Schedule": [
+            },
             {
                 "day": "Thursday",
                 "time": "9:00AM to 12:00PM"
@@ -3527,12 +3602,16 @@
     {
         "Course": "MEDI1071",
         "Course Title": "Medical Biochemistry",
-        "Section": "MEDI1071-20262-03",
-        "Dates": "2/18/2027 to 5/27/2027",
+        "Section": "MEDI1071-SPR27-03",
+        "Dates": "2/17/2027 to 6/9/2027",
         "Credits": "3.00",
         "Instructor": "Lê Duy Cường, Phạm Gia Bách, Phạm Bảo Yên, Sawyer Andrew, Phùng Chí Bách",
         "Delivery Method": "Classroom",
         "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 11:00AM"
+            },
             {
                 "day": "Thursday",
                 "time": "2:00PM to 5:00PM"
@@ -3542,7 +3621,7 @@
     {
         "Course": "MEDI2010",
         "Course Title": "Immunology",
-        "Section": "MEDI2010-20262-01",
+        "Section": "MEDI2010-SPR27-01",
         "Dates": "2/23/2027 to 6/10/2027",
         "Credits": "3.00",
         "Instructor": "Sawyer Andrew, Nguyễn Văn Hoàn, Phạm Vũ Thu Lê, Huỳnh Đình Chiến",
@@ -3561,7 +3640,7 @@
     {
         "Course": "MEDI2020",
         "Course Title": "Microbiology/Parasitology",
-        "Section": "MEDI2020-20262-01",
+        "Section": "MEDI2020-SPR27-01",
         "Dates": "2/16/2027 to 6/17/2027",
         "Credits": "4.00",
         "Instructor": "Andrew William Taylor - Robinson, Nguyễn Trọng Thắng, Woh Pei Yee, Phạm Vũ Thu Lê, Nguyễn Thục Hiền, Nguyễn Văn Hoàn, Nguyễn Thị Thường",
@@ -3580,7 +3659,7 @@
     {
         "Course": "MEDI2050",
         "Course Title": "Neuromuscular/Psychiatry",
-        "Section": "MEDI2050-20262-01",
+        "Section": "MEDI2050-SPR27-01",
         "Dates": "4/12/2027 to 5/14/2027",
         "Credits": "4.00",
         "Instructor": "Lê Chi Viện, Nguyễn Khánh Chi, Bùi Văn Giang, Nguyễn Hoàng Kim Hân, Stephen Allison, Nguyễn Thùy Linh, Nguyễn Quý Dương, Nguyễn Đức Toàn, Đặng Thu Trang, Đào Minh Phượng, Phạm Hữu Minh Trí, Trịnh Thị Bích Huyền, Nguyễn Thị Minh Phương, Nguyễn Thị Hảo, Đỗ Văn Thắng",
@@ -3611,7 +3690,7 @@
     {
         "Course": "MEDI2060",
         "Course Title": "Endocrine/Reproduction",
-        "Section": "MEDI2060-20262-01",
+        "Section": "MEDI2060-SPR27-01",
         "Dates": "3/22/2027 to 4/9/2027",
         "Credits": "3.00",
         "Instructor": "Trịnh Ngọc Anh, Nguyễn Ngọc Chiến, Phạm Thu Hà, Trần Thị Hoàng Anh, Nguyễn Thị Tuyết, Nguyễn Văn Việt Thắng, Nguyễn Hoàng Kim Hân, Nguyễn Thị Tâm Lý, Nguyễn Thị Cẩm Vân, Vũ Bích Phương, Nguyễn Quý Dương, Phạm Hữu Minh Trí, Đặng Thu Trang, Đào Minh Phượng, Nguyễn Đức Toàn",
@@ -3642,7 +3721,7 @@
     {
         "Course": "MEDI2090",
         "Course Title": "Dermatology",
-        "Section": "MEDI2090-20262-01",
+        "Section": "MEDI2090-SPR27-01",
         "Dates": "5/31/2027 to 6/11/2027",
         "Credits": "2.00",
         "Instructor": "Phạm Thị Lan, Thái Thị Diệu Vân, Nguyễn Quý Dương, Phạm Hữu Minh Trí, Đặng Thu Trang, Đào Minh Phượng, Nguyễn Đức Toàn, Trịnh Ngọc Phát",
@@ -3673,7 +3752,7 @@
     {
         "Course": "MEDI3020",
         "Course Title": "Renal/Electrolyte/Metabolism/Urology",
-        "Section": "MEDI3020-20262-01",
+        "Section": "MEDI3020-SPR27-01",
         "Dates": "2/22/2027 to 3/19/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thanh Quang, Bùi Văn Mạnh, Nguyễn Thị Thuý, Trần Hồng Xinh, Nguyễn Duy Nghĩa, Nguyễn Quý Dương, Đào Minh Phượng, Võ Văn Tình, Phạm Hữu Minh Trí, Đặng Thu Trang, Nguyễn Đức Toàn, Hà Phan Hải An",
@@ -3704,7 +3783,7 @@
     {
         "Course": "MEDI3032",
         "Course Title": "Rheumatology/Musculoskeletal",
-        "Section": "MEDI3032-20262-01",
+        "Section": "MEDI3032-SPR27-01",
         "Dates": "5/17/2027 to 5/28/2027",
         "Credits": "2.00",
         "Instructor": "Nguyễn Hoàng Kim Hân, Vũ Thị Mai, Nguyễn Quỳnh Anh, Đào Thị Trang, Nguyễn Thị Oanh, Thục Thanh Huyền, Hồ Ngọc Minh, Nguyễn Trần Quang Sáng, Bùi Văn Giang, Nguyễn Quý Dương, Phạm Hữu Minh Trí, Đặng Thu Trang, Đào Minh Phượng, Nguyễn Đức Toàn, Nguyễn Văn Đĩnh",
@@ -3735,7 +3814,7 @@
     {
         "Course": "MEDI3080",
         "Course Title": "Fundamental(s) of Population & Health Research 3",
-        "Section": "MEDI3080-20262-01",
+        "Section": "MEDI3080-SPR27-01",
         "Dates": "2/19/2027 to 6/25/2027",
         "Credits": "2.00",
         "Instructor": "Vũ Gia Huấn, Dương Trung Đức",
@@ -3750,7 +3829,7 @@
     {
         "Course": "MEDI6092",
         "Course Title": "Scholarly Project 1",
-        "Section": "MEDI6092-20262-01",
+        "Section": "MEDI6092-SPR27-01",
         "Dates": "2/15/2027 to 6/25/2027",
         "Credits": "0.50",
         "Instructor": "Đào Minh Phượng, Hoàng Bảo Long",
@@ -3781,7 +3860,7 @@
     {
         "Course": "MNSR1100",
         "Course Title": "Theoretical Foundations of Nursing Practice",
-        "Section": "MNSR1100-20262-01",
+        "Section": "MNSR1100-SPR27-01",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "5.00",
         "Instructor": "Trần Thị Khuyên, Nguyễn Thị Hoa Huyền",
@@ -3800,7 +3879,7 @@
     {
         "Course": "MNSR1110",
         "Course Title": "Research Methods and Evidence-Based Practice in Healthcare",
-        "Section": "MNSR1110-20262-01",
+        "Section": "MNSR1110-SPR27-01",
         "Dates": "2/16/2027 to 6/8/2027",
         "Credits": "5.00",
         "Instructor": "Giáp Thị Thanh Tình, Trần Thị Khuyên",
@@ -3815,7 +3894,7 @@
     {
         "Course": "MNSR1120",
         "Course Title": "Healthcare Ethics",
-        "Section": "MNSR1120-20262-01",
+        "Section": "MNSR1120-SPR27-01",
         "Dates": "2/16/2027 to 6/1/2027",
         "Credits": "4.00",
         "Instructor": "Trần Thị Khuyên, Nguyễn Hoàng Long",
@@ -3830,7 +3909,7 @@
     {
         "Course": "MNSR1230",
         "Course Title": "Advanced Statistics & AI",
-        "Section": "MNSR1230-20262-01",
+        "Section": "MNSR1230-SPR27-01",
         "Dates": "2/15/2027 to 6/2/2027",
         "Credits": "4.00",
         "Instructor": "Trần Thị Khuyên, Phạm Thị Ngọc",
@@ -3849,7 +3928,7 @@
     {
         "Course": "MNSR1250",
         "Course Title": "Clinical Reasoning & Critical Thinking in AI-Assisted Healthcare",
-        "Section": "MNSR1250-20262-01",
+        "Section": "MNSR1250-SPR27-01",
         "Dates": "2/18/2027 to 6/18/2027",
         "Credits": "4.00",
         "Instructor": "Trần Thị Khuyên, Nguyễn Hoàng Long",
@@ -3876,7 +3955,7 @@
     {
         "Course": "NURS1030",
         "Course Title": "Introduction to Professional Nursing Practice I",
-        "Section": "NURS1030-20262-01",
+        "Section": "NURS1030-SPR27-01",
         "Dates": "2/17/2027 to 5/20/2027",
         "Credits": "3.00",
         "Instructor": "Bùi Ngọc Anh, Hoàng Thị Huệ",
@@ -3895,7 +3974,7 @@
     {
         "Course": "NURS1090",
         "Course Title": "Human Anatomy and Physiology",
-        "Section": "NURS1090-20262-01",
+        "Section": "NURS1090-SPR27-01",
         "Dates": "2/16/2027 to 5/27/2027",
         "Credits": "5.00",
         "Instructor": "Bùi Ngọc Anh, Phạm Thị Ngọc, Trần Lê Đình Duy",
@@ -3914,7 +3993,7 @@
     {
         "Course": "NURS1111",
         "Course Title": "Biogenetics, Microbiology & Parasitology",
-        "Section": "NURS1111-20262-01",
+        "Section": "NURS1111-SPR27-01",
         "Dates": "2/15/2027 to 6/7/2027",
         "Credits": "3.00",
         "Instructor": "Bùi Ngọc Anh, Nguyễn Thị Thúy Nga",
@@ -3933,7 +4012,7 @@
     {
         "Course": "NURS2160",
         "Course Title": "Pathophysiology and Pharmacology II",
-        "Section": "NURS2160-20262-01",
+        "Section": "NURS2160-SPR27-01",
         "Dates": "2/15/2027 to 6/14/2027",
         "Credits": "3.00",
         "Instructor": "Bùi Ngọc Anh, Hoàng Thị Huệ, Nguyễn Thị Nhung, Trần Thị Thu Phương, Vương Minh Ngọc",
@@ -3952,7 +4031,7 @@
     {
         "Course": "NURS2181",
         "Course Title": "Biochemistry & Clinical Nutrition",
-        "Section": "NURS2181-20262-01",
+        "Section": "NURS2181-SPR27-01",
         "Dates": "2/19/2027 to 6/4/2027",
         "Credits": "2.00",
         "Instructor": "Bùi Ngọc Anh, Vương Minh Ngọc, Doãn Ngọc Ánh, Vũ Hoàng Oanh",
@@ -3967,7 +4046,7 @@
     {
         "Course": "NURS3020",
         "Course Title": "Adult Nursing 2",
-        "Section": "NURS3020-20262-01",
+        "Section": "NURS3020-SPR27-01",
         "Dates": "2/16/2027 to 4/20/2027",
         "Credits": "4.00",
         "Instructor": "Bùi Ngọc Anh, Phạm Thị Ngọc, Nguyễn Thị Thúy Nga",
@@ -3994,7 +4073,7 @@
     {
         "Course": "NURS3021",
         "Course Title": "Adult Nursing Clinical Practice 2",
-        "Section": "NURS3021-20262-01",
+        "Section": "NURS3021-SPR27-01",
         "Dates": "4/14/2027 to 6/11/2027",
         "Credits": "4.00",
         "Instructor": "Nguyễn Thị Thúy Nga, Bùi Ngọc Anh, Phạm Thị Ngọc",
@@ -4017,7 +4096,7 @@
     {
         "Course": "NURS3231",
         "Course Title": "Psychiatric Nursing",
-        "Section": "NURS3231-20262-01",
+        "Section": "NURS3231-SPR27-01",
         "Dates": "2/15/2027 to 5/7/2027",
         "Credits": "4.00",
         "Instructor": "Nguyễn Thị Hoa Huyền, Bùi Ngọc Anh",
@@ -4048,7 +4127,7 @@
     {
         "Course": "NURS3240",
         "Course Title": "Healthcare Ethics",
-        "Section": "NURS3240-20262-01",
+        "Section": "NURS3240-SPR27-01",
         "Dates": "2/17/2027 to 5/5/2027",
         "Credits": "2.00",
         "Instructor": "Nguyễn Hoàng Long, Bùi Ngọc Anh",
@@ -4063,7 +4142,7 @@
     {
         "Course": "NURS3280",
         "Course Title": "Nursing of Children",
-        "Section": "NURS3280-20262-01",
+        "Section": "NURS3280-SPR27-01",
         "Dates": "2/17/2027 to 4/9/2027",
         "Credits": "4.00",
         "Instructor": "Bùi Ngọc Anh, Hoàng Thị Huệ",
@@ -4102,7 +4181,7 @@
     {
         "Course": "NURS4020",
         "Course Title": "Evidence-based Practice in Nursing",
-        "Section": "NURS4020-20262-01",
+        "Section": "NURS4020-SPR27-01",
         "Dates": "2/16/2027 to 6/1/2027",
         "Credits": "2.00",
         "Instructor": "Bùi Ngọc Anh, Giáp Thị Thanh Tình",
@@ -4117,7 +4196,7 @@
     {
         "Course": "NURS4311",
         "Course Title": "Community Health Nursing",
-        "Section": "NURS4311-20262-01",
+        "Section": "NURS4311-SPR27-01",
         "Dates": "2/19/2027 to 4/9/2027",
         "Credits": "2.00",
         "Instructor": "Bùi Ngọc Anh, Nguyễn Thị Hoa Huyền",
@@ -4144,7 +4223,7 @@
     {
         "Course": "NURS4411",
         "Course Title": "Transition to Professional Nursing Practice",
-        "Section": "NURS4411-20262-01",
+        "Section": "NURS4411-SPR27-01",
         "Dates": "2/15/2027 to 6/11/2027",
         "Credits": "6.00",
         "Instructor": "Bùi Ngọc Anh, Nguyễn Thị Thúy Nga",
@@ -4183,7 +4262,7 @@
     {
         "Course": "OLSM3010",
         "Course Title": "Operations Management",
-        "Section": "OLSM3010-20262-01",
+        "Section": "OLSM3010-SPR27-01",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Bo Van Der Rhee",
@@ -4198,7 +4277,7 @@
     {
         "Course": "OLSM3110",
         "Course Title": "Total Quality Management",
-        "Section": "OLSM3110-20262-01",
+        "Section": "OLSM3110-SPR27-01",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thu Giang",
@@ -4211,9 +4290,24 @@
         ]
     },
     {
+        "Course": "OLSM4210",
+        "Course Title": "Technology and Product Innovation Management",
+        "Section": "OLSM4210-SPR27-01",
+        "Dates": "2/16/2027 to 5/25/2027",
+        "Credits": "3.00",
+        "Instructor": "Nayak Abhishek Shashikant",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "1:30PM to 4:30PM"
+            }
+        ]
+    },
+    {
         "Course": "OLSM4250",
         "Course Title": "Global Supply Chain Management and Strategy",
-        "Section": "OLSM4250-20262-01",
+        "Section": "OLSM4250-SPR27-01",
         "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thu Giang",
@@ -4228,7 +4322,7 @@
     {
         "Course": "OLSM4300",
         "Course Title": "Project Management",
-        "Section": "OLSM4300-20262-01",
+        "Section": "OLSM4300-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Vũ Thị Kim Chi",
@@ -4243,7 +4337,7 @@
     {
         "Course": "OLSM4300",
         "Course Title": "Project Management",
-        "Section": "OLSM4300-20262-02",
+        "Section": "OLSM4300-SPR27-02",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
         "Instructor": "Vũ Thị Kim Chi",
@@ -4273,7 +4367,7 @@
     {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
-        "Section": "PHYS1010-20262-01",
+        "Section": "PHYS1010-SPR27-01",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Lê Văn Lịch, Nguyễn Tuấn Dũng",
@@ -4296,7 +4390,7 @@
     {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
-        "Section": "PHYS1010-20262-02",
+        "Section": "PHYS1010-SPR27-02",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Lê Văn Lịch, Nguyễn Tuấn Dũng",
@@ -4319,7 +4413,7 @@
     {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
-        "Section": "PHYS1010-20262-03",
+        "Section": "PHYS1010-SPR27-03",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Lê Văn Lịch, Nguyễn Tuấn Dũng",
@@ -4342,7 +4436,7 @@
     {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
-        "Section": "PHYS1010-20262-04",
+        "Section": "PHYS1010-SPR27-04",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Lê Văn Lịch, Nguyễn Tuấn Dũng",
@@ -4365,7 +4459,7 @@
     {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
-        "Section": "PHYS1010-20262-11",
+        "Section": "PHYS1010-SPR27-11",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
@@ -4388,7 +4482,7 @@
     {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
-        "Section": "PHYS1010-20262-12",
+        "Section": "PHYS1010-SPR27-12",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
@@ -4411,7 +4505,7 @@
     {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
-        "Section": "PHYS1010-20262-13",
+        "Section": "PHYS1010-SPR27-13",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
@@ -4434,7 +4528,7 @@
     {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
-        "Section": "PHYS1010-20262-14",
+        "Section": "PHYS1010-SPR27-14",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
@@ -4457,7 +4551,7 @@
     {
         "Course": "PHYS1010",
         "Course Title": "Physics I",
-        "Section": "PHYS1010-20262-15",
+        "Section": "PHYS1010-SPR27-15",
         "Dates": "2/17/2027 to 5/28/2027",
         "Credits": "4.00",
         "Instructor": "Lê Văn Quỳnh, Vũ Minh Cảnh",
@@ -4480,12 +4574,16 @@
     {
         "Course": "PHYS1012",
         "Course Title": "Physics-Biophysics",
-        "Section": "PHYS1012-20262-01",
+        "Section": "PHYS1012-SPR27-02",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
         "Delivery Method": "Classroom",
         "Schedule": [
+            {
+                "day": "Monday",
+                "time": "8:30AM to 10:30AM"
+            },
             {
                 "day": "Wednesday",
                 "time": "1:30PM to 4:30PM"
@@ -4495,23 +4593,8 @@
     {
         "Course": "PHYS1012",
         "Course Title": "Physics-Biophysics",
-        "Section": "PHYS1012-20262-02",
-        "Dates": "3/22/2027 to 5/10/2027",
-        "Credits": "3.00",
-        "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
-        "Delivery Method": "Classroom",
-        "Schedule": [
-            {
-                "day": "Monday",
-                "time": "8:30AM to 10:30AM"
-            }
-        ]
-    },
-    {
-        "Course": "PHYS1012",
-        "Course Title": "Physics-Biophysics",
-        "Section": "PHYS1012-20262-03",
-        "Dates": "3/22/2027 to 5/10/2027",
+        "Section": "PHYS1012-SPR27-03",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
         "Delivery Method": "Classroom",
@@ -4519,14 +4602,18 @@
             {
                 "day": "Monday",
                 "time": "10:30AM to 12:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
             }
         ]
     },
     {
         "Course": "PHYS1012",
         "Course Title": "Physics-Biophysics",
-        "Section": "PHYS1012-20262-04",
-        "Dates": "3/22/2027 to 5/10/2027",
+        "Section": "PHYS1012-SPR27-04",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
         "Delivery Method": "Classroom",
@@ -4534,14 +4621,18 @@
             {
                 "day": "Monday",
                 "time": "1:30PM to 3:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
             }
         ]
     },
     {
         "Course": "PHYS1012",
         "Course Title": "Physics-Biophysics",
-        "Section": "PHYS1012-20262-05",
-        "Dates": "3/22/2027 to 5/10/2027",
+        "Section": "PHYS1012-SPR27-05",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
         "Delivery Method": "Classroom",
@@ -4549,14 +4640,18 @@
             {
                 "day": "Monday",
                 "time": "3:30PM to 5:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
             }
         ]
     },
     {
         "Course": "PHYS1012",
         "Course Title": "Physics-Biophysics",
-        "Section": "PHYS1012-20262-06",
-        "Dates": "3/16/2027 to 5/11/2027",
+        "Section": "PHYS1012-SPR27-06",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
         "Delivery Method": "Classroom",
@@ -4564,14 +4659,18 @@
             {
                 "day": "Tuesday",
                 "time": "8:30AM to 10:30AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
             }
         ]
     },
     {
         "Course": "PHYS1012",
         "Course Title": "Physics-Biophysics",
-        "Section": "PHYS1012-20262-07",
-        "Dates": "3/16/2027 to 5/11/2027",
+        "Section": "PHYS1012-SPR27-07",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
         "Delivery Method": "Classroom",
@@ -4579,14 +4678,18 @@
             {
                 "day": "Tuesday",
                 "time": "10:30AM to 12:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
             }
         ]
     },
     {
         "Course": "PHYS1012",
         "Course Title": "Physics-Biophysics",
-        "Section": "PHYS1012-20262-08",
-        "Dates": "3/16/2027 to 5/11/2027",
+        "Section": "PHYS1012-SPR27-08",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
         "Delivery Method": "Classroom",
@@ -4594,14 +4697,18 @@
             {
                 "day": "Tuesday",
                 "time": "1:30PM to 3:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
             }
         ]
     },
     {
         "Course": "PHYS1012",
         "Course Title": "Physics-Biophysics",
-        "Section": "PHYS1012-20262-09",
-        "Dates": "3/16/2027 to 5/11/2027",
+        "Section": "PHYS1012-SPR27-09",
+        "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "3.00",
         "Instructor": "Đỗ Quang Lộc, Lương Anh Thư, Mai Hồng Hạnh",
         "Delivery Method": "Classroom",
@@ -4609,13 +4716,17 @@
             {
                 "day": "Tuesday",
                 "time": "3:30PM to 5:30PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:30PM to 4:30PM"
             }
         ]
     },
     {
         "Course": "PHYS2030",
         "Course Title": "Physics III",
-        "Section": "PHYS2030-20262-01",
+        "Section": "PHYS2030-SPR27-01",
         "Dates": "2/17/2027 to 5/26/2027",
         "Credits": "2.00",
         "Instructor": "Lê Văn Quỳnh, Vũ Khắc Đạt",
@@ -4765,7 +4876,7 @@
     {
         "Course": "STAT1030",
         "Course Title": "Probability-Statistics and Epidemiology",
-        "Section": "STAT1030-20262-01",
+        "Section": "STAT1030-SPR27-01",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "Phạm Thị Ngọc, Bùi Ngọc Anh",
@@ -4780,7 +4891,7 @@
     {
         "Course": "STAT2020",
         "Course Title": "Business Statistics",
-        "Section": "STAT2020-20262-01",
+        "Section": "STAT2020-SPR27-01",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "",
@@ -4795,7 +4906,7 @@
     {
         "Course": "STAT2020",
         "Course Title": "Business Statistics",
-        "Section": "STAT2020-20262-02",
+        "Section": "STAT2020-SPR27-02",
         "Dates": "2/15/2027 to 5/24/2027",
         "Credits": "3.00",
         "Instructor": "",
@@ -4810,7 +4921,7 @@
     {
         "Course": "STUT1870",
         "Course Title": "Study Tour",
-        "Section": "STUT1870-20262-01",
+        "Section": "STUT1870-SPR27-01",
         "Dates": "4/2/2027 to 5/28/2027",
         "Credits": "1.00",
         "Instructor": "Hồ Hồng Hải",
