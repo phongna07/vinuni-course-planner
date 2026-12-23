@@ -3858,6 +3858,21 @@
         ]
     },
     {
+        "Course": "MEDI7020",
+        "Course Title": "Scholarly Project 3",
+        "Section": "MEDI7020-SPR27-01",
+        "Dates": "2/15/2027 to 6/21/2027",
+        "Credits": "1.00",
+        "Instructor": "Hoàng Bảo Long, Đào Minh Phượng",
+        "Delivery Method": "Online",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "9:00AM to 5:00PM"
+            }
+        ]
+    },
+    {
         "Course": "MNSR1100",
         "Course Title": "Theoretical Foundations of Nursing Practice",
         "Section": "MNSR1100-SPR27-01",
@@ -4989,22 +5004,7 @@
         "Schedule": [
             {
                 "day": "Thursday",
-                "time": "5:30PM to 7:25PM"
-            }
-        ]
-    },
-    {
-        "Course": "VCOR1022",
-        "Course Title": "Healthy Lifestyle 2",
-        "Section": "VCOR1022-SPR27-02",
-        "Dates": "3/1/2027 to 5/3/2027",
-        "Credits": "0.00",
-        "Instructor": "Phạm Thị Vân, Đầu Bảo Ngọc",
-        "Delivery Method": "Classroom",
-        "Schedule": [
-            {
-                "day": "Monday",
-                "time": "5:45PM to 7:15PM"
+                "time": "5:30PM to 7:00PM"
             }
         ]
     }
