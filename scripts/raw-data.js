@@ -143615,7 +143615,7 @@ export const TABLES = [
           "cauHinhTkb": [],
           "children": [],
           "chotKeHoach": true,
-          "chotTkb": false,
+          "chotTkb": true,
           "createdAt": "2026-12-22T10:16:11.612Z",
           "createdById": "7ceb8288-7ef3-4e0b-b306-328a3677baac",
           "createdByUsername": "chi.dth@vinuni.edu.vn",
@@ -143804,25 +143804,9 @@ export const TABLES = [
                 {
                   "tkbId": "6b2b2f9e500c866142f6c6f7",
                   "tuan": 20
-                },
-                {
-                  "tkbId": "6b2b2f9e500c866142f6c6f9",
-                  "tuan": 21
-                },
-                {
-                  "tkbId": "6b2b2f9e500c866142f6c6fb",
-                  "tuan": 22
-                },
-                {
-                  "tkbId": "6b2b2f9e500c866142f6c6fd",
-                  "tuan": 23
-                },
-                {
-                  "tkbId": "6b2b2f9e500c866142f6c6ff",
-                  "tuan": 24
                 }
               ],
-              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24",
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
               "gioBatDau": "09:00",
               "gioKetThuc": "16:59",
               "id": "0",
@@ -143860,6 +143844,418 @@ export const TABLES = [
               "soTiet": 96,
               "thu": 1,
               "thuStr": "2",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "danhSachTuan": [
+                {
+                  "tkbId": "6b2b3026500c866142f6c77b",
+                  "tuan": 6
+                },
+                {
+                  "tkbId": "6b2b3026500c866142f6c77d",
+                  "tuan": 7
+                },
+                {
+                  "tkbId": "6b2b3026500c866142f6c77f",
+                  "tuan": 8
+                },
+                {
+                  "tkbId": "6b2b3026500c866142f6c781",
+                  "tuan": 9
+                },
+                {
+                  "tkbId": "6b2b3026500c866142f6c783",
+                  "tuan": 10
+                },
+                {
+                  "tkbId": "6b2b3027500c866142f6c785",
+                  "tuan": 11
+                },
+                {
+                  "tkbId": "6b2b3027500c866142f6c787",
+                  "tuan": 12
+                },
+                {
+                  "tkbId": "6b2b3027500c866142f6c789",
+                  "tuan": 13
+                },
+                {
+                  "tkbId": "6b2b3027500c866142f6c78b",
+                  "tuan": 14
+                },
+                {
+                  "tkbId": "6b2b3027500c866142f6c78d",
+                  "tuan": 15
+                },
+                {
+                  "tkbId": "6b2b3027500c866142f6c78f",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b2b3027500c866142f6c791",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b2b3027500c866142f6c793",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b2b3027500c866142f6c795",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b2b3028500c866142f6c797",
+                  "tuan": 20
+                }
+              ],
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
+              "gioBatDau": "09:00",
+              "gioKetThuc": "16:59",
+              "id": "1",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "nhanSu": {
+                "donViChinh": {
+                  "_id": "6a01accaa823c11300c1f4a5",
+                  "maDonVi": "45005646",
+                  "ten": "Chương trình Bác sỹ Đa khoa"
+                },
+                "donViViTri": null,
+                "emailCanBo": "long.hb@vinuni.edu.vn",
+                "fullName": "Hoàng Bảo Long",
+                "gioiTinh": "Nam",
+                "hoDem": "Hoàng Bảo",
+                "hoTen": "Hoàng Bảo Long",
+                "hocHam": null,
+                "loaiHoSo": "Cán bộ",
+                "maCanBo": "3791900",
+                "maDonViChinh": "45005646",
+                "ngaySinh": "1988-12-17",
+                "sdtCaNhan": "917948648",
+                "ssoId": "long.hb@vinuni.edu.vn",
+                "ten": "Long",
+                "trangThaiChinhSua": "Duyệt - đang áp dụng",
+                "trinhDoDaoTao": null,
+                "urlAnhDaiDien": null
+              },
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "nhanSuSsoIds": [
+                "long.hb@vinuni.edu.vn"
+              ],
+              "phongHoc": null,
+              "soTiet": 96,
+              "thu": 2,
+              "thuStr": "3",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "danhSachTuan": [
+                {
+                  "tkbId": "6b2b3028500c866142f6c799",
+                  "tuan": 6
+                },
+                {
+                  "tkbId": "6b2b3028500c866142f6c79b",
+                  "tuan": 7
+                },
+                {
+                  "tkbId": "6b2b3028500c866142f6c79d",
+                  "tuan": 8
+                },
+                {
+                  "tkbId": "6b2b3028500c866142f6c79f",
+                  "tuan": 9
+                },
+                {
+                  "tkbId": "6b2b3028500c866142f6c7a1",
+                  "tuan": 10
+                },
+                {
+                  "tkbId": "6b2b3028500c866142f6c7a3",
+                  "tuan": 11
+                },
+                {
+                  "tkbId": "6b2b3028500c866142f6c7a5",
+                  "tuan": 12
+                },
+                {
+                  "tkbId": "6b2b3029500c866142f6c7a7",
+                  "tuan": 13
+                },
+                {
+                  "tkbId": "6b2b3029500c866142f6c7a9",
+                  "tuan": 14
+                },
+                {
+                  "tkbId": "6b2b3029500c866142f6c7ab",
+                  "tuan": 15
+                },
+                {
+                  "tkbId": "6b2b3029500c866142f6c7ad",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b2b3029500c866142f6c7af",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b2b3029500c866142f6c7b1",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b2b3029500c866142f6c7b3",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b2b3029500c866142f6c7b5",
+                  "tuan": 20
+                }
+              ],
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
+              "gioBatDau": "09:00",
+              "gioKetThuc": "16:59",
+              "id": "2",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "nhanSu": {
+                "donViChinh": {
+                  "_id": "6a01accaa823c11300c1f4a5",
+                  "maDonVi": "45005646",
+                  "ten": "Chương trình Bác sỹ Đa khoa"
+                },
+                "donViViTri": null,
+                "emailCanBo": "long.hb@vinuni.edu.vn",
+                "fullName": "Hoàng Bảo Long",
+                "gioiTinh": "Nam",
+                "hoDem": "Hoàng Bảo",
+                "hoTen": "Hoàng Bảo Long",
+                "hocHam": null,
+                "loaiHoSo": "Cán bộ",
+                "maCanBo": "3791900",
+                "maDonViChinh": "45005646",
+                "ngaySinh": "1988-12-17",
+                "sdtCaNhan": "917948648",
+                "ssoId": "long.hb@vinuni.edu.vn",
+                "ten": "Long",
+                "trangThaiChinhSua": "Duyệt - đang áp dụng",
+                "trinhDoDaoTao": null,
+                "urlAnhDaiDien": null
+              },
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "nhanSuSsoIds": [
+                "long.hb@vinuni.edu.vn"
+              ],
+              "phongHoc": null,
+              "soTiet": 96,
+              "thu": 3,
+              "thuStr": "4",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "danhSachTuan": [
+                {
+                  "tkbId": "6b2b3029500c866142f6c7b7",
+                  "tuan": 6
+                },
+                {
+                  "tkbId": "6b2b3029500c866142f6c7b9",
+                  "tuan": 7
+                },
+                {
+                  "tkbId": "6b2b302a500c866142f6c7bb",
+                  "tuan": 8
+                },
+                {
+                  "tkbId": "6b2b302a500c866142f6c7bd",
+                  "tuan": 9
+                },
+                {
+                  "tkbId": "6b2b302a500c866142f6c7bf",
+                  "tuan": 10
+                },
+                {
+                  "tkbId": "6b2b302a500c866142f6c7c1",
+                  "tuan": 11
+                },
+                {
+                  "tkbId": "6b2b302a500c866142f6c7c3",
+                  "tuan": 12
+                },
+                {
+                  "tkbId": "6b2b302a500c866142f6c7c5",
+                  "tuan": 13
+                },
+                {
+                  "tkbId": "6b2b302a500c866142f6c7c7",
+                  "tuan": 14
+                },
+                {
+                  "tkbId": "6b2b302a500c866142f6c7c9",
+                  "tuan": 15
+                },
+                {
+                  "tkbId": "6b2b302a500c866142f6c7cb",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b2b302b500c866142f6c7cd",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b2b302b500c866142f6c7cf",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b2b302b500c866142f6c7d1",
+                  "tuan": 19
+                }
+              ],
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19",
+              "gioBatDau": "09:00",
+              "gioKetThuc": "16:59",
+              "id": "3",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "nhanSu": {
+                "donViChinh": {
+                  "_id": "6a01accaa823c11300c1f4a5",
+                  "maDonVi": "45005646",
+                  "ten": "Chương trình Bác sỹ Đa khoa"
+                },
+                "donViViTri": null,
+                "emailCanBo": "long.hb@vinuni.edu.vn",
+                "fullName": "Hoàng Bảo Long",
+                "gioiTinh": "Nam",
+                "hoDem": "Hoàng Bảo",
+                "hoTen": "Hoàng Bảo Long",
+                "hocHam": null,
+                "loaiHoSo": "Cán bộ",
+                "maCanBo": "3791900",
+                "maDonViChinh": "45005646",
+                "ngaySinh": "1988-12-17",
+                "sdtCaNhan": "917948648",
+                "ssoId": "long.hb@vinuni.edu.vn",
+                "ten": "Long",
+                "trangThaiChinhSua": "Duyệt - đang áp dụng",
+                "trinhDoDaoTao": null,
+                "urlAnhDaiDien": null
+              },
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "nhanSuSsoIds": [
+                "long.hb@vinuni.edu.vn"
+              ],
+              "phongHoc": null,
+              "soTiet": 96,
+              "thu": 4,
+              "thuStr": "5",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "danhSachTuan": [
+                {
+                  "tkbId": "6b2b302b500c866142f6c7d3",
+                  "tuan": 6
+                },
+                {
+                  "tkbId": "6b2b302b500c866142f6c7d5",
+                  "tuan": 7
+                },
+                {
+                  "tkbId": "6b2b302b500c866142f6c7d7",
+                  "tuan": 8
+                },
+                {
+                  "tkbId": "6b2b302b500c866142f6c7d9",
+                  "tuan": 9
+                },
+                {
+                  "tkbId": "6b2b302b500c866142f6c7db",
+                  "tuan": 10
+                },
+                {
+                  "tkbId": "6b2b302b500c866142f6c7dd",
+                  "tuan": 11
+                },
+                {
+                  "tkbId": "6b2b302c500c866142f6c7df",
+                  "tuan": 12
+                },
+                {
+                  "tkbId": "6b2b302c500c866142f6c7e1",
+                  "tuan": 13
+                },
+                {
+                  "tkbId": "6b2b302c500c866142f6c7e3",
+                  "tuan": 14
+                },
+                {
+                  "tkbId": "6b2b302c500c866142f6c7e5",
+                  "tuan": 15
+                },
+                {
+                  "tkbId": "6b2b302c500c866142f6c7e7",
+                  "tuan": 16
+                },
+                {
+                  "tkbId": "6b2b302c500c866142f6c7e9",
+                  "tuan": 17
+                },
+                {
+                  "tkbId": "6b2b302c500c866142f6c7eb",
+                  "tuan": 18
+                },
+                {
+                  "tkbId": "6b2b302c500c866142f6c7ed",
+                  "tuan": 19
+                },
+                {
+                  "tkbId": "6b2b302c500c866142f6c7ef",
+                  "tuan": 20
+                }
+              ],
+              "danhSachTuanStr": "6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
+              "gioBatDau": "09:00",
+              "gioKetThuc": "16:59",
+              "id": "4",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "nhanSu": {
+                "donViChinh": {
+                  "_id": "6a01accaa823c11300c1f4a5",
+                  "maDonVi": "45005646",
+                  "ten": "Chương trình Bác sỹ Đa khoa"
+                },
+                "donViViTri": null,
+                "emailCanBo": "long.hb@vinuni.edu.vn",
+                "fullName": "Hoàng Bảo Long",
+                "gioiTinh": "Nam",
+                "hoDem": "Hoàng Bảo",
+                "hoTen": "Hoàng Bảo Long",
+                "hocHam": null,
+                "loaiHoSo": "Cán bộ",
+                "maCanBo": "3791900",
+                "maDonViChinh": "45005646",
+                "ngaySinh": "1988-12-17",
+                "sdtCaNhan": "917948648",
+                "ssoId": "long.hb@vinuni.edu.vn",
+                "ten": "Long",
+                "trangThaiChinhSua": "Duyệt - đang áp dụng",
+                "trinhDoDaoTao": null,
+                "urlAnhDaiDien": null
+              },
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "nhanSuSsoIds": [
+                "long.hb@vinuni.edu.vn"
+              ],
+              "phongHoc": null,
+              "soTiet": 96,
+              "thu": 5,
+              "thuStr": "6",
               "tietBatDau": 49,
               "tietKetThuc": 144
             }
@@ -143987,7 +144383,7 @@ export const TABLES = [
           "soTietTrongTuan": null,
           "ssoIdNguoiPhuTrach": null,
           "syncLms": false,
-          "syncSessionId": "GIr1sj7H0XGUzcV29HR_2",
+          "syncSessionId": "thnJ3-ucLWsdRRDtJyImq",
           "ten": "MEDI7020-SPR27-01",
           "tenCha": null,
           "tenLopGhepTkb": null,
@@ -144193,54 +144589,769 @@ export const TABLES = [
               "tietKetThuc": 144
             },
             {
-              "_id": "6b2b2f9e500c866142f6c6f9",
+              "_id": "6b2b3026500c866142f6c77b",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Bài tập",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-05-31",
+              "ngay": "2027-02-16",
               "nhanSuSsoId": "long.hb@vinuni.edu.vn",
               "phongHoc": null,
-              "thoiGianBatDau": "2027-05-31T02:00:00.000Z",
-              "thoiGianKetThuc": "2027-05-31T09:59:00.000Z",
+              "thoiGianBatDau": "2027-02-16T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-16T09:59:00.000Z",
               "tietBatDau": 49,
               "tietKetThuc": 144
             },
             {
-              "_id": "6b2b2f9e500c866142f6c6fb",
+              "_id": "6b2b3026500c866142f6c77d",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Bài tập",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-06-07",
+              "ngay": "2027-02-23",
               "nhanSuSsoId": "long.hb@vinuni.edu.vn",
               "phongHoc": null,
-              "thoiGianBatDau": "2027-06-07T02:00:00.000Z",
-              "thoiGianKetThuc": "2027-06-07T09:59:00.000Z",
+              "thoiGianBatDau": "2027-02-23T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-23T09:59:00.000Z",
               "tietBatDau": 49,
               "tietKetThuc": 144
             },
             {
-              "_id": "6b2b2f9e500c866142f6c6fd",
+              "_id": "6b2b3026500c866142f6c77f",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Bài tập",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-06-14",
+              "ngay": "2027-03-02",
               "nhanSuSsoId": "long.hb@vinuni.edu.vn",
               "phongHoc": null,
-              "thoiGianBatDau": "2027-06-14T02:00:00.000Z",
-              "thoiGianKetThuc": "2027-06-14T09:59:00.000Z",
+              "thoiGianBatDau": "2027-03-02T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-02T09:59:00.000Z",
               "tietBatDau": 49,
               "tietKetThuc": 144
             },
             {
-              "_id": "6b2b2f9e500c866142f6c6ff",
+              "_id": "6b2b3026500c866142f6c781",
               "hinhThucGiangDay": "Trực tiếp",
               "loaiHinhHocTap": "Bài tập",
               "maNhomTietHoc": "FALL26",
-              "ngay": "2027-06-21",
+              "ngay": "2027-03-09",
               "nhanSuSsoId": "long.hb@vinuni.edu.vn",
               "phongHoc": null,
-              "thoiGianBatDau": "2027-06-21T02:00:00.000Z",
-              "thoiGianKetThuc": "2027-06-21T09:59:00.000Z",
+              "thoiGianBatDau": "2027-03-09T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-09T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3026500c866142f6c783",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-16",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-16T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-16T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3027500c866142f6c785",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-23",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-23T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-23T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3027500c866142f6c787",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-30",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-30T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-30T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3027500c866142f6c789",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-06",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-06T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-06T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3027500c866142f6c78b",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-13",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-13T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-13T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3027500c866142f6c78d",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-20",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-20T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-20T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3027500c866142f6c78f",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-27",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-27T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-27T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3027500c866142f6c791",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-04",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-04T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-04T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3027500c866142f6c793",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-11",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-11T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-11T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3027500c866142f6c795",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-18",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-18T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-18T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3028500c866142f6c797",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-25",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-25T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-25T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3028500c866142f6c799",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-17",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-17T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-17T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3028500c866142f6c79b",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-24",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-24T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-24T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3028500c866142f6c79d",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-03",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-03T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-03T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3028500c866142f6c79f",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-10",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-10T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-10T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3028500c866142f6c7a1",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-17",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-17T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-17T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3028500c866142f6c7a3",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-24",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-24T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-24T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3028500c866142f6c7a5",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-31",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-31T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-31T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7a7",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-07",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-07T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-07T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7a9",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-14",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-14T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-14T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7ab",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-21",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-21T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-21T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7ad",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-28",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-28T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-28T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7af",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-05",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-05T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-05T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7b1",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-12",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-12T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-12T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7b3",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-19",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-19T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-19T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7b5",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-26",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-26T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-26T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7b7",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-18",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-18T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-18T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b3029500c866142f6c7b9",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-25",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-25T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-25T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302a500c866142f6c7bb",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-04",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-04T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-04T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302a500c866142f6c7bd",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-11",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-11T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-11T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302a500c866142f6c7bf",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-18",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-18T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-18T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302a500c866142f6c7c1",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-25",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-25T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-25T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302a500c866142f6c7c3",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-01",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-01T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-01T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302a500c866142f6c7c5",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-08",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-08T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-08T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302a500c866142f6c7c7",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-15",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-15T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-15T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302a500c866142f6c7c9",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-22",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-22T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-22T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302a500c866142f6c7cb",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-29",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-29T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-29T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302b500c866142f6c7cd",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-06",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-06T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-06T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302b500c866142f6c7cf",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-13",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-13T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-13T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302b500c866142f6c7d1",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-20",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-20T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-20T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302b500c866142f6c7d3",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-19",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-19T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-19T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302b500c866142f6c7d5",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-02-26",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-02-26T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-02-26T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302b500c866142f6c7d7",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-05",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-05T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-05T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302b500c866142f6c7d9",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-12",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-12T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-12T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302b500c866142f6c7db",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-19",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-19T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-19T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302b500c866142f6c7dd",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-03-26",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-03-26T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-03-26T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302c500c866142f6c7df",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-02",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-02T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-02T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302c500c866142f6c7e1",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-09",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-09T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-09T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302c500c866142f6c7e3",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-16",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-16T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-16T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302c500c866142f6c7e5",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-23",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-23T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-23T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302c500c866142f6c7e7",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-04-30",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-04-30T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-04-30T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302c500c866142f6c7e9",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-07",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-07T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-07T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302c500c866142f6c7eb",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-14",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-14T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-14T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302c500c866142f6c7ed",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-21",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-21T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-21T09:59:00.000Z",
+              "tietBatDau": 49,
+              "tietKetThuc": 144
+            },
+            {
+              "_id": "6b2b302c500c866142f6c7ef",
+              "hinhThucGiangDay": "Trực tiếp",
+              "loaiHinhHocTap": "Bài tập",
+              "maNhomTietHoc": "FALL26",
+              "ngay": "2027-05-28",
+              "nhanSuSsoId": "long.hb@vinuni.edu.vn",
+              "phongHoc": null,
+              "thoiGianBatDau": "2027-05-28T02:00:00.000Z",
+              "thoiGianKetThuc": "2027-05-28T09:59:00.000Z",
               "tietBatDau": 49,
               "tietKetThuc": 144
             }
@@ -144255,7 +145366,7 @@ export const TABLES = [
           "trangThaiDuyetGiangDay": "Đang xử lý",
           "trangThaiLop": "Mở",
           "trinhKy": null,
-          "updatedAt": "2026-12-22T10:17:18.182Z",
+          "updatedAt": "2026-12-23T02:21:43.092Z",
           "updatedById": "7ceb8288-7ef3-4e0b-b306-328a3677baac",
           "updatedByUsername": "chi.dth@vinuni.edu.vn",
           "urlFileKy": null,

@@ -3861,13 +3861,29 @@
         "Course": "MEDI7020",
         "Course Title": "Scholarly Project 3",
         "Section": "MEDI7020-SPR27-01",
-        "Dates": "2/15/2027 to 6/21/2027",
+        "Dates": "2/15/2027 to 5/28/2027",
         "Credits": "1.00",
         "Instructor": "Hoàng Bảo Long, Đào Minh Phượng",
         "Delivery Method": "Online",
         "Schedule": [
             {
                 "day": "Monday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00AM to 5:00PM"
+            },
+            {
+                "day": "Friday",
                 "time": "9:00AM to 5:00PM"
             }
         ]
