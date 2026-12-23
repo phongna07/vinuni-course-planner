@@ -1172,13 +1172,13 @@
         "Course": "ECON1020",
         "Course Title": "Introductory Macroeconomics",
         "Section": "ECON1020-SPR27-01",
-        "Dates": "2/18/2027 to 5/27/2027",
+        "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thành Công",
         "Delivery Method": "Classroom",
         "Schedule": [
             {
-                "day": "Thursday",
+                "day": "Tuesday",
                 "time": "9:00AM to 12:00PM"
             }
         ]
@@ -1187,13 +1187,13 @@
         "Course": "ECON1020",
         "Course Title": "Introductory Macroeconomics",
         "Section": "ECON1020-SPR27-02",
-        "Dates": "2/18/2027 to 5/27/2027",
+        "Dates": "2/16/2027 to 5/25/2027",
         "Credits": "3.00",
         "Instructor": "Nguyễn Thành Công",
         "Delivery Method": "Classroom",
         "Schedule": [
             {
-                "day": "Thursday",
+                "day": "Tuesday",
                 "time": "1:30PM to 4:30PM"
             }
         ]
@@ -1305,7 +1305,7 @@
     },
     {
         "Course": "ECON4011",
-        "Course Title": "Economic Growth and Development in Vietnam",
+        "Course Title": "Making The Modern World: The Industrial Revolution in Global Perspective",
         "Section": "ECON4011-SPR27-01",
         "Dates": "2/18/2027 to 5/27/2027",
         "Credits": "3.00",
@@ -1646,6 +1646,55 @@
             {
                 "day": "Thursday",
                 "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-10",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "2.00",
+        "Instructor": "Phạm Thanh Thủy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 10:50AM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-11",
+        "Dates": "2/19/2027 to 5/28/2027",
+        "Credits": "2.00",
+        "Instructor": "Phạm Thanh Thủy",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "11:00AM to 12:50PM"
+            }
+        ]
+    },
+    {
+        "Course": "ENGL1030",
+        "Course Title": "Academic and Professional Writing",
+        "Section": "ENGL1030-SPR27-12",
+        "Dates": "2/15/2027 to 5/26/2027",
+        "Credits": "2.00",
+        "Instructor": "Lương Thị Hồng Lan",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "10:30AM to 11:20AM"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:30AM to 11:20AM"
             }
         ]
     },
@@ -2134,6 +2183,21 @@
         ]
     },
     {
+        "Course": "GENB0870",
+        "Course Title": "Internship Orientation",
+        "Section": "GENB0870-SPR27-01",
+        "Dates": "3/5/2027 to 4/23/2027",
+        "Credits": "0.00",
+        "Instructor": "Hoàng Hà Anh",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
         "Course": "GLOB1060",
         "Course Title": "Global Studies: Contemporary Issues in ASEAN Economies",
         "Section": "GLOB1060-SPR27-01",
@@ -2284,6 +2348,21 @@
             {
                 "day": "Friday",
                 "time": "9:00AM to 12:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "HASS1010",
+        "Course Title": "Marxism-Leninism Philosophy (Philosophy Science and Society)",
+        "Section": "HASS1010-SPR27-05",
+        "Dates": "2/17/2027 to 5/26/2027",
+        "Credits": "3.00",
+        "Instructor": "Trần Thị Hà Giang",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "1:00PM to 4:00PM"
             }
         ]
     },
@@ -5021,6 +5100,561 @@
             {
                 "day": "Thursday",
                 "time": "5:30PM to 7:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-02",
+        "Dates": "3/1/2027 to 6/21/2027",
+        "Credits": "0.00",
+        "Instructor": "Phạm Thị Vân, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-03",
+        "Dates": "3/1/2027 to 6/7/2027",
+        "Credits": "0.00",
+        "Instructor": "Phạm Thị Vân, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "7:15PM to 8:45PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-04",
+        "Dates": "3/3/2027 to 6/9/2027",
+        "Credits": "0.00",
+        "Instructor": "Phạm Thị Vân, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-05",
+        "Dates": "3/1/2027 to 6/7/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Quế Phương, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-06",
+        "Dates": "3/2/2027 to 6/8/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Quế Phương, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-07",
+        "Dates": "3/3/2027 to 6/9/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Quế Phương, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-08",
+        "Dates": "3/1/2027 to 6/7/2027",
+        "Credits": "0.00",
+        "Instructor": "Đầu Bảo Ngọc, Đinh Duy Hưng",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-09",
+        "Dates": "3/2/2027 to 6/8/2027",
+        "Credits": "0.00",
+        "Instructor": "Đinh Duy Hưng, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-10",
+        "Dates": "3/3/2027 to 6/9/2027",
+        "Credits": "0.00",
+        "Instructor": "Đinh Duy Hưng, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-11",
+        "Dates": "3/1/2027 to 6/7/2027",
+        "Credits": "0.00",
+        "Instructor": "Đặng Xuân Trường, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "6:30PM to 8:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-12",
+        "Dates": "3/2/2027 to 6/8/2027",
+        "Credits": "0.00",
+        "Instructor": "Đặng Xuân Trường, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "6:30PM to 8:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-13",
+        "Dates": "3/3/2027 to 6/9/2027",
+        "Credits": "0.00",
+        "Instructor": "Đặng Xuân Trường, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "6:30PM to 8:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-14",
+        "Dates": "3/2/2027 to 6/8/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Ngọc Sơn, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "6:30PM to 8:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-15",
+        "Dates": "3/3/2027 to 6/9/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Ngọc Sơn, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "6:30PM to 8:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-16",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Ngọc Sơn, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "6:30PM to 8:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-17",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Việt Tiến, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-18",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Việt Tiến, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "7:15PM to 8:45PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-19",
+        "Dates": "3/5/2027 to 6/11/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Việt Tiến, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "7:15PM to 8:45PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-20",
+        "Dates": "3/2/2027 to 6/8/2027",
+        "Credits": "0.00",
+        "Instructor": "Lê Hải Quân, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-21",
+        "Dates": "3/3/2027 to 6/9/2027",
+        "Credits": "0.00",
+        "Instructor": "Lê Hải Quân, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-22",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Lê Hải Quân, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-23",
+        "Dates": "3/2/2027 to 6/8/2027",
+        "Credits": "0.00",
+        "Instructor": "Trịnh Thị Thúy Liên, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Tuesday",
+                "time": "5:45AM to 7:00AM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-24",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Trịnh Thị Thúy Liên, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "5:45AM to 7:00AM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-25",
+        "Dates": "3/1/2027 to 6/7/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Việt Tiến, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-26",
+        "Dates": "3/3/2027 to 6/9/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Việt Tiến, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-27",
+        "Dates": "3/5/2027 to 6/11/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Việt Tiến, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-28",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Quang Dũng, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-29",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Quang Dũng, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "7:15PM to 8:45PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-30",
+        "Dates": "3/5/2027 to 6/11/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Quang Dũng, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-31",
+        "Dates": "3/1/2027 to 6/7/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Nhật Tú, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "5:00PM to 6:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-32",
+        "Dates": "3/1/2027 to 6/7/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Nhật Tú, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "6:30PM to 8:00PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-33",
+        "Dates": "3/3/2027 to 6/9/2027",
+        "Credits": "0.00",
+        "Instructor": "Nguyễn Nhật Tú, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Wednesday",
+                "time": "5:00PM to 6:30PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-34",
+        "Dates": "3/1/2027 to 6/7/2027",
+        "Credits": "0.00",
+        "Instructor": "Đào Văn Hoàn, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-35",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Đào Văn Hoàn, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-36",
+        "Dates": "3/5/2027 to 6/11/2027",
+        "Credits": "0.00",
+        "Instructor": "Đào Văn Hoàn, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Friday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-37",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Bùi Anh Việt, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "5:45PM to 7:15PM"
+            }
+        ]
+    },
+    {
+        "Course": "VCOR1022",
+        "Course Title": "Healthy Lifestyle 2",
+        "Section": "VCOR1022-SPR27-38",
+        "Dates": "3/4/2027 to 6/10/2027",
+        "Credits": "0.00",
+        "Instructor": "Bùi Anh Việt, Đầu Bảo Ngọc",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Thursday",
+                "time": "7:15PM to 8:45PM"
             }
         ]
     }

@@ -8,6 +8,7 @@ const path = require('path');
 const {
     fetchAllCoursePages,
     fetchAndWriteCourseData,
+    fetchCoursePage,
     getHeadlessOption,
     mergeCoursePages,
     sanitizeCoursePages,
@@ -48,6 +49,29 @@ function createTemporaryFile(t, contents = 'existing data') {
 
 test('importing the monitor exposes helpers without starting automation', () => {
     assert.equal(typeof fetchAndWriteCourseData, 'function');
+});
+
+test('fetchCoursePage calls the student gateway route with the portal origin', async () => {
+    let request;
+    const page = await fetchCoursePage(
+        1,
+        'Bearer token',
+        { 'user-agent': 'browser' },
+        undefined,
+        async (url, options) => {
+            request = { url, options };
+            return { ok: true, status: 200, json: async () => createPage(1, 1, 1) };
+        }
+    );
+
+    assert.equal(page.data.total, 1);
+    assert.match(
+        request.url.pathname,
+        /^\/student\/qldt\/dang-ky-tin-chi\/sinh-vien\/lop-hoc-phan\//
+    );
+    assert.equal(request.options.headers.origin, 'https://one.vinuni.edu.vn');
+    assert.equal(request.options.headers.authorization, 'Bearer token');
+    assert.equal(request.options.headers['user-agent'], 'browser');
 });
 
 test('getHeadlessOption validates and parses the command-line option', () => {

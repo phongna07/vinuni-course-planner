@@ -4,11 +4,11 @@ const path = require('path');
 
 const { chromium } = require('./browser');
 
-const PORTAL_URL =
-    'https://one.vinuni.edu.vn/student/hoc-tap/dang-ky-tin-chi';
+const PORTAL_ORIGIN = 'https://one.vinuni.edu.vn';
+const PORTAL_URL = `${PORTAL_ORIGIN}/student/hoc-tap/dang-ky-tin-chi`;
 const API_ORIGIN = 'https://one-apigw.vinuni.edu.vn';
 const COURSE_LIST_PATH =
-    '/connect/qldt/dang-ky-tin-chi/sinh-vien/lop-hoc-phan/' +
+    '/student/qldt/dang-ky-tin-chi/sinh-vien/lop-hoc-phan/' +
     'by-hoc-phan/hoc-ky/20262/loai/tat-ca/page';
 
 const AUTH_PATH = path.join(__dirname, 'auth.json');
@@ -187,7 +187,10 @@ async function fetchCoursePage(
             ...browserHeaders,
             accept: 'application/json, text/plain, */*',
             authorization,
-            referer: 'https://one.vinuni.edu.vn/',
+            // The gateway answers requests without the portal's origin with an
+            // empty 404.
+            origin: PORTAL_ORIGIN,
+            referer: `${PORTAL_ORIGIN}/`,
             'x-vinuni-client-app': 'web-connect',
         },
     });
@@ -518,6 +521,7 @@ if (require.main === module) {
 module.exports = {
     fetchAllCoursePages,
     fetchAndWriteCourseData,
+    fetchCoursePage,
     getHeadlessOption,
     mergeCoursePages,
     sanitizeCoursePages,
