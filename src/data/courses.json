@@ -2213,6 +2213,21 @@
         ]
     },
     {
+        "Course": "GLOB1070",
+        "Course Title": "Global Immersion Program to Korea",
+        "Section": "GLOB1070-SPR27-01",
+        "Dates": "2/15/2027 to 6/7/2027",
+        "Credits": "2.00",
+        "Instructor": "Kim Sunmee Choi",
+        "Delivery Method": "Classroom",
+        "Schedule": [
+            {
+                "day": "Monday",
+                "time": "1:30PM to 3:20PM"
+            }
+        ]
+    },
+    {
         "Course": "GLOB1080",
         "Course Title": "Global Studies: Foreign Policy of Major Powers in the Indo-Pacific",
         "Section": "GLOB1080-SPR27-01",
