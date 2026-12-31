@@ -4972,21 +4972,6 @@
         ]
     },
     {
-        "Course": "STAT2020",
-        "Course Title": "Business Statistics",
-        "Section": "STAT2020-SPR27-03",
-        "Dates": "2/15/2027 to 5/24/2027",
-        "Credits": "3.00",
-        "Instructor": "Nguyễn Hồng Minh",
-        "Delivery Method": "Classroom",
-        "Schedule": [
-            {
-                "day": "Monday",
-                "time": "1:30PM to 4:30PM"
-            }
-        ]
-    },
-    {
         "Course": "STUT1870",
         "Course Title": "Study Tour",
         "Section": "STUT1870-SPR27-01",
